@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1. fejezet – A hajózás fizikai alapjai</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">1. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="1">
+<h1 id="1-fejezet-a-hajozas-fizikai-alapjai">1. fejezet – A hajózás fizikai alapjai</h1>
+<p><em>Felhajtóerő, stabilitás, súlypont, siklás, trim és propeller</em></p>
+<p>A hajó biztonságos kezelése nem kezdődhet a gázkarnál. Előbb meg kell érteni, milyen erők tartják a vízen, mitől dől meg, miért emeli vagy süllyeszti az orrát, hogyan kerül siklásba, és mi történik akkor, amikor a propeller elveszíti a tiszta vízáramlást.</p>
+<p>A fejezet célja egy olyan mentális modell kialakítása, amellyel a skipper egy ismeretlen hajó viselkedését is értelmezni tudja.</p>
+<hr />
+<h2 id="s1-1">1.1 A hajó mint erők és nyomatékok rendszere<button class="bm-btn" type="button" data-sec="s1-1" aria-pressed="false" aria-label="Könyvjelző: 1.1 A hajó mint erők és nyomatékok rendszere"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Egy hajóra egyszerre több erő hat:</p>
+<ul>
+<li>a gravitáció lefelé;</li>
+<li>a felhajtóerő felfelé;</li>
+<li>a propeller tolóereje előre;</li>
+<li>a víz- és légellenállás hátrafelé;</li>
+<li>a szél és az áramlat oldalirányban;</li>
+<li>hullámos vízen gyorsan változó hidrodinamikai nyomás;</li>
+<li>kanyarban tehetetlenségi és oldalirányú erők.</li>
+</ul>
+<p>Nemcsak az számít, mekkora egy erő, hanem az is, hol és milyen irányban hat.</p>
+<p>Ha az erő hatásvonala nem halad át a vizsgált forgási ponton, nyomatékot hoz létre:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span></span></span></span></span> a nyomaték;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span></span></span></span> az erő;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span> az erő hatásvonalának merőleges erőkara.</li>
+</ul>
+<p>Egy 1000 newtonos erő 0,5 méteres erőkarral:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1000</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">500</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">Nm</span></span></span></span></span></span></div>
+<p>Ezért számít ennyire:</p>
+<ul>
+<li>milyen magasan ül valaki;</li>
+<li>hol helyezkedik el az akkumulátor és az üzemanyagtank;</li>
+<li>hová kerül a horgony és a lánc;</li>
+<li>milyen szögben hat a propeller tolóereje;</li>
+<li>melyik oldalon áll egyszerre több utas.</li>
+</ul>
+<h3 id="s1-1--hat-szabadsagfok">Hat szabadságfok</h3>
+<p>A hajó mozgását hat alapvető szabadságfokkal írjuk le:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Angol elnevezés</th>
+<th>Mozgás</th>
+<th>Gyakorlati érzet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Surge</strong></td>
+<td>előre–hátra</td>
+<td>gyorsítás és lassítás</td>
+</tr>
+<tr>
+<td><strong>Sway</strong></td>
+<td>oldalirányú eltolódás</td>
+<td>szél vagy áramlat oldalra visz</td>
+</tr>
+<tr>
+<td><strong>Heave</strong></td>
+<td>függőleges elmozdulás</td>
+<td>a hajó emelkedik és süllyed</td>
+</tr>
+<tr>
+<td><strong>Roll</strong></td>
+<td>oldalirányú billenés</td>
+<td>jobbra–balra dőlés</td>
+</tr>
+<tr>
+<td><strong>Pitch</strong></td>
+<td>hosszirányú bólintás</td>
+<td>az orr és a far fel-le mozog</td>
+</tr>
+<tr>
+<td><strong>Yaw</strong></td>
+<td>függőleges tengely körüli elfordulás</td>
+<td>az orr jobbra-balra kitér</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A valós mozgás szinte mindig több komponens kombinációja. A hullámokon tapasztalt „pattogás” például heave, pitch és nagy függőleges gyorsulások együttese.</p>
+<hr />
+<h2 id="s1-2">1.2 Miért úszik a hajó?<button class="bm-btn" type="button" data-sec="s1-2" aria-pressed="false" aria-label="Könyvjelző: 1.2 Miért úszik a hajó?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s1-2--intuicio">Intuíció</h3>
+<p>A hajó nem azért úszik, mert az anyaga feltétlenül könnyebb a víznél. Egy acélhajó anyagsűrűsége jóval nagyobb a vízénél.</p>
+<p>Azért marad fenn, mert a hajó teljes külső térfogata – a benne lévő levegővel együtt – elegendően nagy ahhoz, hogy kiszorítsa a saját tömegének megfelelő vízmennyiséget.</p>
+<h3 id="s1-2--arkhimedesz-torvenye">Arkhimédész törvénye</h3>
+<p>A felhajtóerő:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">ρ</span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="mord">∇</span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a felhajtóerő;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">ρ</span></span></span></span></span> a víz sűrűsége;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span></span></span></span></span> a gravitációs gyorsulás;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∇</span></span></span></span></span> a kiszorított víz térfogata.</li>
+</ul>
+<p>Nyugalomban úszó hajónál a függőleges erők egyensúlyban vannak:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">m</span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span></span></span></span></span></div>
+<p>Ezért:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∇</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.988em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">ρ</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>A hajó tehát nyugalomban, úszási egyensúlyban akkora térfogatú vizet szorít ki, amelynek tömege megegyezik a hajó aktuális teljes tömegével. (Siklás közben a súly egy részét dinamikus erő viseli; lásd <a class="xref" href="ch01.html#s1-10">1.10</a>.)</p>
+<h3 id="s1-2--pelda-1200-kg-os-hajo">Példa: 1200 kg-os hajó</h3>
+<p>Édesvízben, közelítőleg <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">ρ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord">1000</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">kg/</span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span>:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∇</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1000</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1200</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">200</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>1025 kg/m³ sűrűségű tengervízben:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∇</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1025</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1200</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">171</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>A különbség:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">029</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">29</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">liter</span></span></span></span></span></span></div>
+<p>A hajó ezért valamivel magasabban úszik sós vízben. A merüléskülönbség azonban nem automatikusan 29 milliméter: az a vízvonalsík területétől is függ. Közelítőleg a térfogatkülönbség osztva a vízvonalsík területével: kb. 1 m²-es vízvonalsíknál ez 29 mm lenne, egy kb. 3 m²-es vízvonalsíkú kis motorcsónaknál viszont csak kb. 1 cm.</p>
+<h3 id="s1-2--mi-tortenik-tovabbi-terheleskor">Mi történik további terheléskor?</h3>
+<p>Ha újabb tömeget helyezünk a hajóba:</p>
+<ol>
+<li>a hajó mélyebbre merül;</li>
+<li>nagyobb térfogatú vizet szorít ki;</li>
+<li>nő a felhajtóerő;</li>
+<li>új egyensúly alakul ki.</li>
+</ol>
+<p>Ez csak addig biztonságos, amíg:</p>
+<ul>
+<li>megfelelő szabadoldal marad;</li>
+<li>nem kerülnek víz alá kritikus nyílások;</li>
+<li>a stabilitás elfogadható;</li>
+<li>a trim nem válik veszélyessé;</li>
+<li>a szerkezeti és gyártói terhelési határok nem sérülnek.</li>
+</ul>
+<p>A „még nem süllyedt el” nem egyenlő a biztonságos terheléssel.</p>
+<hr />
+<h2 id="s1-3">1.3 Vízkiszorítás és tényleges menetkész tömeg<button class="bm-btn" type="button" data-sec="s1-3" aria-pressed="false" aria-label="Könyvjelző: 1.3 Vízkiszorítás és tényleges menetkész tömeg"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajó vízkiszorítása nyugalomban, úszási egyensúlyban a teljes aktuális tömegének felel meg. Nem szabad összekeverni a prospektusban szereplő csupasz hajótest vagy száraz tömeg adatával.</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">teljes</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">haj</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">motor</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">u</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">zemanyag</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">szem</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">lyzet</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">felszerel</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">s</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">v</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord latin_fallback mtight">ı</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">z</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<h3 id="s1-3--pelda">Példa</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Tétel</th>
+<th style="text-align:right">Tömeg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hajótest, alapfelszerelés</td>
+<td style="text-align:right">520 kg</td>
+</tr>
+<tr>
+<td>Külmotor</td>
+<td style="text-align:right">135 kg</td>
+</tr>
+<tr>
+<td>Akkumulátor és üzemanyag-rendszer</td>
+<td style="text-align:right">45 kg</td>
+</tr>
+<tr>
+<td>Négy személy</td>
+<td style="text-align:right">300 kg</td>
+</tr>
+<tr>
+<td>90 liter benzin</td>
+<td style="text-align:right">kb. 67 kg</td>
+</tr>
+<tr>
+<td>Horgony, lánc, csomagok</td>
+<td style="text-align:right">65 kg</td>
+</tr>
+<tr>
+<td><strong>Összesen</strong></td>
+<td style="text-align:right"><strong>1132 kg</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A „520 kg-os hajó” valójában több mint 1100 kg-os rendszerként közlekedik.</p>
+<p>Ez befolyásolja:</p>
+<ul>
+<li>a merülést és szabadoldalt;</li>
+<li>a gyorsulást;</li>
+<li>a siklásba kerülést;</li>
+<li>a motor fordulatszámát;</li>
+<li>a propeller terhelését;</li>
+<li>az üzemanyag-fogyasztást;</li>
+<li>a hullámokon elszenvedett ütéseket;</li>
+<li>a fékutat és fordulási viselkedést.</li>
+</ul>
+<h3 id="s1-3--szemelyszam-es-tomeghatar">Személyszám és tömeghatár</h3>
+<p>A gyártói adattábla felső korlátokat adhat meg személyszámra, tömegre és motorteljesítményre. Ezek nem jelentik azt, hogy a hajó maximális terheléssel minden időjárásban és minden terheléseloszlással megfelelően viselkedik.</p>
+<p>A tényleges biztonságos terhelés függ:</p>
+<ul>
+<li>az emberek valós tömegétől;</li>
+<li>a csomagoktól és üzemanyagtól;</li>
+<li>a terhelés eloszlásától;</li>
+<li>a víz állapotától;</li>
+<li>a szükséges szabadoldaltól;</li>
+<li>a visszaút várható körülményeitől.</li>
+</ul>
+<hr />
+<h2 id="s1-4">1.4 Tartalék felhajtóerő, hab és légkamrák<button class="bm-btn" type="button" data-sec="s1-4" aria-pressed="false" aria-label="Könyvjelző: 1.4 Tartalék felhajtóerő, hab és légkamrák"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ép és száraz hajónál a külső hajótest által kiszorított víz tartja fenn a hajót. A belső zártcellás hab vagy légkamra nem ad külön „plusz emelést” a normál úszási állapotban.</p>
+<p>A szerepük akkor válik kritikussá, ha víz kerül a hajóba:</p>
+<ul>
+<li>olyan térfogatot foglalnak el, amelyet nem tud víz kitölteni;</li>
+<li>tartalék felhajtóerőt biztosítanak;</li>
+<li>lassíthatják vagy megakadályozhatják a teljes elsüllyedést.</li>
+</ul>
+<h3 id="s1-4--elsullyeszthetetlen-nem-jelent-hasznalhato-hajot">„Elsüllyeszthetetlen” nem jelent használható hajót</h3>
+<p>Egy elárasztott, még felszínen maradó hajó:</p>
+<ul>
+<li>erősen megdőlhet;</li>
+<li>far- vagy orrnehézen függőleges helyzetbe kerülhet;</li>
+<li>elveszítheti a stabilitását;</li>
+<li>motorozhatatlanná válhat;</li>
+<li>az utasok számára nem biztosít feltétlenül biztonságos ülő- vagy kapaszkodóhelyet.</li>
+</ul>
+<p>A <strong>level flotation</strong> jellegű kialakítás célja, hogy a vízzel telt hajó közelebb maradjon a vízszintes helyzethez, de ezt csak a konkrét típus dokumentációja alapján lehet feltételezni.</p>
+<hr />
+<h2 id="s1-5">1.5 Súlypont és felhajtóerő-középpont<button class="bm-btn" type="button" data-sec="s1-5" aria-pressed="false" aria-label="Könyvjelző: 1.5 Súlypont és felhajtóerő-középpont"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s1-5--sulypont">Súlypont – <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span></span></h3>
+<p>A hajó teljes tömegének eredője úgy kezelhető, mintha egy pontban, a súlypontban hatna lefelé.</p>
+<p>A súlypontot minden tömeg befolyásolja:</p>
+<ul>
+<li>utasok;</li>
+<li>motor;</li>
+<li>akkumulátor;</li>
+<li>üzemanyag és víz;</li>
+<li>kabin és tető;</li>
+<li>horgony és lánc;</li>
+<li>csomagok;</li>
+<li>utólag felszerelt torony vagy napelem.</li>
+</ul>
+<p>A súlypont:</p>
+<ul>
+<li>magasra rakott teherrel felfelé;</li>
+<li>oldalra helyezett teherrel oldalra;</li>
+<li>orrba rakott teherrel előre;</li>
+<li>farba rakott teherrel hátra tolódik.</li>
+</ul>
+<p>A magasabb súlypont általában csökkenti a stabilitási tartalékot. Ezért veszélyes a tetőre vagy magas konzolra jelentős tömeget építeni anélkül, hogy a stabilitási hatást ellenőriznék.</p>
+<h3 id="s1-5--felhajtoero-kozeppont">Felhajtóerő-középpont – <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span></h3>
+<p>A felhajtóerő a víz alá merült hajótestrész térfogatának geometriai középpontjában tekinthető hatónak.</p>
+<p>Amikor a hajó megdől:</p>
+<ol>
+<li>az egyik oldalon több test merül vízbe;</li>
+<li>a másik oldalon kevesebb;</li>
+<li>megváltozik a bemerült térfogat alakja;</li>
+<li>a felhajtóerő középpontja oldalra tolódik.</li>
+</ol>
+<p>A súlyerő és felhajtóerő hatásvonalának távolsága hozza létre a visszatérítő vagy felborító nyomatékot.</p>
+<hr />
+<h2 id="s1-6">1.6 Stabilitás és visszatérítő kar<button class="bm-btn" type="button" data-sec="s1-6" aria-pressed="false" aria-label="Könyvjelző: 1.6 Stabilitás és visszatérítő kar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajó oldalstabilitását nem lehet egyetlen olyan mondattal elintézni, hogy „széles, tehát stabil”. A szélesség fontos, de a súlypontmagasság, a hajótestforma, a szabadoldal és a nyílások helye ugyanilyen lényeges.</p>
+<p>A visszatérítő nyomaték:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6389em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">m</span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">GZ</span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span></span> a hajó teljes tömege;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span></span></span></span></span> a gravitációs gyorsulás;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">GZ</span></span></span></span></span> a visszatérítő kar.</li>
+</ul>
+<p>Kis dőlésszögnél:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">GZ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">φ</span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span> a metacentrikus magasság;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span></span></span></span></span> a dőlésszög.</li>
+</ul>
+<h3 id="s1-6--nagyobb-kezdeti">Nagyobb kezdeti <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span></h3>
+<p>Általában:</p>
+<ul>
+<li>kisebb statikus dőlés azonos oldalirányú terhelésre;</li>
+<li>erősebb kezdeti visszatérítő hatás;</li>
+<li>gyorsabb, keményebb visszabillenés.</li>
+</ul>
+<p>Az ilyen hajót gyakran <strong>merevnek</strong> vagy <em>stiffnek</em> érzik.</p>
+<h3 id="s1-6--kisebb-kezdeti">Kisebb kezdeti <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span></h3>
+<p>Általában:</p>
+<ul>
+<li>könnyebben megdől;</li>
+<li>lassabban tér vissza;</li>
+<li>lágyabb vagy bizonytalanabb érzetet ad.</li>
+</ul>
+<p>Az ilyen hajó <em>tender</em> lehet.</p>
+<h3 id="s1-6--a-tul-nagy-kezdeti-stabilitas-sem-mindig-kelleme">A túl nagy kezdeti stabilitás sem mindig kellemes</h3>
+<p>Rövid oldalhullámban a nagyon merev hajó gyors és nagy oldalgyorsulásokat adhat át az utasoknak. A fedélzet száraznak és „nem dőlősnek” tűnhet, miközben az emberek erősen ide-oda lökődnek.</p>
+<h3 id="s1-6--a-teljes-stabilitas-tobb-a-nel">A teljes stabilitás több a <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span>-nél</h3>
+<p>A <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span> elsősorban kis dőlésszögű, kezdeti stabilitást jellemez. Nagyobb dőlésnél számít:</p>
+<ul>
+<li>a teljes <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">GZ</span></span></span></span></span>-görbe;</li>
+<li>a maximális visszatérítő kar;</li>
+<li>a pozitív stabilitás tartománya;</li>
+<li>a vízbetörési szög;</li>
+<li>a cockpit, ajtók, szellőzők és egyéb nyílások helye.</li>
+</ul>
+<p>Egy hajó kezdetben stabilnak érződhet, miközben nagyobb dőlésnél gyorsan elfogy a tartaléka.</p>
+<hr />
+<h2 id="s1-7">1.7 Mi történik, amikor valaki oldalra lép?<button class="bm-btn" type="button" data-sec="s1-7" aria-pressed="false" aria-label="Könyvjelző: 1.7 Mi történik, amikor valaki oldalra lép?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Kis dőlésszögnél a személy elmozdulása által okozott közelítő dőlés:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">φ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.3435em;vertical-align:-0.9721em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">teljes</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mord mathnormal">d</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9721em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span> a személy tömege;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span> az oldalirányú elmozdulás;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">teljes</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span> a hajó teljes tömege;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span> a metacentrikus magasság.</li>
+</ul>
+<h3 id="s1-7--pelda">Példa</h3>
+<ul>
+<li>személy: 80 kg;</li>
+<li>oldalirányú elmozdulás: 1 m;</li>
+<li>hajó teljes tömege: 900 kg;</li>
+<li>feltételezett <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span>: 0,6 m.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">φ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2019em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">900</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">6</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">80</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">148</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6776em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9186em;vertical-align:-0.1944em;"></span><span class="mord">8</span><span class="mord"><span class="mpunct">,</span></span><span class="mord"><span class="mord">4</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Egyetlen ember mozgása is jól érzékelhető dőlést okozhat. Két ember egyidejű oldalra lépése pedig közelebb viheti a peremet, ajtót vagy lefolyót a vízhez, és másodlagos vízbetörést indíthat el.</p>
+<h3 id="s1-7--gyakorlati-szabaly-kis-hajon">Gyakorlati szabály kis hajón</h3>
+<ul>
+<li>Az utasok a skipper jelzésére mozogjanak.</li>
+<li>Lehetőleg alacsonyan, kapaszkodva közlekedjenek.</li>
+<li>Ne egyszerre váltsanak oldalt.</li>
+<li>Kikötéskor se gyűljön mindenki ugyanarra az oldalra.</li>
+<li>Gyerek menet közben ne üljön a peremen vagy nem erre tervezett orrfedélzeten.</li>
+<li>Horgony felhúzásakor az orrban lévő tömeget is figyelembe kell venni.</li>
+</ul>
+<hr />
+<h2 id="s1-8">1.8 Szabadfelszín-hatás<button class="bm-btn" type="button" data-sec="s1-8" aria-pressed="false" aria-label="Könyvjelző: 1.8 Szabadfelszín-hatás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Képzelj el egy félig töltött tepsit. Amikor megdöntöd, a víz a mélyebb oldalra folyik. Tömege oldalra tolódik, és tovább növeli a dőlést.</p>
+<p>Ugyanez történhet:</p>
+<ul>
+<li>fenékvízzel;</li>
+<li>elárasztott cockpitban;</li>
+<li>félig töltött széles tartályban;</li>
+<li>részlegesen feltöltött vízballasztban;</li>
+<li>rosszul lefolyó fedélzeten.</li>
+</ul>
+<p>A probléma nem csupán a víz tömege. A folyadék <strong>mozog</strong>, ezért a hajó effektív stabilitását rontja.</p>
+<p>A szabadfelszín-hatás annál kedvezőtlenebb, minél:</p>
+<ul>
+<li>szélesebb a folyadék szabad felülete;</li>
+<li>nagyobb az akadálytalan oldalirányú út;</li>
+<li>magasabban található a folyadék (ez a víz saját súlypontján keresztül hat, nem a szabadfelszín-korrekción);</li>
+<li>gyorsabban változik a hajó dőlése.</li>
+</ul>
+<h3 id="s1-8--harom-kulon-hatas">Három külön hatás</h3>
+<p>A hajóba került folyadék három, egymástól elkülönítendő módon hat a stabilitásra:</p>
+<ol>
+<li><strong>A víz tömege és súlypontja.</strong> A víz növeli a teljes tömeget és a merülést, csökkenti a szabadoldalt, és a saját súlypontja szerint eltolja a rendszer súlypontját. Ez a hatás a víz <strong>mennyiségével</strong> nő.</li>
+<li><strong>A statikus szabadfelszín-korrekció.</strong> Dőléskor a szabad felszín vízszintes marad, a folyadék az alacsonyabb oldal felé tolódik. Ez úgy hat, mintha a súlypont virtuálisan megemelkedne, vagyis csökken az effektív <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span></span></span></span></span>.</li>
+<li><strong>A dinamikus lötyögés.</strong> A mozgó folyadék késve, lökésszerűen követi a hajó mozgását, és rezonanciában a dőlést is felerősítheti. Ezt a statikus képlet nem írja le.</li>
+</ol>
+<blockquote>
+<p><strong>Egy kevéssé intuitív tulajdonság:</strong> az idealizált, kis dőlésszögű modellben a statikus szabadfelszín-korrekció a szabad felület <strong>méretétől és alakjától</strong> függ, nem a folyadék mélységétől. Egy néhány centiméteres, de a teljes cockpitpadlót beborító vízréteg ebben a modellben ugyanakkora virtuális súlypont-emelkedést okoz, mint egy mélyebb, azonos felületű réteg. A víz tömegének és súlypontjának hatása (1. pont) ehhez <strong>hozzáadódik</strong>. Vékony rétegnél nagyobb dőlésnél a víz a magasabb oldalon elhagyja a padlót, és az alacsony oldalon gyűlik össze; ekkor a képlet már nem érvényes, és a víz tömegének oldalirányú áthelyeződése válik meghatározóvá. Ezért téves az a következtetés, hogy „csak egy kis víz van benn, ráér”.</p>
+</blockquote>
+<h3 id="s1-8--keplet-miert-szamit-ennyire-a-szelesseg">Képlet: miért számít ennyire a szélesség?</h3>
+<p>Téglalap alakú szabad felszín saját hossztengelyére vett másodrendű nyomatéka:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span></span> a szabad felszín hossza (a hajó hossztengelye mentén), méterben;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span> a szabad felszín szélessége (keresztirányban), méterben.</li>
+</ul>
+<p>A súlypont virtuális emelkedése, vagyis a statikus szabadfelszín-korrekció kis dőlésszögnél:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8019em;"></span><span class="mord mathnormal">G</span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8019em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.3086em;vertical-align:-0.9721em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3365em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">teljes</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.10764em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9721em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.10764em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span> a folyadék sűrűsége, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">teljes</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span> a hajó teljes tömege (a folyadékkal együtt). Az effektív metacentrikus magasság:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord mathnormal">G</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">eff</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">GM</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8019em;"></span><span class="mord mathnormal">G</span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8019em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>A hatás tehát a szabad felület <strong>szélességének harmadik hatványával</strong> nő.</p>
+<h3 id="s1-8--pelda-rekeszekre-osztas">Példa: rekeszekre osztás</h3>
+<p>Osszunk egy <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span> szélességű, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span></span> hosszú teret egy hosszanti, <strong>folyadékzáró</strong> válaszfallal két <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mord">/2</span></span></span></span></span> szélességű rekeszre. Egy rekesz:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8095em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">i</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mopen">(</span><span class="mord mathnormal">b</span><span class="mord">/2</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">8</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0225em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3365em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">8</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>A két rekesz együtt:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.0225em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3365em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">8</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0225em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3365em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>A teljes szabadfelszín-hatás tehát az osztatlan tér <strong>negyedére</strong> csökken, nem a felére. Az 1/8 csak egyetlen félszélességű rekeszre vonatkozik. Három egyenlő, folyadékzáró rekesznél az összesített hatás <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1/3</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/9</span></span></span></span></span>.</p>
+<p>A modell feltételei: azonos hosszú rekeszek, mindegyikben szabad (nem teljesen üres és nem teljesen teli) folyadékfelszín, kis dőlésszög, a felszín nem éri el a rekesz fenekét vagy fedelét.</p>
+<h3 id="s1-8--hibajel-nem-minden-valaszfal-rekesz">Hibajel: nem minden válaszfal rekesz</h3>
+<p>A <strong>perforált vagy átfolyós hullámtörő lemez</strong> (baffle) nem vízzáró rekesz. Lassítja és csillapítja a folyadék mozgását, ezért a dinamikus lötyögést csökkentheti. Ha azonban a folyadék időben átfolyhat rajta, a tartós dőlésnél a statikus szabadfelszín-hatást nem osztja meg. Hasonlóan: egy olyan cockpit, amelynek padlója alatt a víz szabadon átfolyik a bilgébe, a stabilitás szempontjából egyetlen széles tér lehet. Ugyanezért veszélyes az a hajó, amelynek egyetlen, oldalfaltól oldalfalig érő nyitott tere van.</p>
+<h3 id="s1-8--skipper-dontes">Skipper-döntés</h3>
+<p>A gyakorlati következtetés: <strong>a fedélzetre került vizet azonnal el kell távolítani</strong>, nem akkor, amikor már „elég sok”. A lefolyók szabadon tartása és a bilgeszivattyú működőképessége nem kényelmi kérdés, hanem stabilitási.</p>
+<h3 id="s1-8--vizballasztos-hajo">Vízballasztos hajó</h3>
+<p>A ballaszttartály kezelése nem improvizálható. A hajót a gyártó által meghatározott állapotban kell használni. A részben feltöltött tartály nagy szabadfelszínt és kiszámíthatatlan viselkedést okozhat.</p>
+<h3 id="s1-8--fenekviz-eszlelesekor">Fenékvíz észlelésekor</h3>
+<p>A szivattyú bekapcsolása csak az első lépés. Meg kell határozni:</p>
+<ul>
+<li>honnan érkezik a víz;</li>
+<li>gyorsul-e a beáramlás;</li>
+<li>lépést tart-e a szivattyú;</li>
+<li>van-e tartalék szivattyú vagy kézi eszköz;</li>
+<li>meg kell-e szakítani az utat;</li>
+<li>melyik a legközelebbi biztonságos part vagy kikötő.</li>
+</ul>
+<hr />
+<h2 id="s1-9">1.9 Trim, heel és list<button class="bm-btn" type="button" data-sec="s1-9" aria-pressed="false" aria-label="Könyvjelző: 1.9 Trim, heel és list"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A három fogalmat nem szabad összekeverni.</p>
+<h3 id="s1-9--trim">Trim</h3>
+<p>A hajó hosszirányú helyzete:</p>
+<ul>
+<li>orrnehéz;</li>
+<li>farnehéz;</li>
+<li>megfelelően kiegyensúlyozott.</li>
+</ul>
+<p>A trimet befolyásolja:</p>
+<ul>
+<li>az utasok elhelyezkedése;</li>
+<li>a motor tömege és trimje;</li>
+<li>az üzemanyagtank helye;</li>
+<li>a horgony és lánc;</li>
+<li>a kabin és csomagok;</li>
+<li>sikláskor a hidrodinamikai nyomásközéppont.</li>
+</ul>
+<h3 id="s1-9--heel">Heel</h3>
+<p>Átmeneti vagy dinamikus oldaldőlés, például:</p>
+<ul>
+<li>kanyar;</li>
+<li>oldalszél;</li>
+<li>hullám;</li>
+<li>utasmozgás miatt.</li>
+</ul>
+<h3 id="s1-9--list">List</h3>
+<p>Tartós oldaldőlés, amelyet általában valamilyen aszimmetria okoz:</p>
+<ul>
+<li>egyoldali terhelés;</li>
+<li>egyenlőtlen tankok;</li>
+<li>vízbetörés;</li>
+<li>szerkezeti hiba;</li>
+<li>hajtási vagy trimlap-probléma.</li>
+</ul>
+<p>A korábban egyenesen álló hajó hirtelen megjelenő listjét hibajelenségként kell kezelni. Nem helyes egyszerűen trimlappal elfedni, amíg az oka nem ismert.</p>
+<hr />
+<h2 id="s1-10">1.10 Statikus és dinamikus felhajtóerő<button class="bm-btn" type="button" data-sec="s1-10" aria-pressed="false" aria-label="Könyvjelző: 1.10 Statikus és dinamikus felhajtóerő"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s1-10--vizkiszoritasos-uzem">Vízkiszorításos üzem</h3>
+<p>Kis sebességnél a hajó tömegét szinte teljes egészében a hidrosztatikus felhajtóerő tartja.</p>
+<p>A hajó:</p>
+<ul>
+<li>jelentős víztömeget tol félre;</li>
+<li>orr- és farhullámot kelt;</li>
+<li>nagy nedvesített felülettel halad;</li>
+<li>sebességnöveléskor egyre nagyobb hullámkeltési ellenállással találkozik.</li>
+</ul>
+<h3 id="s1-10--atmeneti-tartomany">Átmeneti tartomány</h3>
+<p>A sebesség növelésekor:</p>
+<ul>
+<li>nő a hullámkeltési ellenállás;</li>
+<li>az orr megemelkedhet;</li>
+<li>a far mélyebbre süllyedhet;</li>
+<li>nő a fenéken kialakuló dinamikus nyomás;</li>
+<li>a hajó megpróbál felkerülni saját hullámrendszerére.</li>
+</ul>
+<p>Ezt a tartományt az ellenállásgörbén látható kiemelkedés miatt gyakran <em>hump</em>-nak, magyarul ellenállási dombnak (hump-tartománynak) nevezik.</p>
+<h3 id="s1-10--siklas">Siklás</h3>
+<p>Sikláskor a hajó súlyának számottevő részét a fenéken kialakuló dinamikus nyomás hordozza.</p>
+<p>A hidrosztatikus felhajtóerő nem tűnik el, de a teherhordásban egyre nagyobb szerepet kap a sebességből származó emelőhatás.</p>
+<p>Jellemzően:</p>
+<ul>
+<li>csökken a nedvesített hajótesthossz;</li>
+<li>hátrébb kerül a nagy nyomással terhelt terület;</li>
+<li>megváltozik a futási trim;</li>
+<li>a hajó kisebb felületen halad a vízen;</li>
+<li>az ellenállás összetétele megváltozik.</li>
+</ul>
+<p>Nincs minden hajóra érvényes egyetlen sebesség, amely alatt nem siklik, fölötte pedig igen. A siklás hidrodinamikai állapot, nem rögzített csomóérték.</p>
+<hr />
+<h2 id="s1-11">1.11 Dinamikus nyomás és a sebesség négyzete<button class="bm-btn" type="button" data-sec="s1-11" aria-pressed="false" aria-label="Könyvjelző: 1.11 Dinamikus nyomás és a sebesség négyzete"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A dinamikus nyomás:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord mathnormal">ρ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Ha a sebességet megduplázzuk:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8641em;"></span><span class="mord">4</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Az ideális dinamikus nyomás négyszeresére nő.</p>
+<p>A valódi hajón az emelőerő és ütőterhelés nem pontosan négyszereződik, mert közben változik:</p>
+<ul>
+<li>a trim;</li>
+<li>a nedvesített felület;</li>
+<li>a fenék állásszöge;</li>
+<li>a nyomásközéppont;</li>
+<li>a hullámhoz viszonyított mozgás.</li>
+</ul>
+<p>A négyzetes kapcsolat mégis alapvető gyakorlati következménnyel jár:</p>
+<blockquote>
+<p>Hullámos vízen már mérsékelt sebességcsökkentés is nagymértékben csökkentheti a fenék ütésszerű terhelését és az utasokra jutó gyorsulást.</p>
+</blockquote>
+<p>Ezért a hullámokat nem lehet kizárólag trimállítással „megoldani”. Az elsődleges szabályozó többnyire a sebesség.</p>
+<hr />
+<h2 id="s1-12">1.12 Froude-szám és hajótest-sebesség<button class="bm-btn" type="button" data-sec="s1-12" aria-pressed="false" aria-label="Könyvjelző: 1.12 Froude-szám és hajótest-sebesség"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A sebesség és a hajóhossz kapcsolatát a Froude-szám fejezi ki:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2903em;vertical-align:-0.93em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.2806em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8294em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">gL</span></span></span><span style="top:-2.7894em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2106em;"><span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.93em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> a sebesség m/s-ban;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span></span></span></span></span> a gravitációs gyorsulás;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span></span> jellemzően a vízvonalhossz.</li>
+</ul>
+<p>A Froude-szám lehetővé teszi különböző méretű hajók hasonló hullámkeltési állapotának összehasonlítását.</p>
+<h3 id="s1-12--kozelito-hajotest-sebesseg-hull-speed">Közelítő hajótest-sebesség (hull speed)</h3>
+<p>Hagyományos vízkiszorításos testeknél gyakran használják:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">test</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">[</span><span class="mord"><span class="mord mathrm">kn</span></span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.24em;vertical-align:-0.2561em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">43</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9839em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">W</span><span class="mord mathnormal mtight">L</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">[</span><span class="mord mathrm">m</span><span class="mclose">]</span></span></span><span style="top:-2.9439em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2561em;"><span></span></span></span></span></span></span></span></span></span></div>
+<p>Egy 4,5 méteres vízvonalhossz esetén:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">test</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.24em;vertical-align:-0.2811em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">43</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9589em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord">4</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span></span></span><span style="top:-2.9189em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2811em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">5</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">15</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">kn</span></span></span></span></span></span></div>
+<p>Ez nem fizikai sebességkorlát. Azt jelzi, hogy hagyományos vízkiszorításos hajótestnél ezen a környéken gyorsan nőhet a hullámkeltési ellenállás.</p>
+<p>Egy megfelelő formájú és teljesítményű siklótest át tud kerülni más hidrodinamikai üzemállapotba. Egy nehéz, teljes vízkiszorításos hajónál azonban a további motorerő nagy része továbbra is hullámkeltésre fordulhat.</p>
+<hr />
+<h2 id="s1-13">1.13 Siklásba kerülés gyakorlata<button class="bm-btn" type="button" data-sec="s1-13" aria-pressed="false" aria-label="Könyvjelző: 1.13 Siklásba kerülés gyakorlata"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Egy tipikus külmotoros siklóhajónál:</p>
+<ol>
+<li>A terhelést ésszerűen elosztjuk.</li>
+<li>A motort általában belső, <strong>trim in/down</strong> helyzetbe állítjuk.</li>
+<li>Egyenes irányban, elegendő szabad vízterületen fokozatosan gyorsítunk.</li>
+<li>Az orr átmenetileg megemelkedik.</li>
+<li>A dinamikus emelőerő növekedésével a hajó felkerül siklásba.</li>
+<li>Az orr visszasüllyed egy stabilabb futási szögre.</li>
+<li>A gáz visszavehető az utazósebességre.</li>
+<li>A motort kis lépésekben kifelé trimmeljük az optimális futásig.</li>
+</ol>
+<h3 id="s1-13--nem-minden-hajon-helyes-a-teljes-gaz">Nem minden hajón helyes a teljes gáz</h3>
+<p>A megfelelő gyorsítás függ:</p>
+<ul>
+<li>a motor teljesítményétől;</li>
+<li>a hajó tömegétől;</li>
+<li>a propellertől;</li>
+<li>a terheléstől;</li>
+<li>a rendelkezésre álló vízterülettől;</li>
+<li>a látástól és hullámzástól.</li>
+</ul>
+<h3 id="s1-13--ha-nem-akar-siklasba-kerulni">Ha nem akar siklásba kerülni</h3>
+<p>Lehetséges okok:</p>
+<ul>
+<li>túlterhelés;</li>
+<li>túlzott farterhelés;</li>
+<li>túl nagy propelleremelkedés;</li>
+<li>motorhiba vagy teljesítményvesztés;</li>
+<li>benőtt vagy sérült hajófenék;</li>
+<li>sérült propeller;</li>
+<li>túl magasra trimmelt motor;</li>
+<li>nem megfelelő hajótest–motor párosítás.</li>
+</ul>
+<p>Nem biztonságos megoldás minden utast az orrba küldeni. Az ideiglenesen előre helyezett tömeg segíthet a hump leküzdésében, de csökkentheti a szabadoldalt, és veszélyes lehet hullámban vagy hirtelen lassításkor.</p>
+<hr />
+<h2 id="s1-14">1.14 Motortrim: mit változtat valójában?<button class="bm-btn" type="button" data-sec="s1-14" aria-pressed="false" aria-label="Könyvjelző: 1.14 Motortrim: mit változtat valójában?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A power trim megváltoztatja:</p>
+<ul>
+<li>a tolóerő irányát;</li>
+<li>a hajóra ható hosszirányú nyomatékot;</li>
+<li>a propeller vízhez viszonyított helyzetét;</li>
+<li>a futási szöget;</li>
+<li>a nedvesített felületet;</li>
+<li>a kormányerőt és a propellerfogást.</li>
+</ul>
+<h3 id="s1-14--trim-in-down">Trim in / down</h3>
+<p>Általában:</p>
+<ul>
+<li>lejjebb kerül az orr;</li>
+<li>nagyobb felület érintkezik a vízzel;</li>
+<li>könnyebb lehet siklásba kerülni;</li>
+<li>javulhat a propeller fogása;</li>
+<li>kanyarban kontrolláltabb lehet a hajó;</li>
+<li>szemből jövő rövid hullámzásban jobban dolgozhat a hajó élesebb orr-része.</li>
+</ul>
+<p>Túlzottan betrimmelve:</p>
+<ul>
+<li>nő az ellenállás és fogyasztás;</li>
+<li>vizesebb lehet az utazás;</li>
+<li>nehézzé válhat a kormány;</li>
+<li>túl mélyre kerülhet az orr;</li>
+<li>követő hullámban nőhet az orrbefúródás veszélye.</li>
+</ul>
+<h3 id="s1-14--trim-out-up">Trim out / up</h3>
+<p>Általában:</p>
+<ul>
+<li>emelkedik az orr;</li>
+<li>csökken a nedvesített felület;</li>
+<li>könnyebb lesz a kormány;</li>
+<li>javulhat a sebesség és hatásfok;</li>
+<li>hátrébb kerülhet a permetleválás.</li>
+</ul>
+<p>Túlzottan kitrimmelve:</p>
+<ul>
+<li>porpoising, azaz delfinezés kezdődhet;</li>
+<li>túl könnyűvé válhat a kormány;</li>
+<li>romolhat a látás az orr fölött;</li>
+<li>a propeller levegőt szívhat;</li>
+<li>kanyarban megszűnhet a propellerfogás;</li>
+<li>a fordulatszám nőhet, miközben a tolóerő csökken.</li>
+</ul>
+<h3 id="s1-14--hullamos-vizen">Hullámos vízen</h3>
+<p>A helyes sorrend:</p>
+<ol>
+<li>sebesség biztonságos szintre csökkentése;</li>
+<li>haladási irány finomítása;</li>
+<li>trim kis lépésekben történő beállítása;</li>
+<li>a hajó és a személyzet reakciójának figyelése.</li>
+</ol>
+<p>A trim nem helyettesíti a sebességcsökkentést.</p>
+<hr />
+<h2 id="s1-15">1.15 Trimlapok és terheléselosztás<button class="bm-btn" type="button" data-sec="s1-15" aria-pressed="false" aria-label="Könyvjelző: 1.15 Trimlapok és terheléselosztás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A trimlapok a hajó farán, külön-külön állítható felületek. Lefelé térítve felfelé irányuló hidrodinamikai erőt hoznak létre a faron.</p>
+<p>Használhatók:</p>
+<ul>
+<li>az orr lenyomására;</li>
+<li>a siklási küszöb csökkentésére;</li>
+<li>oldalirányú list korrigálására;</li>
+<li>keresztirányú szél vagy egyenlőtlen terhelés finom ellensúlyozására.</li>
+</ul>
+<p>Korlátaik:</p>
+<ul>
+<li>növelik az ellenállást;</li>
+<li>túlzott használatuk orrnehéz futást okozhat;</li>
+<li>elfedhetik a rendellenes list okát;</li>
+<li>kanyar előtt vagy hullámirány-változáskor új beállítást igényelhetnek.</li>
+</ul>
+<p>Először a terhelést kell ésszerűen elosztani, és csak ezután finomítani trimlappal.</p>
+<hr />
+<h2 id="s1-16">1.16 Porpoising, chine walking és bow steering<button class="bm-btn" type="button" data-sec="s1-16" aria-pressed="false" aria-label="Könyvjelző: 1.16 Porpoising, chine walking és bow steering"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s1-16--porpoising">Porpoising</h3>
+<p>A hajó orra periodikusan fel-le leng, miközben a hajó siklásban van.</p>
+<p>Gyakori okok:</p>
+<ul>
+<li>túlzott kitrimmelés;</li>
+<li>túl nagy sebesség az adott trimhez;</li>
+<li>kedvezőtlen súlyeloszlás;</li>
+<li>hajótest- vagy motorbeállítási probléma.</li>
+</ul>
+<p>Elsődleges reakció:</p>
+<ol>
+<li>kis mértékű gázvisszavétel;</li>
+<li>a motor fokozatos betrimmelése;</li>
+<li>terhelés és hajóállapot ellenőrzése.</li>
+</ol>
+<h3 id="s1-16--chine-walking">Chine walking</h3>
+<p>Nagy sebességnél a hajó egyik fenékélről a másikra billeghet. Ez különösen keskeny, gyors testeken jelenhet meg, amikor a nedvesített felület nagyon kicsi.</p>
+<p>Kezdő skipper számára a helyes reakció nem a további gyorsítás, hanem a sebesség kontrollált csökkentése. A jelenség kezelése típusismeretet és gyakorlatot igényel.</p>
+<h3 id="s1-16--bow-steering">Bow steering</h3>
+<p>Túlzottan lenyomott orrnál a hajó elülső része erősen „megragadhat” a vízben, és az orr önállóan próbálhat irányt választani.</p>
+<p>Kiváltó tényezők:</p>
+<ul>
+<li>túlzott trim down vagy trimlap;</li>
+<li>orrnehéz terhelés;</li>
+<li>követő vagy negyedirányú hullám;</li>
+<li>hirtelen lassítás;</li>
+<li>sekély V vagy bizonyos testformák.</li>
+</ul>
+<p>A bow steering követő hullámban broaching előjele is lehet.</p>
+<hr />
+<h2 id="s1-17">1.17 A propeller alapjai<button class="bm-btn" type="button" data-sec="s1-17" aria-pressed="false" aria-label="Könyvjelző: 1.17 A propeller alapjai"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A propeller a motor forgatónyomatékát vízre ható erővé, majd hajót előremozdító tolóerővé alakítja.</p>
+<p>Legfontosabb jellemzői:</p>
+<ul>
+<li>átmérő;</li>
+<li>emelkedés, azaz <em>pitch</em>;</li>
+<li>lapátszám;</li>
+<li>lapátfelület;</li>
+<li>rake és cup;</li>
+<li>anyag;</li>
+<li>forgásirány.</li>
+</ul>
+<h3 id="s1-17--atmero">Átmérő</h3>
+<p>A lapátcsúcsok által leírt kör átmérője. Nagyobb átmérő több víz megmozgatását teheti lehetővé, de nagyobb helyet, nyomatékot és megfelelő hajtóművet igényel.</p>
+<h3 id="s1-17--emelkedes-pitch">Emelkedés – pitch</h3>
+<p>A geometriai emelkedés az az elméleti távolság, amelyet a propeller egy fordulat alatt tenne meg szilárd, csúszásmentes közegben.</p>
+<p>Egy <code>14 × 19</code> jelölés általában:</p>
+<ul>
+<li>14 hüvelyk átmérőt;</li>
+<li>19 hüvelyk emelkedést jelent.</li>
+</ul>
+<p>Nagyobb pitch:</p>
+<ul>
+<li>nagyobb elméleti előrehaladás fordulatonként;</li>
+<li>nagyobb motorterhelés;</li>
+<li>alacsonyabb fordulatszám;</li>
+<li>potenciálisan nagyobb végsebesség, ha a motor képes megforgatni.</li>
+</ul>
+<p>Kisebb pitch:</p>
+<ul>
+<li>könnyebb felpörgés;</li>
+<li>jobb gyorsulás és terhelt siklásba kerülés;</li>
+<li>magasabb motorfordulat;</li>
+<li>kisebb elméleti végsebesség.</li>
+</ul>
+<h3 id="s1-17--lapatszam">Lapátszám</h3>
+<p>Háromlapátos propeller gyakran jó általános kompromisszum. A négylapátos javíthatja:</p>
+<ul>
+<li>a fogást;</li>
+<li>a gyorsulást;</li>
+<li>a terhelésviselést;</li>
+<li>a kanyarodási tapadást;</li>
+<li>az alacsonyabb sebességű siklás fenntartását.</li>
+</ul>
+<p>Cserébe növelheti az ellenállást és csökkentheti a végsebességet. A tényleges eredmény típusfüggő.</p>
+<hr />
+<h2 id="s1-18">1.18 Propellerfordulat, elméleti sebesség és slip<button class="bm-btn" type="button" data-sec="s1-18" aria-pressed="false" aria-label="Könyvjelző: 1.18 Propellerfordulat, elméleti sebesség és slip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A propeller fordulatszáma:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.7936em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">i</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span> a propeller fordulatszáma <strong>fordulat/percben</strong>;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a motor fordulatszáma fordulat/percben;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span></span> a hajtómű áttétele.</li>
+</ul>
+<p>Az elméleti sebesség:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">elm</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">leti</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">[</span><span class="mord"><span class="mord mathrm">kn</span></span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1852</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span> <strong>fordulat/percben</strong>, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span></span> az emelkedés <strong>méterben</strong> értendő. A 60-as szorzó a percről órára váltás, az 1852-es osztó a méterről tengeri mérföldre. Ha valaki fordulat/másodpercet vagy hüvelykben megadott emelkedést helyettesít be, az eredmény nagyságrendileg téves lesz.</p>
+<h3 id="s1-18--pelda">Példa</h3>
+<ul>
+<li>motorfordulat: 5000 rpm;</li>
+<li>áttétel: 2:1;</li>
+<li>pitch: 19 hüvelyk = 0,4826 m.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5000</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2500</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">rpm</span></span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">elm</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">leti</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1852</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2500</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">4826</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">60</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">39</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">1</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">kn</span></span></span></span></span></span></div>
+<p>A slip a propeller <strong>vízhez viszonyított</strong> valós előrehaladását veti össze az elméleti értékkel:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">slip</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.1963em;vertical-align:-0.836em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">elm</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">leti</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">STW</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">STW</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a vízhez viszonyított sebesség (<em>speed through water</em>, STW), csomóban.</p>
+<p>Ha a vízhez viszonyított sebesség 32 csomó:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">slip</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.2019em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">39</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">1</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">32</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">18%</span></span></span></span></span></div>
+<h3 id="s1-18--hibajel-gps-sebesseg-nem-stw">Hibajel: GPS-sebesség nem STW</h3>
+<p>A GPS a <strong>földhöz</strong> viszonyított sebességet méri (<em>speed over ground</em>, SOG). A propeller viszont a vízben dolgozik, és a vízhez képest halad előre. Áramlatban a kettő eltér:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">SOG</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">STW</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">±</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">a</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">ramlat</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>(a <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">±</span></span></span></span></span> az áramlat menetirányú komponensére vonatkozik: követő áramlatnál összeadódik, szembeáramlatnál kivonódik).</p>
+<p>Ha a fenti példában 2 csomós szembeáramlat van, a GPS 30 csomót mutat, és a belőle számolt „slip” <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">30/39</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">23%</span></span></span></span></span> lenne, miközben a propeller valós slipje továbbra is kb. 18%. 2 csomós követő áramlatnál a GPS 34 csomót mutat, és a látszólagos slip csak kb. 13%.</p>
+<p>SOG-ból ezért csak akkor szabad slipet számolni, ha:</p>
+<ul>
+<li>az áramlat elhanyagolható (például állóvízen); vagy</li>
+<li>ugyanazt a szakaszt oda-vissza, azonos fordulatszámon és terheléssel lemérjük, és a két SOG átlagát használjuk, ami az állandó áramlat hatását nagyrészt kiejti.</li>
+</ul>
+<p>A számított érték más okból is csak közelítő:</p>
+<ul>
+<li>a GPS-sebesség és a fordulatszámmérő is pontatlan lehet, és a pillanatnyi értékek hullámban ingadoznak;</li>
+<li>a lapátkerekes vagy ultrahangos sebességmérő (log) kalibrálatlanul szintén hibázhat;</li>
+<li>a propellerre írt emelkedés <strong>névleges</strong> érték: a valós geometriai emelkedés a lapát mentén változhat, a cup és a sérülés is módosítja;</li>
+<li>az áttétel pontos értékét a hajtómű dokumentációjából kell venni.</li>
+</ul>
+<p>A slip értékét ezért trendként, azonos körülmények közötti összehasonlításra érdemes használni, nem abszolút diagnózisként.</p>
+<p>A slip nem feltétlenül hiba. A propeller folyadékban dolgozik, ezért a valós előrehaladás kisebb az ideális geometriai értéknél.</p>
+<p>A slip függ:</p>
+<ul>
+<li>a hajósebességtől;</li>
+<li>a terheléstől;</li>
+<li>a trimtől;</li>
+<li>a motor beépítési magasságától;</li>
+<li>a propeller kialakításától és állapotától;</li>
+<li>a hajótesttől;</li>
+<li>a hullámtól és kanyartól.</li>
+</ul>
+<hr />
+<h2 id="s1-19">1.19 A gyári teljesgáz-fordulatszám jelentősége<button class="bm-btn" type="button" data-sec="s1-19" aria-pressed="false" aria-label="Könyvjelző: 1.19 A gyári teljesgáz-fordulatszám jelentősége"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajót úgy kell propellerezni, hogy a szokásos terhelés mellett elérje a motor gyártója által előírt teljesgáz-fordulatszám-tartományt.</p>
+<h3 id="s1-19--tul-nagy-pitch-vagy-tul-nagy-terheles">Túl nagy pitch vagy túl nagy terhelés</h3>
+<p>Jellemző következmények:</p>
+<ul>
+<li>lassú gyorsulás;</li>
+<li>nehéz siklásba kerülés;</li>
+<li>az előírtnál alacsonyabb maximális fordulatszám;</li>
+<li>nagy égési és mechanikai terhelés;</li>
+<li>„magas fokozatban erőlködő” motor.</li>
+</ul>
+<h3 id="s1-19--tul-kicsi-pitch">Túl kicsi pitch</h3>
+<p>Jellemző következmények:</p>
+<ul>
+<li>gyors felpörgés;</li>
+<li>erős gyorsulás;</li>
+<li>az előírtnál magasabb fordulatszám;</li>
+<li>túlpörgésveszély;</li>
+<li>kisebb végsebesség.</li>
+</ul>
+<p>A pitch növelése nem ingyenes végsebesség. Ha a motor nem képes megforgatni, a hajó lassabb lehet, miközben a motor károsan túlterhelődik.</p>
+<hr />
+<h2 id="s1-20">1.20 Kavitáció és ventiláció<button class="bm-btn" type="button" data-sec="s1-20" aria-pressed="false" aria-label="Könyvjelző: 1.20 Kavitáció és ventiláció"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A két jelenséget gyakran összekeverik.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Kavitáció</strong></th>
+<th><strong>Ventiláció</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mi jelenik meg a lapáton?</td>
+<td>vízgőzzel telt üregek</td>
+<td>felszíni levegő vagy kipufogógáz</td>
+</tr>
+<tr>
+<td>Alapvető ok</td>
+<td>a helyi nyomás túl alacsonyra esik</td>
+<td>a propeller levegőhöz jut</td>
+</tr>
+<tr>
+<td>Tünet</td>
+<td>zaj, rezgés, hatásfokromlás</td>
+<td>hirtelen fordulatszám-emelkedés és tolóerővesztés</td>
+</tr>
+<tr>
+<td>Lehetséges kár</td>
+<td>lapáterózió</td>
+<td>túlpörgés, átmeneti kontrollvesztés</td>
+</tr>
+<tr>
+<td>Gyakori kiváltó ok</td>
+<td>nagy lapátterhelés, sérülés, rossz áramlás</td>
+<td>túlzott trim, kanyar, hullám, magas motor</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="s1-20--kavitacio">Kavitáció</h3>
+<p>A propellerlapát egyes részein a nyomás a víz gőznyomása alá eshet. Gőzzel telt üregek keletkeznek, majd magasabb nyomású térbe kerülve összeomlanak.</p>
+<p>Következmény:</p>
+<ul>
+<li>zaj és vibráció;</li>
+<li>hatásfokromlás;</li>
+<li>felületi erózió;</li>
+<li>hosszabb távon lapátkárosodás.</li>
+</ul>
+<h3 id="s1-20--ventilacio">Ventiláció</h3>
+<p>A propeller a vízfelszínről levegőt vagy a kipufogóáramból kipufogógázt kap.</p>
+<p>Gyakori helyzetek:</p>
+<ul>
+<li>túl magasra trimmelt motor;</li>
+<li>éles kanyar;</li>
+<li>nagy követő vagy keresztirányú hullám;</li>
+<li>túl magas motorbeépítés;</li>
+<li>a propeller részleges kiemelkedése;</li>
+<li>kedvezőtlen hajófenék-áramlás.</li>
+</ul>
+<p>A fordulatszám hirtelen megugrik, miközben a hajó nem gyorsul, vagy lassulni kezd.</p>
+<h3 id="s1-20--teendo-propellerfogas-elvesztesekor">Teendő propellerfogás elvesztésekor</h3>
+<ol>
+<li>Gázt visszavenni.</li>
+<li>A motort kissé betrimmelni.</li>
+<li>A hajót kiegyenesíteni.</li>
+<li>Megvárni, amíg a propeller ismét tiszta vízben fog.</li>
+<li>Fokozatosan újra terhelni.</li>
+</ol>
+<p>Nem célszerű magas fordulaton tartani a motort abban a reményben, hogy majd magától „visszafog”.</p>
+<hr />
+<h2 id="s1-21">1.21 Prop walk és alacsony sebességű kormányhatás<button class="bm-btn" type="button" data-sec="s1-21" aria-pressed="false" aria-label="Könyvjelző: 1.21 Prop walk és alacsony sebességű kormányhatás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Hátramenetben a propeller forgása oldalirányú farelmozdulást is okozhat. Ezt nevezik <em>prop walk</em>nak (a propeller oldalazó hatásának).</p>
+<p>Hatása függ:</p>
+<ul>
+<li>a propeller forgásirányától;</li>
+<li>külmotor, sterndrive vagy tengelyhajtás használatától;</li>
+<li>a hajótesttől;</li>
+<li>a kormány vagy hajtómű állásától;</li>
+<li>a gázimpulzus nagyságától.</li>
+</ul>
+<p>Külmotornál és sterndrive-nál maga a tolóerő iránya is elfordul, ezért a viselkedés más, mint fix tengelyes hajónál.</p>
+<p>Kis sebességen a siklótest nagy része nem rendelkezik erős iránystabilizáló vízáramlással. A szél könnyen elviszi az orrot vagy a fart. Ilyenkor a rövid, célzott előre- és hátrameneti impulzusok, valamint a kormány előzetes beállítása hatékonyabb lehet, mint a folyamatos nagy gáz.</p>
+<hr />
+<h2 id="s1-22">1.22 Kanyarodás siklásban<button class="bm-btn" type="button" data-sec="s1-22" aria-pressed="false" aria-label="Könyvjelző: 1.22 Kanyarodás siklásban"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Kanyarban a hajónak oldalirányú gyorsulásra van szüksége. A hajótest, a propeller és a kormányzott hajtómű együtt hozza létre a fordulást.</p>
+<p>Sikló motorcsónak általában befelé dől, de a viselkedést befolyásolja:</p>
+<ul>
+<li>a V-szög;</li>
+<li>a sebesség;</li>
+<li>a motortrim;</li>
+<li>a terhelés;</li>
+<li>a propellerfogás;</li>
+<li>a hullámirány.</li>
+</ul>
+<p>Kanyar előtt:</p>
+<ol>
+<li>ellenőrizni kell a környezetet;</li>
+<li>szükség szerint sebességet csökkenteni;</li>
+<li>kerülni kell a hirtelen teljes kormánymozdulatot;</li>
+<li>figyelni kell az utasok helyzetére;</li>
+<li>számítani kell a propeller ventilációjára.</li>
+</ol>
+<p>Túlzott kitrimmelés mellett a propeller könnyebben levegőt foghat. Erősen betrimmelt vagy trimlapozott hajó pedig agresszíven befordulhat és nagy oldalgyorsulást adhat az utasoknak.</p>
+<hr />
+<h2 id="s1-23">1.23 Egy ismeretlen motorcsónak első felmérése<button class="bm-btn" type="button" data-sec="s1-23" aria-pressed="false" aria-label="Könyvjelző: 1.23 Egy ismeretlen motorcsónak első felmérése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Amikor egy kölcsönzőben megkapod a kulcsot, az első tíz perc fontosabb lehet, mint a későbbi végsebesség.</p>
+<h3 id="s1-23--a-parton">A parton</h3>
+<p>Ellenőrizd:</p>
+<ul>
+<li>a maximális személyszámot, tömeget és motorteljesítményt;</li>
+<li>a mentőmellényeket és méretüket;</li>
+<li>a motorleállító működését;</li>
+<li>a kormány teljes útját;</li>
+<li>a gáz- és irányváltókar mozgását;</li>
+<li>az üzemanyag mennyiségét és szellőzését;</li>
+<li>a propellert és hajtóművet;</li>
+<li>a fenékvíz állapotát;</li>
+<li>a bilgepumpát (fenékvízszivattyút);</li>
+<li>a horgonyt, kötelet és fendert;</li>
+<li>a tűzoltó készüléket;</li>
+<li>a navigációs és kommunikációs eszközt;</li>
+<li>a kölcsönző útvonal- és távolságkorlátozásait.</li>
+</ul>
+<h3 id="s1-23--motorinditas-utan">Motorindítás után</h3>
+<p>Figyeld:</p>
+<ul>
+<li>az ellenőrző hűtővízsugarat, ha van;</li>
+<li>a műszereket és figyelmeztető lámpákat;</li>
+<li>a szokatlan zajt vagy szagot;</li>
+<li>az alapjárat egyenletességét;</li>
+<li>a kormányreakciót;</li>
+<li>az előre–üres–hátra kapcsolást.</li>
+</ul>
+<h3 id="s1-23--nyilt-biztonsagos-vizen">Nyílt, biztonságos vízen</h3>
+<p>Kis sebességtől fokozatosan vizsgáld:</p>
+<ul>
+<li>merre húz a hajó;</li>
+<li>van-e szokatlan vibráció;</li>
+<li>egyenesen áll-e;</li>
+<li>normálisan kerül-e siklásba;</li>
+<li>hogyan reagál a trimre;</li>
+<li>jelentkezik-e porpoising;</li>
+<li>elveszíti-e a propellerfogást kanyarban;</li>
+<li>ésszerű-e a fordulatszám és a sebesség kapcsolata (a GPS földhöz viszonyított sebességét áramlatban óvatosan értelmezd).</li>
+</ul>
+<p>A cél nem a végsebesség megállapítása, hanem annak ellenőrzése, hogy a hajó kiszámíthatóan és hibajel nélkül működik-e.</p>
+<hr />
+<h2 id="s1-24">1.24 Gyakori hibás következtetések<button class="bm-btn" type="button" data-sec="s1-24" aria-pressed="false" aria-label="Könyvjelző: 1.24 Gyakori hibás következtetések"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s1-24--szeles-ezert-nem-borulhat-fel">„Széles, ezért nem borulhat fel.”</h3>
+<p>A szélesség csak egy tényező. Magas súlypont, vízbetörés, nagy nyílások vagy kedvezőtlen hullámhelyzet mellett széles hajó is elveszítheti stabilitását.</p>
+<h3 id="s1-24--a-hab-miatt-elsullyeszthetetlen-tehat-biztonsagb">„A hab miatt elsüllyeszthetetlen, tehát biztonságban vagyunk.”</h3>
+<p>A hab segíthet a felszínen tartani az elárasztott hajót, de nem garantál megfelelő úszási helyzetet vagy motorozhatóságot.</p>
+<h3 id="s1-24--a-trim-gombbal-minden-hullam-megoldhato">„A trim gombbal minden hullám megoldható.”</h3>
+<p>A trim finomhangoló eszköz. A veszélyesen nagy sebességet nem kompenzálja.</p>
+<h3 id="s1-24--nagyobb-pitch-mindig-nagyobb-vegsebesseget-ad">„Nagyobb pitch mindig nagyobb végsebességet ad.”</h3>
+<p>Csak akkor, ha a motor a megfelelő fordulatszám-tartományban képes megforgatni.</p>
+<h3 id="s1-24--felugrott-a-fordulatszam-tehat-kavital">„Felugrott a fordulatszám, tehát kavitál.”</h3>
+<p>Éles kanyarban vagy kitrimmelt motornál gyakrabban ventiláció történik.</p>
+<h3 id="s1-24--a-maximalis-szemelyszam-alatt-vagyunk-tehat-nem-">„A maximális személyszám alatt vagyunk, tehát nem lehet túlterhelt.”</h3>
+<p>A csomagok, üzemanyag, valós testtömeg és terheléseloszlás ugyanúgy számít.</p>
+<hr />
+<h2 id="az-1-fejezet-mentalis-modellje">Az 1. fejezet mentális modellje<button class="bm-btn" type="button" data-sec="az-1-fejezet-mentalis-modellje" aria-pressed="false" aria-label="Könyvjelző: Az 1. fejezet mentális modellje"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>Hidrosztatikus úszási egyensúlyban (nyugalomban vagy lassú, vízkiszorításos haladásnál) a hajó akkora tömegű vizet szorít ki, mint a saját teljes tömege. Siklásban a hajót részben a dinamikus hidrodinamikai erő hordozza, ezért kevesebb vizet szorít ki.</li>
+<li>Nemcsak a tömeg, hanem annak helye is számít.</li>
+<li>A stabilitást erők, erőkarok és visszatérítő nyomatékok hozzák létre.</li>
+<li>A szabadon mozgó víz sokkal veszélyesebb, mint ugyanaz a tömeg rögzítve.</li>
+<li>A siklás megváltozott erőegyensúly, nem egyetlen sebességérték.</li>
+<li>A dinamikus terhelések gyorsan nőnek a sebességgel.</li>
+<li>A motortrim, trimlap és terheléselosztás együtt határozza meg a futási helyzetet.</li>
+<li>A propeller csak akkor működik jól, ha megfelelő terheléssel és tiszta vízáramlásban dolgozik.</li>
+<li>A gyártói korlát felső határ, nem automatikus ajánlott üzemi állapot.</li>
+<li>Ismeretlen hajót fokozatosan, biztonságos vízen kell megismerni.</li>
+</ol>
+<hr />
+<h2 id="ellenorzo-feladatok">Ellenőrző feladatok<button class="bm-btn" type="button" data-sec="ellenorzo-feladatok" aria-pressed="false" aria-label="Könyvjelző: Ellenőrző feladatok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="ellenorzo-feladatok--1-feladat-vizkiszoritas">1. feladat – Vízkiszorítás</h3>
+<p>Egy 1500 kg teljes tömegű hajó nyugalomban, úszási egyensúlyban mekkora térfogatú vizet szorít ki édesvízben és 1025 kg/m³ sűrűségű tengervízben?</p>
+<h4 id="ellenorzo-feladatok--megoldas">Megoldás</h4>
+<p>Édesvíz:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1000</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1500</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">500</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Tengervíz:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1025</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1500</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">463</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>A különbség körülbelül 36,6 liter.</p>
+<h3 id="ellenorzo-feladatok--2-feladat-szabad-felszin">2. feladat – Szabad felszín</h3>
+<p>Miért veszélyesebb 40 liter víz szabadon a cockpitban, mint ugyanaz a 40 liter egy keskeny, lezárt tartályban?</p>
+<h4 id="ellenorzo-feladatok--megoldas-2">Megoldás</h4>
+<p>A tömeg közel azonos, ezért a víz tömegéből és súlypontjából adódó hatás is hasonló. A különbség a szabad felszínben van: a cockpit széles, szabad felszínén a víz dőléskor az alacsonyabb oldalra áramlik, oldalra tolja a rendszer súlypontját, és tovább növeli a dőlést. A szabadfelszín-korrekció a felület szélességének harmadik hatványával arányos, ezért egy például 1,8 m széles cockpitpadlón szétterülő vékony vízréteg hatása nagyságrendekkel nagyobb lehet, mint ugyanannyi vízé egy 0,3 m széles tartályban: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">8/0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">3</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">216</span></span></span></span></span>-szoros, azonos hossz mellett. A teljesen tele, lezárt tartályban pedig nincs szabad felszín, így statikus szabadfelszín-korrekció sem. Vékony rétegnél nagyobb dőlésnél a víz egy része az alacsony oldalon gyűlik össze; ekkor a képlet már csak közelítés, de a következtetés ugyanaz: a szabad vizet azonnal el kell távolítani.</p>
+<h3 id="ellenorzo-feladatok--3-feladat-dinamikus-nyomas">3. feladat – Dinamikus nyomás</h3>
+<p>Mi történik az elméleti dinamikus nyomással, ha a sebesség 10 csomóról 15 csomóra nő?</p>
+<h4 id="ellenorzo-feladatok--megoldas-3">Megoldás</h4>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7401em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">25</span></span></span></span></span></div>
+<p>A dinamikus nyomás 2,25-szörösére nő, ha minden más változatlan lenne.</p>
+<h3 id="ellenorzo-feladatok--4-feladat-propellerfogas">4. feladat – Propellerfogás</h3>
+<p>Kanyarban hirtelen felugrik a motorfordulat, de a hajó elveszíti a gyorsítását. Mi a valószínűbb jelenség és mi a teendő?</p>
+<h4 id="ellenorzo-feladatok--megoldas-4">Megoldás</h4>
+<p>Valószínűleg ventiláció. Gázt vissza kell venni, a hajót kiegyenesíteni, szükség szerint betrimmelni, megvárni a propellerfogás visszatérését, majd fokozatosan gyorsítani.</p>
+<h3 id="ellenorzo-feladatok--5-feladat-terhelhetoseg">5. feladat – Terhelhetőség</h3>
+<p>Miért nem jelenti a „hat személyes” adattábla azt, hogy hat emberrel minden tengeri helyzetben biztonságos a hajó?</p>
+<h4 id="ellenorzo-feladatok--megoldas-5">Megoldás</h4>
+<p>Mert az adattábla nem írja le a személyek tényleges tömegét, a csomagokat, az eloszlást, a hullámzást, a szabadoldal változását, a siklási képességet és a szükséges biztonsági tartalékot.</p>
+<h3 id="ellenorzo-feladatok--6-feladat-pitch">6. feladat – Pitch</h3>
+<p>Egy hajó az előírt teljesgáz-fordulatszám alsó határát sem éri el, lassan gyorsul és nehezen kerül siklásba. Melyik propellerprobléma lehet az egyik ok?</p>
+<h4 id="ellenorzo-feladatok--megoldas-6">Megoldás</h4>
+<p>Túl nagy emelkedésű propeller, feltéve, hogy a motor, hajótest, terhelés és üzemanyag-rendszer egyébként megfelelő.</p>
+<hr />
+<h2 id="forrasok">Források<button class="bm-btn" type="button" data-sec="forrasok" aria-pressed="false" aria-label="Könyvjelző: Források"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>MIT OpenCourseWare: <em>Engineering Mechanics II – Hydrostatics and Stability</em><br />
+https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/resources/recitation2/</li>
+<li>MIT OpenCourseWare: <em>Marine Hydrodynamics</em><br />
+https://ocw.mit.edu/courses/2-20-marine-hydrodynamics-13-021-spring-2005/pages/lecture-notes/</li>
+<li>U.S. Coast Guard: <em>Safe Loading and Flotation Compliance Guidelines</em><br />
+https://uscgboating.org/regulations/compliance-guidelines-safeloading.php</li>
+<li>U.S. Coast Guard: <em>Flotation</em><br />
+https://www.uscgboating.org/assets/PDF/downloads/FLOTATION.pdf</li>
+<li>Mercury Marine: <em>How to Trim Your Outboard for Optimal Performance</em><br />
+https://www.mercurymarine.com/us/en/lifestyle/dockline/how-to-trim-your-outboard-for-optimal-performance</li>
+<li>Mercury Marine: <em>Prop Bites – Prop Diameter and Pitch</em><br />
+https://www.mercurymarine.com/ca/en/lifestyle/dockline/prop-bites-prop-diameter-and-pitch1</li>
+<li>ITTC: <em>Model-Scale Propeller Cavitation Noise Measurements</em><br />
+https://ittc.info/media/1846/75-02-03-032.pdf</li>
+</ol>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=1">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><a class="btn" rel="prev" href="ch00.html">‹ Előszó és 0. fejezet</a><a class="btn" rel="next" href="ch02.html">2. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>

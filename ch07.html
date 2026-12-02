@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>7. fejezet – Hullámos víz haladó szinten</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">7. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="7">
+<h1 id="7-fejezet-hullamos-viz-halado-szinten">7. fejezet – Hullámos víz haladó szinten</h1>
+<p><em>A hullámkezelés nem egyetlen „jó sebesség” megtalálása</em></p>
+<p>Hullámos vízen a hajóvezető egyszerre szabályozza:</p>
+<ul>
+<li>a sebességet;</li>
+<li>a hullámhoz viszonyított irányt;</li>
+<li>a motortrimet;</li>
+<li>a trimlapokat;</li>
+<li>a terhelés eloszlását;</li>
+<li>a hajó és a hullám találkozási időzítését.</li>
+</ul>
+<p>A cél nem az, hogy a hajó mindenáron siklásban maradjon, és nem is az, hogy a lehető leglassabban haladjon. A cél:</p>
+<blockquote>
+<p><strong>a hajó kontrollálható mozgásban tartása úgy, hogy ne alakuljon ki túlzott ütés, orrbefúródás, propellerfogás-vesztés, oldalirányú megcsúszás vagy rezonancia.</strong></p>
+</blockquote>
+<p>A hullámosvízi vezetés folyamatos visszacsatolás:</p>
+<ol>
+<li>megfigyeled a következő hullámcsoportot;</li>
+<li>beállítod az irányt és sebességet;</li>
+<li>érzed, hogyan reagál a hajó;</li>
+<li>kis lépésben módosítasz;</li>
+<li>újraértékelsz.</li>
+</ol>
+<p>Aki csak a gázkart nézi, már lemaradt a tengerről.</p>
+<hr />
+<h2 id="s7-1">7.1 A hullámirányok neve a hajóhoz képest<button class="bm-btn" type="button" data-sec="s7-1" aria-pressed="false" aria-label="Könyvjelző: 7.1 A hullámirányok neve a hajóhoz képest"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p><a class="fig-link" href="figures/fig_07_hullamiranyok.png" target="_blank" rel="noopener"><img class="fig" src="figures/fig_07_hullamiranyok.png" alt="Ábra 7.1 – A hullámirányok neve a hajóhoz képest" loading="lazy" decoding="async"></a></p>
+<p><em>7.1. ábra – Hullámirányok: head sea (α ≈ 0°), bow sea (30–60°), beam sea (90°), quartering sea (120–150°), following sea (180°); a nyilak a terjedési irányt mutatják, α a <a class="xref" href="ch07.html#s7-2">7.2</a> szerint</em></p>
+<h3 id="s7-1--head-sea-szembol-jovo-tenger">Head sea – szemből jövő tenger</h3>
+<p>A hullámok közel az orr irányából érkeznek.</p>
+<p>Jellemző:</p>
+<ul>
+<li>rövid találkozási periódus;</li>
+<li>erős pitch;</li>
+<li>slamming;</li>
+<li>permet;</li>
+<li>sebességvesztés;</li>
+<li>propeller időszakos tehermentesülése.</li>
+</ul>
+<h3 id="s7-1--bow-sea-orr-negyedbol-erkezo-tenger">Bow sea – orr-negyedből érkező tenger</h3>
+<p>A hullám ferdén, az orr egyik oldala felől érkezik.</p>
+<p>Jellemző:</p>
+<ul>
+<li>kisebb közvetlen ütés, mint pontosan szemből;</li>
+<li>pitch és roll együtt;</li>
+<li>oldalirányú eltérés;</li>
+<li>szárazabb vagy vizesebb oldal a testformától függően.</li>
+</ul>
+<h3 id="s7-1--beam-sea-oldalhullam">Beam sea – oldalhullám</h3>
+<p>A hullám közel merőlegesen az oldalra érkezik.</p>
+<p>Jellemző:</p>
+<ul>
+<li>roll;</li>
+<li>utasok oldalirányú terhelése;</li>
+<li>dőlés és esetleges vízbetörés;</li>
+<li>rezonancia lehetősége.</li>
+</ul>
+<h3 id="s7-1--quartering-sea-far-negyedbol-erkezo-tenger">Quartering sea – far-negyedből érkező tenger</h3>
+<p>A hullám hátulról és oldalról érkezik.</p>
+<p>Jellemző:</p>
+<ul>
+<li>yaw és roll;</li>
+<li>far megemelése;</li>
+<li>broaching-veszély;</li>
+<li>változó propellerterhelés;</li>
+<li>nehéz egyenesfutás.</li>
+</ul>
+<h3 id="s7-1--following-sea-koveto-tenger">Following sea – követő tenger</h3>
+<p>A hullámok közel a hajó haladási irányával azonos irányban mozognak.</p>
+<p>Jellemző:</p>
+<ul>
+<li>hosszabb találkozási periódus;</li>
+<li>surf-riding;</li>
+<li>orrbefúródás;</li>
+<li>broaching;</li>
+<li>a hullámhegy és a hajó sebességének veszélyes közelítése.</li>
+</ul>
+<hr />
+<h2 id="s7-2">7.2 Találkozási periódus és a hajó válasza<button class="bm-btn" type="button" data-sec="s7-2" aria-pressed="false" aria-label="Könyvjelző: 7.2 Találkozási periódus és a hajó válasza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajó nem feltétlenül az előrejelzés (forecast) szerinti periódust érzi. A találkozási periódus függ a hajó sebességétől és a hullámiránytól.</p>
+<p>Szemből:</p>
+<ul>
+<li>a hajó és hullám közeledik egymáshoz;</li>
+<li>csökken a találkozási periódus;</li>
+<li>sűrűbbek az ütések.</li>
+</ul>
+<p>Hátulról:</p>
+<ul>
+<li>a hajó együtt halad a hullámmal;</li>
+<li>amíg a hajó lassabb a hullámhegynél, a gyorsítással nő a találkozási periódus, és a hajó hosszabb ideig marad a hullámoldalon;</li>
+<li>ha a hajó gyorsabb a hullámhegynél, ő előzi a hullámokat, és a további gyorsítással a találkozási periódus ismét csökken;</li>
+<li>közel azonos sebességnél a periódus elméletileg végtelenné nő: ez nem nyugodt üzemállapot, hanem a surf-riding és a broaching tartománya (<a class="xref" href="ch02.html#s2-20">2.20</a>, <a class="xref" href="ch07.html#s7-10">7.10</a>, <a class="xref" href="ch07.html#s7-11">7.11</a>).</li>
+</ul>
+<p>A <a class="xref" href="ch02.html#s2-19">2.19</a> alfejezetben bemutatott általános alak:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.45em;"><span style="top:-3.45em;"><span class="pstrut" style="height:4.4em;"></span><span style="width:0.333em;height:2.400em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.333em" height="2.400em" viewBox="0 0 333 2400"><path d="M145 15 v585 v1200 v585 c2.667,10,9.667,15,21,15
+c10,0,16.667,-5,20,-15 v-585 v-1200 v-585 c-2.667,-10,-9.667,-15,-21,-15
+c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.95em;"><span></span></span></span></span></span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">T</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">L</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.45em;"><span style="top:-3.45em;"><span class="pstrut" style="height:4.4em;"></span><span style="width:0.333em;height:2.400em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.333em" height="2.400em" viewBox="0 0 333 2400"><path d="M145 15 v585 v1200 v585 c2.667,10,9.667,15,21,15
+c10,0,16.667,-5,20,-15 v-585 v-1200 v-585 c-2.667,-10,-9.667,-15,-21,-15
+c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.95em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2019em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span></span></span></span></span> a hullám periódusa másodpercben, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span></span> a <strong>hullámhossz</strong> méterben (nem a hajó hossza!), <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> a hajó sebessége <strong>méter per másodpercben</strong>, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span></span></span></span></span> pedig a hajó orrának iránya és az az irány közötti szög, <strong>ahonnan a hullám érkezik</strong>: 0° szemből, 90° oldalról, 180° hátulról. Ez ugyanaz a konvenció, mint a <a class="xref" href="ch02.html#s2-19">2.19</a> alfejezetben.</p>
+<p><a class="fig-link" href="figures/fig_07_alfa.png" target="_blank" rel="noopener"><img class="fig" src="figures/fig_07_alfa.png" alt="Ábra 7.2 – Az α szög mérése" loading="lazy" decoding="async"></a></p>
+<p><em>7.2. ábra – Az α szög: a hajóorr iránya és a hullám érkezési iránya közötti szög; a tarajjal bezárt szög ennek kiegészítője (90° − α)</em></p>
+<p>Figyelem: a tarajhoz mért szög ennek a kiegészítője. Ha az orr 30°-kal tér el a hullám érkezési irányától (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">3</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span>), akkor a hajó tengelye 60°-os szöget zár be a tarajjal. A két szöget nem szabad felcserélni.</p>
+<blockquote>
+<p><strong>Mértékegység-figyelmeztetés.</strong> Ez az alak kizárólag SI-egységekkel érvényes. Ha <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span>-t csomóban helyettesíted be, a sebességtag kb. 1,94-szer túl nagy lesz (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord text"><span class="mord">csom</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">514</span><span class="mspace"> </span><span class="mord text"><span class="mord">m/s</span></span></span></span></span></span>). Az, hogy ez a végeredményben mekkora hibát okoz, a helyzettől függ: oldalhullámnál (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4831em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span>) szinte semmit, lassú hajónál hosszú hullámban keveset, gyors hajónál rövid szemből jövő hullámban akár közel kétszereset, követő hullámban pedig teljesen hamis, akár ellenkező előjelű eredményt. Csomóval a <a class="xref" href="ch02.html#s2-19">2.19</a> dobozolt közelítését kell használni:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.4411em;vertical-align:-0.95em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.45em;"><span style="top:-3.45em;"><span class="pstrut" style="height:4.4em;"></span><span style="width:0.333em;height:2.400em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.333em" height="2.400em" viewBox="0 0 333 2400"><path d="M145 15 v585 v1200 v585 c2.667,10,9.667,15,21,15
+c10,0,16.667,-5,20,-15 v-585 v-1200 v-585 c-2.667,-10,-9.667,-15,-21,-15
+c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.95em;"><span></span></span></span></span></span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">3</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.45em;"><span style="top:-3.45em;"><span class="pstrut" style="height:4.4em;"></span><span style="width:0.333em;height:2.400em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.333em" height="2.400em" viewBox="0 0 333 2400"><path d="M145 15 v585 v1200 v585 c2.667,10,9.667,15,21,15
+c10,0,16.667,-5,20,-15 v-585 v-1200 v-585 c-2.667,-10,-9.667,-15,-21,-15
+c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.95em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Ebben <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> csomóban, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span></span></span></span></span> másodpercben értendő.</p>
+</blockquote>
+<p>A gyakorlati jelentés:</p>
+<blockquote>
+<p>Ugyanazon a tengeren az irány vagy sebesség kis változtatása teljesen megváltoztathatja a hajó mozgásának ritmusát.</p>
+</blockquote>
+<hr />
+<h2 id="s7-3">7.3 Saját lengésidő és rezonancia<button class="bm-btn" type="button" data-sec="s7-3" aria-pressed="false" aria-label="Könyvjelző: 7.3 Saját lengésidő és rezonancia"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajónak van természetes mozgási ritmusa:</p>
+<ul>
+<li>roll periódus;</li>
+<li>pitch periódus;</li>
+<li>heave válasz;</li>
+<li>szerkezeti rezgés.</li>
+</ul>
+<p>Ha a hullámok találkozási periódusa közel kerül valamelyik természetes periódushoz, a mozgás hullámról hullámra erősödhet. Ezt rezonanciának vagy szinkron gerjesztésnek tekinthetjük.</p>
+<h3 id="s7-3--roll-rezonancia">Roll rezonancia</h3>
+<p>Oldalhullámban a hajó minden új hullámtól akkor kap lökést, amikor az előző dőlés még nem csillapodott. A roll amplitúdó nőhet.</p>
+<p>Jelek:</p>
+<ul>
+<li>minden második vagy harmadik dőlés nagyobb;</li>
+<li>a hajó nem tér vissza nyugodtan középhelyzetbe;</li>
+<li>a laza tárgyak oldalról oldalra csapódnak;</li>
+<li>az utasok már kapaszkodva sem stabilak.</li>
+</ul>
+<p>Teendő:</p>
+<ul>
+<li>sebesség változtatása;</li>
+<li>irány változtatása;</li>
+<li>terhelés középre és alacsonyra;</li>
+<li>kerülni a pontos oldalhullámot.</li>
+</ul>
+<h3 id="s7-3--pitch-rezonancia">Pitch rezonancia</h3>
+<p>Szemből vagy ferdén érkező hullámok a hajót ismétlődően bólintják. A hajó egyre magasabbra emeli az orrát, majd egyre mélyebbre esik.</p>
+<p>Teendő gyakran:</p>
+<ul>
+<li>sebesség jelentős csökkentése;</li>
+<li>kissé ferdébb hullámkeresztezés;</li>
+<li>trim módosítása;</li>
+<li>sikló és átmeneti üzem közötti másik sebességtartomány választása.</li>
+</ul>
+<p>Nem mindig a kisebb sebesség a jobb, ha az pont a rezonáns tartományban tartja a hajót. Néha kis további lassítás vagy – csak megfelelő tengeri tér és hajó esetén – kis gyorsítás szakítja meg a ritmust.</p>
+<hr />
+<h2 id="s7-4">7.4 Slamming<button class="bm-btn" type="button" data-sec="s7-4" aria-pressed="false" aria-label="Könyvjelző: 7.4 Slamming"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A slamming akkor jelentkezik, amikor a hajótest egy része kiemelkedik vagy tehermentesül, majd nagy relatív sebességgel visszacsapódik a vízre.</p>
+<p>A dinamikus nyomás:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord mathnormal">ρ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">re</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">ρ</span></span></span></span></span> a víz sűrűsége (tengervíznél kb. <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord">1025</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">kg/</span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span>), <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">re</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> pedig a hajótest és a vízfelszín közötti relatív becsapódási sebesség.</p>
+<p>A nyomás a relatív sebesség négyzetével nő: 10%-kal nagyobb becsapódási sebesség kb. 21%-kal, 40%-kal nagyobb sebesség már közel kétszeres nyomást jelent. A relatív becsapódási sebesség kis növekedése is aránytalanul nagy nyomásnövekedést okoz.</p>
+<h3 id="s7-4--jelek">Jelek</h3>
+<ul>
+<li>éles, kemény ütés;</li>
+<li>szerkezeti dörrenés;</li>
+<li>műszerek és tárgyak rázkódása;</li>
+<li>utasok elemelkedése az ülésről;</li>
+<li>motorfordulat pillanatnyi felugrása;</li>
+<li>propeller újrafogásakor rángatás.</li>
+</ul>
+<h3 id="s7-4--kovetkezmenyek">Következmények</h3>
+<ul>
+<li>utassérülés;</li>
+<li>gerinc-, stringer- vagy laminátumkárosodás;</li>
+<li>konzol és akkumulátor kilazulása;</li>
+<li>motorbak- és farfalterhelés;</li>
+<li>elektronikai csatlakozások hibája;</li>
+<li>üzemanyagrendszer levegőszívása.</li>
+</ul>
+<h3 id="s7-4--beavatkozas">Beavatkozás</h3>
+<p>Elsődlegesen:</p>
+<ol>
+<li>sebesség vissza;</li>
+<li>hullámhoz viszonyított irány finomítása;</li>
+<li>motor enyhe betrimmelése, ha az orr túl magas és lapos fenékfelületre esik;</li>
+<li>utasok a hajó közepe és fara felé, de nem túlzottan hátra;</li>
+<li>trimlap csak kis lépésekben.</li>
+</ol>
+<p>A cél nem az orr teljes lenyomása. Túl sok orrtrim miatt a hajó mélyen belefúródhat a következő hullámba.</p>
+<hr />
+<h2 id="s7-5">7.5 Airborne állapot és visszaérkezés<button class="bm-btn" type="button" data-sec="s7-5" aria-pressed="false" aria-label="Könyvjelző: 7.5 Airborne állapot és visszaérkezés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha a hajó teljesen vagy részben elhagyja a vizet:</p>
+<ul>
+<li>a propeller tehermentesül;</li>
+<li>a fordulatszám felugorhat;</li>
+<li>a kormányhatás megszűnik vagy jelentősen csökken;</li>
+<li>a hajó levegőben nem irányítható úgy, mint vízen;</li>
+<li>a visszaérkezési szög dönti el a terhelést.</li>
+</ul>
+<h3 id="s7-5--mit-ne-tegyel">Mit ne tegyél?</h3>
+<ul>
+<li>ne tarts teljes gázt;</li>
+<li>ne rántsd el a kormányt abban a hitben, hogy levegőben fordul;</li>
+<li>ne várd meg az ismétlődő ugrásokat.</li>
+</ul>
+<h3 id="s7-5--mit-tegyel">Mit tegyél?</h3>
+<ul>
+<li>gáz vissza még a következő hullám előtt;</li>
+<li>kormány közel egyenes;</li>
+<li>stabil ülőhely és kapaszkodás;</li>
+<li>sebesség olyan szintre csökkentése, ahol a hajó követi, nem átugorja a hullámot.</li>
+</ul>
+<p>A propeller nagy fordulaton történő újrafogása hajtómű- és motorterhelést okozhat.</p>
+<hr />
+<h2 id="s7-6">7.6 Head sea kezelése<button class="bm-btn" type="button" data-sec="s7-6" aria-pressed="false" aria-label="Könyvjelző: 7.6 Head sea kezelése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Szemből jövő hullámban a fő cél:</p>
+<ul>
+<li>megakadályozni az elrugaszkodást;</li>
+<li>elkerülni a lapos fenékfelületre történő leesést;</li>
+<li>fenntartani a kormány- és propellerkontrollt.</li>
+</ul>
+<h3 id="s7-6--sebesseg">Sebesség</h3>
+<p>A jó sebesség lehet:</p>
+<ul>
+<li>siklás alatt, de irányítható átmeneti üzem;</li>
+<li>alacsony siklási sebesség;</li>
+<li>nagy hullámban vízkiszorításos jellegű lassú haladás.</li>
+</ul>
+<p>Nincs univerzális érték. A helyes jel az, hogy:</p>
+<ul>
+<li>a hajó nem ugrik;</li>
+<li>az orr nem temetődik;</li>
+<li>a propeller nem szabadul ki;</li>
+<li>az utasok a helyükön maradnak;</li>
+<li>a következő hullámra marad reakcióidő.</li>
+</ul>
+<h3 id="s7-6--irany">Irány</h3>
+<p>Pontos head sea esetén minden hullámot teljes szélességben kapsz. Enyhe ferde szög:</p>
+<ul>
+<li>csökkentheti a közvetlen ütést;</li>
+<li>hosszabb időre osztja a hullámon áthaladást;</li>
+<li>pitch helyett pitch és roll kombinációt ad.</li>
+</ul>
+<p>Túl nagy ferdeség azonban veszélyes oldalhullámmá válhat.</p>
+<h3 id="s7-6--trim">Trim</h3>
+<p>Általános kiindulás:</p>
+<ul>
+<li>kissé betrimmelt motor;</li>
+<li>csak annyira, hogy az élesebb orr-rész dolgozzon;</li>
+<li>nem annyira, hogy az orr beleszúrjon a hullámba.</li>
+</ul>
+<p>A trimlapokkal az orr lejjebb hozható, de követő hullámban vagy hirtelen lassításkor vissza kell venni belőlük.</p>
+<h3 id="s7-6--gazkezeles">Gázkezelés</h3>
+<p>Nagyobb, jól látható hullám előtt:</p>
+<ul>
+<li>gáz enyhén vissza az emelkedés előtt;</li>
+<li>hullámhegyen ne legyen túl nagy propellerterhelés;</li>
+<li>lefelé érkezéskor fokozatos gáz, hogy a hajó kontrolláltan haladjon tovább.</li>
+</ul>
+<p>Kis, sűrű chopban minden hullámra külön gázt kezelni lehetetlen; ilyenkor stabil, csökkentett sebességet kell találni.</p>
+<hr />
+<h2 id="s7-7">7.7 Bow sea és „tacking” motorcsónakkal<button class="bm-btn" type="button" data-sec="s7-7" aria-pressed="false" aria-label="Könyvjelző: 7.7 Bow sea és „tacking” motorcsónakkal"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha közvetlenül szemből a tenger túl kemény, lehet ferde szakaszokban haladni:</p>
+<p><a class="fig-link" href="figures/fig_07_cikkcakk.png" target="_blank" rel="noopener"><img class="fig" src="figures/fig_07_cikkcakk.png" alt="Ábra 7.3 – Cikcakk haladás bow sea-ben" loading="lazy" decoding="async"></a></p>
+<p><em>7.3. ábra – Cikcakk haladás: ferde szakaszok a célirány körül, irányváltás nagyobb hullámcsoportok között (vázlat)</em></p>
+<p>Ez nem vitorlás értelemben vett cirkálás, hanem az ütések csökkentése.</p>
+<p>Előny:</p>
+<ul>
+<li>kisebb közvetlen becsapódás;</li>
+<li>a hajó hosszabb úton, de kezelhetőbben halad;</li>
+<li>a hullámhegy nem egyszerre éri a teljes orrot.</li>
+</ul>
+<p>Kockázat:</p>
+<ul>
+<li>nő a roll;</li>
+<li>az egyik oldal több permetet kap;</li>
+<li>forduláskor rövid ideig oldalhullámba kerülhetsz;</li>
+<li>lee shore felé sodródhatsz;</li>
+<li>a teljes útvonal hosszabb és több üzemanyagot igényel.</li>
+</ul>
+<p>Irányváltást nagyobb hullámcsoportok között, elegendő tengeri térrel kell végrehajtani.</p>
+<hr />
+<h2 id="s7-8">7.8 Beam sea kezelése<button class="bm-btn" type="button" data-sec="s7-8" aria-pressed="false" aria-label="Könyvjelző: 7.8 Beam sea kezelése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Oldalhullámban a hajó rollja dominál.</p>
+<h3 id="s7-8--kockazatok">Kockázatok</h3>
+<ul>
+<li>utasok kiesése vagy sérülése;</li>
+<li>tárgyak elmozdulása;</li>
+<li>alacsony oldalon víz bejutása;</li>
+<li>propellerfogás változása;</li>
+<li>rezonáns roll;</li>
+<li>kiszámíthatatlan hullámtörés.</li>
+</ul>
+<h3 id="s7-8--teendo">Teendő</h3>
+<ul>
+<li>kerüld a pontosan 90 fokos hullámirányt, ha a roll nő;</li>
+<li>válts enyhe bow- vagy quartering sea irányra;</li>
+<li>lassíts vagy változtass sebességet a rezonancia megszakítására;</li>
+<li>utasok középen, alacsonyan;</li>
+<li>ajtók, rekeszek, csomagok rögzítve;</li>
+<li>növeld a vízbetörési tartalékot.</li>
+</ul>
+<p>A „széles hajó nem dől” állítás tévhit. A széles, merev hajó kisebb szögben, de gyorsabban és nagyobb oldalgyorsulással térhet vissza.</p>
+<hr />
+<h2 id="s7-9">7.9 Following sea kezelése<button class="bm-btn" type="button" data-sec="s7-9" aria-pressed="false" aria-label="Könyvjelző: 7.9 Following sea kezelése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Követő tengeren a hullámok hátulról emelik és gyorsítják a hajót.</p>
+<h3 id="s7-9--a-veszelyes-folyamat">A veszélyes folyamat</h3>
+<ol>
+<li>a hullám megemeli a fart;</li>
+<li>a hajó lefelé gyorsul a hullám elülső oldalán;</li>
+<li>a kormány és propeller terhelése megváltozik;</li>
+<li>az orr az előtte lévő hullámvölgybe ér;</li>
+<li>a hajó lelassul vagy az orr megfog;</li>
+<li>a far továbbra is oldalra és előre tolódik;</li>
+<li>broach vagy stuffing alakulhat ki.</li>
+</ol>
+<h3 id="s7-9--sebessegvalasztas">Sebességválasztás</h3>
+<p>Két alapvető stratégia lehet:</p>
+<h4 id="s7-9--a-hullamoknal-lassabban">A hullámoknál lassabban</h4>
+<p>A hullámok utolérik a hajót. A hajó átengedi őket maga alatt.</p>
+<p>Fontos:</p>
+<ul>
+<li>legyen elég kormányhatás;</li>
+<li>ne álljon keresztbe;</li>
+<li>a far ne vegyen fel vizet;</li>
+<li>a hullám érkezése előtt legyen megfelelő irány.</li>
+</ul>
+<h5 id="s7-9--pooping-amikor-a-hullam-a-farra-tor">Pooping – amikor a hullám a farra tör</h5>
+<p>Ha a hajó <strong>túl lassan</strong> halad követő tengerben, az utolérő hullám nem emeli meg a fart, hanem <strong>rátörhet</strong>. Ezt nevezik <em>poopingnak</em>. Kis, alacsony tükrű, motorkivágásos vagy nyitott tükrű hajón ez az egyik legfontosabb vízbetörési út, mert a far a legalacsonyabb pont, és a követő hullám éppen ott érkezik.</p>
+<p>Miért veszélyes:</p>
+<ul>
+<li>a betört víz azonnal a far felé fut, tehát <strong>még mélyebbre nyomja a fart</strong>, és a következő hullám még könnyebben tör be – ez öngerjesztő folyamat;</li>
+<li>a szabadfelszín-hatás rontja a stabilitást (<a class="xref" href="ch01.html#s1-8">1.8</a>);</li>
+<li>a víz elöntheti a motoraknát, a külmotor burkolatának légbeömlőjét vagy a beépített motor szellőzőnyílását, ami motorleállást okoz épp akkor, amikor a legnagyobb szükség van rá;</li>
+<li>az önürítő cockpit lefolyói ekkora vízmennyiséget nem tudnak elég gyorsan elvezetni.</li>
+</ul>
+<p>Mit kell tenni:</p>
+<ul>
+<li><strong>ne engedd, hogy a hajó túl lassúvá váljon</strong> követő tengerben – a hullámoknál lassabban haladni nem azt jelenti, hogy alig haladunk;</li>
+<li>tartsd a fart a hullámhoz képest megfelelő szögben, ne hagyd keresztbe állni;</li>
+<li>ne engedd, hogy a tükör- és motoraknai nyílások nyitva legyenek;</li>
+<li>ha egyszer víz került be, <strong>azonnal kezeld</strong> – szivattyú, lefolyó ellenőrzése –, mert a második hullám ugyanoda érkezik;</li>
+<li>ha ismétlődik, a követő tengeri haladás stratégiáját kell megváltoztatni, nem a sebességet finomhangolni.</li>
+</ul>
+<blockquote>
+<p><strong>Súlyáthelyezés óvatosan.</strong> Elárasztott farnál kézenfekvő a terhelést előrébb vinni, hogy a far kiemelkedjen. Ez azonban <strong>csak akkor</strong> segít, ha az orr nem fúródik, és a hajó irányítható. Ha a hajó közben orral is betúr (stuffing), vagy a far oldalra kezd kitörni, az előre vitt súly éppen az orrot terheli tovább, és a broach felé tolhatja a hajót. A személyzet áthelyezése hullámzásban önmagában is esés- és vízbeesés-kockázat.</p>
+</blockquote>
+<h4 id="s7-9--dontesi-agak-koveto-tengerben">Döntési ágak követő tengerben</h4>
+<p>Nincs egyetlen, minden hajóra érvényes trim-, terhelés- és sebességrecept. A döntés azon múlik, melyik jelenség uralkodik:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Amit tapasztalsz</th>
+<th>Valószínű helyzet</th>
+<th>Elsődleges irány</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a far mélyen ül, víz tör be hátul, az orr szabad</td>
+<td>pooping, túl lassú haladás</td>
+<td>óvatosan több sebesség, hogy a far megemelkedjen; víz eltávolítása; súly előre csak akkor, ha az orr szabad</td>
+</tr>
+<tr>
+<td>az orr a hullámvölgybe fúródik, víz jön elől</td>
+<td>stuffing / bow burying</td>
+<td>sebesség vissza a hullámhegy előtt, kitrim, trimlap vissza; súly <strong>ne</strong> menjen előre</td>
+</tr>
+<tr>
+<td>a far oldalra tör, a kormány könnyű vagy túl érzékeny</td>
+<td>surf-riding, kezdődő broach</td>
+<td>gáz fokozatosan vissza, stabil hullámszög, propellerfogás megtartása (<a class="xref" href="ch07.html#s7-10">7.10</a>, <a class="xref" href="ch07.html#s7-11">7.11</a>)</td>
+</tr>
+<tr>
+<td>egyszerre jelentkezik több jel, vagy nem tudod eldönteni</td>
+<td>a hajó a képessége határán van</td>
+<td>a helyzet elkerülése: irány- vagy útvonalváltás, menedékhely, a menet megszakítása</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kezdőnek a legjobb döntés a <strong>körülmény elkerülése</strong>: olyan útvonal és időpont, amelynél nem kell erős követő tengerben, kis hajóval hosszan haladni.</p>
+<p>A saját farhullám hasonló hatását a <a class="xref" href="ch06.html#s6-18">6.18</a> tárgyalja.</p>
+<h4 id="s7-9--kontrollalt-surf-riding">Kontrollált surf-riding</h4>
+<p>A hajó a hullámoldalon gyorsul és részben együtt halad vele.</p>
+<p>Ez csak akkor elfogadható, ha:</p>
+<ul>
+<li>a hajó erre alkalmas;</li>
+<li>a vezető tapasztalt;</li>
+<li>van nagy tengeri tér;</li>
+<li>nincs sekélyedés vagy törőhullám;</li>
+<li>az orr nem fúródik;</li>
+<li>a kormányhatás megmarad.</li>
+</ul>
+<p>Kis családi motorcsónaknál a hullám sebességének „elkapása” könnyen kontrollvesztéshez vezet. A surf-riding szándékos alkalmazása nem önképzéssel elsajátítható technika: csak az adott hajóval, tapasztalt oktatóval, biztonságos körülmények között gyakorolható.</p>
+<h3 id="s7-9--trim">Trim</h3>
+<p>Általában:</p>
+<ul>
+<li>a túlzott betrimmelést kerülni kell;</li>
+<li>trimlapokat vissza kell venni;</li>
+<li>az orrnak tartalék kell a hullámvölgybe érkezéshez;</li>
+<li>túlzott kitrimmelés viszont csökkentheti a propellerfogást és iránystabilitást.</li>
+</ul>
+<p>A helyes beállítás hajófüggő és kis lépésekben keresendő.</p>
+<hr />
+<h2 id="s7-10">7.10 Surf-riding<button class="bm-btn" type="button" data-sec="s7-10" aria-pressed="false" aria-label="Könyvjelző: 7.10 Surf-riding"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Surf-riding során a hullám gravitációs lejtője gyorsítja a hajót. A hajó sebessége megközelíti a hullámhegy sebességét, és hosszabb ideig ugyanazon hullámoldalon marad.</p>
+<p>Jelek:</p>
+<ul>
+<li>a hajó gázadás nélkül gyorsul;</li>
+<li>a kormány könnyűvé vagy túl érzékennyé válik;</li>
+<li>az orr lefelé mutat a hullámoldalon;</li>
+<li>a far oldalra kezd kitérni;</li>
+<li>a GPS-sebesség hirtelen nő;</li>
+<li>a következő hullámvölgy gyorsan közeledik.</li>
+</ul>
+<p>Teendő:</p>
+<ul>
+<li>a gyorsulást korán felismerni;</li>
+<li>gáz vissza;</li>
+<li>a hajót a hullámhoz képest kontrollált szögben tartani;</li>
+<li>kerülni a hirtelen nagy kormányt;</li>
+<li>a következő hullámvölgy előtt visszanyerni a sebességkontrollt.</li>
+</ul>
+<p>Ha már nagy sebességgel surföl a hajó, hirtelen teljes gázelvétel az orrot túlterhelheti. A beavatkozásnak fokozatosnak, de határozottnak kell lennie.</p>
+<hr />
+<h2 id="s7-11">7.11 Broaching<button class="bm-btn" type="button" data-sec="s7-11" aria-pressed="false" aria-label="Könyvjelző: 7.11 Broaching"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Broach során a hajó hirtelen oldalra fordul a hullámhoz képest, gyakran követő vagy far-negyedből érkező tengeren.</p>
+<h3 id="s7-11--mechanizmus">Mechanizmus</h3>
+<ul>
+<li>a hullám gyorsítja a fart;</li>
+<li>az orr a hullámvölgyben vagy vízben nagy ellenállást kap;</li>
+<li>a far oldalra indul;</li>
+<li>a kormány már nem képes elég korrekciót adni;</li>
+<li>a hajó keresztbe fordul;</li>
+<li>nagy roll és esetleges felborulás következhet.</li>
+</ul>
+<h3 id="s7-11--elojelek">Előjelek</h3>
+<ul>
+<li>egyre nagyobb ellenkormány szükséges;</li>
+<li>a far „vadászik” jobbra-balra;</li>
+<li>a hajó a hullámoldalon oldalra csúszik;</li>
+<li>az orr túl mélyre kerül;</li>
+<li>a kormányhatás csökken, miközben a sebesség nő.</li>
+</ul>
+<h3 id="s7-11--megelozes">Megelőzés</h3>
+<ul>
+<li>ne engedd a hajót kontrollálatlanul a hullámoldalra gyorsulni;</li>
+<li>csökkents sebességet a hullám elérése előtt;</li>
+<li>kerüld az orr túlzott lenyomását;</li>
+<li>terhelés ne legyen túl elöl;</li>
+<li>tarts elegendő propellerfogást;</li>
+<li>szükség esetén válts kevésbé követő irányra.</li>
+</ul>
+<h3 id="s7-11--ha-kezd-kialakulni">Ha kezd kialakulni</h3>
+<ul>
+<li>nézz a kívánt menekülési irányba;</li>
+<li>gázkezeléssel tarts kormányhatást, de ne gyorsíts kontrollálatlanul;</li>
+<li>kerüld a túl nagy, kapkodó ellenkormányt;</li>
+<li>utasok maradjanak középen és kapaszkodjanak;</li>
+<li>a hajó saját típusának megfelelő korrekciót alkalmazd.</li>
+</ul>
+<p>Nincs minden hajóra azonos „broach recovery” recept. A korai megelőzés sokkal biztonságosabb, mint a már megindult keresztbefordulás korrigálása.</p>
+<hr />
+<h2 id="s7-12">7.12 Stuffing és bow burying<button class="bm-btn" type="button" data-sec="s7-12" aria-pressed="false" aria-label="Könyvjelző: 7.12 Stuffing és bow burying"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Stuffing során az orr mélyen belefúródik az előtte lévő hullámba vagy víztömegbe.</p>
+<p>Kiváltó okok:</p>
+<ul>
+<li>követő hullámban túl nagy sebesség;</li>
+<li>túl sok súly az orrban;</li>
+<li>túlzott motor-betrim vagy trimlap;</li>
+<li>hirtelen lassítás;</li>
+<li>alacsony, nyitott orr;</li>
+<li>nagy hullámvölgy;</li>
+<li>más hajó meredek farhulláma.</li>
+</ul>
+<p>Következmények:</p>
+<ul>
+<li>nagy víztömeg a fedélzeten;</li>
+<li>hirtelen lassulás;</li>
+<li>utasok előredobása;</li>
+<li>oldalirányú elfordulás;</li>
+<li>szabadfelszín-hatás;</li>
+<li>motor lefulladása vagy elektromos hiba;</li>
+<li>következő hullám ráfutása.</li>
+</ul>
+<h3 id="s7-12--megelozes">Megelőzés</h3>
+<ul>
+<li>orrterhelés csökkentése;</li>
+<li>követő hullámban trimlapok fel;</li>
+<li>megfelelő motortrim;</li>
+<li>hullámsebességhez igazított haladás;</li>
+<li>ne menj rá túl közel az előtted lévő hullámra;</li>
+<li>ne vágj át nagy farhullámon rossz szögben.</li>
+</ul>
+<h3 id="s7-12--viz-beontese-utan">Víz beöntése után</h3>
+<ol>
+<li>gáz és irány kontroll;</li>
+<li>utasok középen, mentőmellényben;</li>
+<li>lefolyók és pumpa működése;</li>
+<li>újabb hullámok elkerülése;</li>
+<li>vízforrás és stabilitás értékelése;</li>
+<li>szükség esetén vészjelzés.</li>
+</ol>
+<p>Ne gyorsíts teljes gázzal csak azért, hogy „kifusson a víz”, ha a hajó instabil vagy az orr továbbra is terhelt.</p>
+<hr />
+<h2 id="s7-13">7.13 Porpoising<button class="bm-btn" type="button" data-sec="s7-13" aria-pressed="false" aria-label="Könyvjelző: 7.13 Porpoising"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Porpoising során a hajó orra ismétlődően fel-le leng siklásban.</p>
+<h3 id="s7-13--kivalto-okok">Kiváltó okok</h3>
+<ul>
+<li>túlzott kitrim;</li>
+<li>súlypont túl hátul;</li>
+<li>rossz propeller vagy motorbeállítás;</li>
+<li>túl nagy sebesség adott trimhez;</li>
+<li>nem megfelelő hajótest-futás;</li>
+<li>kevés nedvesített felület.</li>
+</ul>
+<h3 id="s7-13--beavatkozas">Beavatkozás</h3>
+<ul>
+<li>kissé betrimmelni;</li>
+<li>sebességet csökkenteni;</li>
+<li>tömeget kis mértékben előrébb helyezni;</li>
+<li>trimlapot kis lépésben használni;</li>
+<li>tartós probléma esetén műszaki beállítást ellenőrizni.</li>
+</ul>
+<p>Nem szabad a porpoisingot „átgyorsítani” anélkül, hogy a hajó gyártója ezt kifejezetten megengedné. A lengés gyorsan kontrollvesztéssé válhat.</p>
+<hr />
+<h2 id="s7-14">7.14 Chine walking<button class="bm-btn" type="button" data-sec="s7-14" aria-pressed="false" aria-label="Könyvjelző: 7.14 Chine walking"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Chine walking nagy sebességnél jelentkező oldalirányú billegés, amikor a hajó egyre kisebb futófelületen, felváltva egyik és másik chine közelében támaszkodik.</p>
+<p>Jellemző:</p>
+<ul>
+<li>gyors jobbra-balra dőlés;</li>
+<li>kormánykorrekcióra érzékenység;</li>
+<li>nagy sebesség;</li>
+<li>erősen kitrimmelt helyzet;</li>
+<li>keskeny nedvesített felület.</li>
+</ul>
+<p>Teendő:</p>
+<ul>
+<li>fokozatos gázvisszavétel;</li>
+<li>kis betrim;</li>
+<li>kormány közel közép, finom korrekció;</li>
+<li>nem szabad kapkodó ellenkormánnyal „elkapni”.</li>
+</ul>
+<p>Tartós chine walking oka lehet:</p>
+<ul>
+<li>motorbeállítás;</li>
+<li>kormányholtjáték;</li>
+<li>propeller;</li>
+<li>súlyelosztás;</li>
+<li>hajótest-sajátosság.</li>
+</ul>
+<p>Ez nagysebességű stabilitási probléma, nem normális „sportos érzés”.</p>
+<hr />
+<h2 id="s7-15">7.15 Bow steering<button class="bm-btn" type="button" data-sec="s7-15" aria-pressed="false" aria-label="Könyvjelző: 7.15 Bow steering"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Bow steering akkor jelentkezik, amikor az orr túl mélyen dolgozik, és a hajó hajlamos a chine vagy orrforma által kijelölt irányba hirtelen elfordulni.</p>
+<p>Kiváltó okok:</p>
+<ul>
+<li>túl sok trimlap;</li>
+<li>túlzott betrim;</li>
+<li>nagy orrterhelés;</li>
+<li>követő vagy far-negyedből érkező hullám;</li>
+<li>hirtelen lassítás;</li>
+<li>rossz hajótest-egyensúly.</li>
+</ul>
+<p>Jelek:</p>
+<ul>
+<li>kormány „beakad” vagy elnehezül;</li>
+<li>hajó váratlanul irányt vált;</li>
+<li>orr egyik oldalra húz;</li>
+<li>far megcsúszik.</li>
+</ul>
+<p>Teendő:</p>
+<ul>
+<li>sebesség kontrollált csökkentése;</li>
+<li>trimlap vissza;</li>
+<li>motor kis kitrimje;</li>
+<li>terhelés középre/hátrébb;</li>
+<li>hullámhoz képesti irány módosítása.</li>
+</ul>
+<h3 id="s7-15--porpoising-vagy-bow-steering-megkulonboztetes">Porpoising vagy bow steering? – megkülönböztetés</h3>
+<p>A két jelenség kezdő tünete könnyen összekeverhető: „a hajó váratlanul mozog nagy sebességnél”. A helyes beavatkozás viszont <strong>egymással ellentétes</strong> – porpoisingnál befelé, bow steeringnél kifelé kell trimmelni. Téves azonosításnál a korrekció rontja a helyzetet.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Porpoising</strong></th>
+<th><strong>Bow steering</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mozgás iránya</td>
+<td><strong>hosszirányú</strong> – az orr fel-le bukdácsol</td>
+<td><strong>oldalirányú</strong> – az orr oldalra rántja a hajót</td>
+</tr>
+<tr>
+<td>Ritmus</td>
+<td>szabályos, ismétlődő, erősödő</td>
+<td>hirtelen, egyszeri, kiszámíthatatlan</td>
+</tr>
+<tr>
+<td>Kormányérzet</td>
+<td>nem változik érdemben</td>
+<td><strong>elnehezül, „beakad”</strong></td>
+</tr>
+<tr>
+<td>Az orr helyzete</td>
+<td>túl magasan dolgozik</td>
+<td>túl mélyen dolgozik</td>
+</tr>
+<tr>
+<td>Tipikus ok</td>
+<td>túl sok kitrim, hátsó terhelés</td>
+<td>túl sok betrim, trimlap, orrterhelés</td>
+</tr>
+<tr>
+<td><strong>Helyes trimkorrekció</strong></td>
+<td><strong>befelé</strong> (be a motort, kissé le a trimlapot)</td>
+<td><strong>kifelé</strong> (ki a motort, vissza a trimlapot)</td>
+</tr>
+<tr>
+<td>Terheléskorrekció</td>
+<td>kissé előrébb</td>
+<td>középre vagy hátrébb</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Ha nem tudod eldönteni:</strong> vedd le <strong>fokozatosan</strong> a sebességet. Mindkét jelenség sebességfüggő, és sík vagy mérsékelt vízen a lassítás jellemzően megszünteti vagy jelentősen enyhíti őket – de ez nem garancia: követő tengerben a hirtelen lassítás maga is orrbetúrást okozhat (<a class="xref" href="ch07.html#s7-12">7.12</a>), és a trimlap vagy az orrterhelés a lassítás után is ott marad. A trimkísérletezés nagy sebességnél a rossz irányba a legkockázatosabb – lassíts, állítsd be a trimet nyugodt állapotban, és utána gyorsíts újra.</p>
+<hr />
+<h2 id="s7-16">7.16 Propellerfogás hullámban<button class="bm-btn" type="button" data-sec="s7-16" aria-pressed="false" aria-label="Könyvjelző: 7.16 Propellerfogás hullámban"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A propeller a hullámokon:</p>
+<ul>
+<li>mélyebbre kerülhet;</li>
+<li>közelebb kerülhet a felszínhez;</li>
+<li>levegőt szívhat;</li>
+<li>részben kiemelkedhet;</li>
+<li>újrafogáskor ütést kaphat.</li>
+</ul>
+<p>Jelek:</p>
+<ul>
+<li>fordulatszám felugrás;</li>
+<li>tolóerő eltűnése;</li>
+<li>kormányhatás csökkenése;</li>
+<li>motor túlpörgési riasztása;</li>
+<li>rángatás újrafogáskor.</li>
+</ul>
+<p>Beavatkozás:</p>
+<ul>
+<li>gáz vissza;</li>
+<li>motor enyhe betrim;</li>
+<li>irány kiegyenesítése;</li>
+<li>sebesség és hullámszög módosítása.</li>
+</ul>
+<p>Különösen veszélyes követő hullámban, mert a kormányhatás éppen akkor tűnhet el, amikor a far oldalra indul.</p>
+<hr />
+<h2 id="s7-17">7.17 Más hajók farhulláma<button class="bm-btn" type="button" data-sec="s7-17" aria-pressed="false" aria-label="Könyvjelző: 7.17 Más hajók farhulláma"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A farhullám lokálisan meredekebb lehet, mint a környező tenger.</p>
+<h3 id="s7-17--athaladas">Áthaladás</h3>
+<ul>
+<li>időben lassíts;</li>
+<li>ne pontosan oldalról kapd;</li>
+<li>általában az lehet kezelhető, ha a hajó orra <strong>30–45°-kal tér el attól az iránytól, ahonnan a farhullám érkezik</strong> (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4831em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span></span>–<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">4</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span>, a <a class="xref" href="ch07.html#s7-2">7.2</a> konvenciója szerint). Ilyenkor a hajó tengelye 45–60°-os szöget zár be a tarajjal: nem fut egyenesen, orral a hullámba (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span>), és nem kapja oldalról, a tarajjal párhuzamosan (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span>). Hajófüggő;</li>
+<li>a hullámhegy előtt ne gyorsíts;</li>
+<li>utasok kapaszkodjanak;</li>
+<li>több hullámra számíts, ne csak az elsőre.</li>
+</ul>
+<h3 id="s7-17--elozes-utan-kapott-hullam">Előzés után kapott hullám</h3>
+<p>Nagy hajó farhulláma késve is érkezhet. A látható hajó már messze lehet, miközben a hullám egy sekély parton felmagasodik.</p>
+<h3 id="s7-17--szuk-csatornaban">Szűk csatornában</h3>
+<p>A hullám visszaverődhet, keresztezi önmagát, és több irányból érkezik. Ilyenkor további sebességcsökkentés szükséges.</p>
+<hr />
+<h2 id="s7-18">7.18 Hullám és sekély víz<button class="bm-btn" type="button" data-sec="s7-18" aria-pressed="false" aria-label="Könyvjelző: 7.18 Hullám és sekély víz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ahogy a hullám sekély vízbe ér:</p>
+<ul>
+<li>lassul;</li>
+<li>rövidül;</li>
+<li>meredekedik;</li>
+<li>magasodhat;</li>
+<li>törhet.</li>
+</ul>
+<p>A hajó számára ez azt jelenti, hogy a korábban kezelhető hosszú swell a part előtt hirtelen veszélyessé válhat.</p>
+<p>Figyelmeztető jelek:</p>
+<ul>
+<li>szabályos fehér törési vonal;</li>
+<li>hullámok rövidülése;</li>
+<li>a hullámhegy élesedése;</li>
+<li>homokszínű víz;</li>
+<li>állóhullám;</li>
+<li>más hajók hirtelen eltűnése a hullámvölgyben.</li>
+</ul>
+<p>A törőhullámot kis motorcsónakkal nem szabad „erőből áttörni” rutinszerűen. A partközeli és bejárati eljárásokat a 11. fejezet részletezi.</p>
+<hr />
+<h2 id="s7-19">7.19 Széllel ellentétes áramlat<button class="bm-btn" type="button" data-sec="s7-19" aria-pressed="false" aria-label="Könyvjelző: 7.19 Széllel ellentétes áramlat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha az áramlat szembemegy a hullámokkal:</p>
+<ul>
+<li>a hullámhossz csökken;</li>
+<li>a meredekség nő;</li>
+<li>gyakoribb a törés;</li>
+<li>a találkozási helyzet gyorsan romlik.</li>
+</ul>
+<p>Kikötőbejáratban, hegyfoknál vagy szorosban az előrejelzés szerinti 0,5–0,8 méteres hullám is rövid, fehér tarajos és veszélyes lehet.</p>
+<p>A hullám-előrejelzést mindig az aktuális áramlással együtt kell értékelni.</p>
+<hr />
+<h2 id="s7-20">7.20 Trim döntési táblázat hullámban<button class="bm-btn" type="button" data-sec="s7-20" aria-pressed="false" aria-label="Könyvjelző: 7.20 Trim döntési táblázat hullámban"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Helyzet</th>
+<th>Általános kezdő beállítás</th>
+<th>Túlzás veszélye</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rövid head sea</td>
+<td>enyhe betrim, szükség esetén kis trimlap</td>
+<td>stuffing, vizes futás</td>
+</tr>
+<tr>
+<td>Hosszú head swell</td>
+<td>neutrális–enyhe betrim</td>
+<td>elrugaszkodás túl nagy sebességnél</td>
+</tr>
+<tr>
+<td>Beam sea</td>
+<td>főként sebesség és irány</td>
+<td>trim nem oldja meg a rollt</td>
+</tr>
+<tr>
+<td>Following sea</td>
+<td>trimlap fel, motor neutrális–enyhe ki</td>
+<td>propellerfogás elvesztése túl kitrimmelve</td>
+</tr>
+<tr>
+<td>Quartering sea</td>
+<td>neutrális, kontrollorientált</td>
+<td>bow steering vagy broach</td>
+</tr>
+<tr>
+<td>Siklás sima vízen</td>
+<td>fokozatos kitrim</td>
+<td>porpoising, ventiláció</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ez csak kiindulópont. A konkrét hajó eltérően reagálhat.</p>
+<hr />
+<h2 id="s7-21">7.21 Sebesség döntési modell<button class="bm-btn" type="button" data-sec="s7-21" aria-pressed="false" aria-label="Könyvjelző: 7.21 Sebesség döntési modell"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A sebességet addig csökkentsd, amíg:</p>
+<ul>
+<li>az utasok nem emelkednek el;</li>
+<li>a hajó nem csapódik rendszeresen;</li>
+<li>a propeller nem veszti el a fogást;</li>
+<li>a vezető képes a következő 2–3 hullámot előre olvasni;</li>
+<li>marad fordulási és megállási tartalék;</li>
+<li>a hajó nem kerül rezonáns mozgásba.</li>
+</ul>
+<p>Ha nagyon lassú sebességnél:</p>
+<ul>
+<li>nincs kormányhatás;</li>
+<li>a hajó keresztbe fordul;</li>
+<li>a far vizet vesz fel;</li>
+<li>az áramlat a veszély felé visz,</li>
+</ul>
+<p>akkor irányt, nem csak sebességet kell változtatni, vagy vissza kell fordulni.</p>
+<hr />
+<h2 id="s7-22">7.22 Mikor kell visszafordulni?<button class="bm-btn" type="button" data-sec="s7-22" aria-pressed="false" aria-label="Könyvjelző: 7.22 Mikor kell visszafordulni?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Visszafordulás indokolt, ha:</p>
+<ul>
+<li>a hajó a biztonságosnak tartott minimális haladási sebességen is ismételten becsapódik (slamming);</li>
+<li>az utasok nem tudnak biztonságosan ülni;</li>
+<li>víz jut be a cockpitba;</li>
+<li>a propeller ismételten elveszti a fogást;</li>
+<li>az iránytartás romlik;</li>
+<li>a hullámzás gyorsabban nő, mint ahogy az előrejelzés jelezte;</li>
+<li>a visszaút később rosszabb lesz;</li>
+<li>a skipper figyelme kimerül;</li>
+<li>a leggyengébb utas állapota romlik;</li>
+<li>közeledik a lee shore vagy törőzóna.</li>
+</ul>
+<p>A visszafordulást nem a határon kell elkezdeni. Biztonságos helyen, megfelelő hullámcsoport között, előre megtervezett fordulóval kell végrehajtani.</p>
+<hr />
+<h2 id="s7-23">7.23 Fordulás nagyobb hullámban<button class="bm-btn" type="button" data-sec="s7-23" aria-pressed="false" aria-label="Könyvjelző: 7.23 Fordulás nagyobb hullámban"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A fordulás során át kell haladni más hullámirányokon. Szemből követőbe forduláskor rövid ideig oldalhullámot kapsz.</p>
+<p>Eljárás:</p>
+<ol>
+<li>válassz kisebb hullámcsoportot;</li>
+<li>biztosíts tengeri teret;</li>
+<li>utasok középen, kapaszkodva;</li>
+<li>sebesség csökkentve, de kormányhatás megmarad;</li>
+<li>fokozatos kormány;</li>
+<li>ne a hullámhegy tetején fordulj élesen;</li>
+<li>az új irányhoz igazítsd a trimet és gázt.</li>
+</ol>
+<p>Ha a hullámok törnek, a fordulás különösen kockázatos; lehet, hogy a legbiztonságosabb irány fenntartása és segítségkérés szükséges.</p>
+<hr />
+<h2 id="s7-24">7.24 Személyzet hullámos vízen<button class="bm-btn" type="button" data-sec="s7-24" aria-pressed="false" aria-label="Könyvjelző: 7.24 Személyzet hullámos vízen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s7-24--uleshely">Üléshely</h3>
+<p>A legkisebb gyorsulás gyakran a hajó tömegközéppontja közelében van. Az orr nagy függőleges utat jár be, a far pedig motor- és hullámterhelést kap.</p>
+<p>Általános:</p>
+<ul>
+<li>gyerekek középen és alacsonyan;</li>
+<li>nem úszó utas megfelelő mentőmellényben;</li>
+<li>senki ne álljon kapaszkodás nélkül;</li>
+<li>ne üljenek az orrperemen;</li>
+<li>laza tárgyak rögzítve;</li>
+<li>kabinban is kapaszkodás és biztonságos testhelyzet.</li>
+</ul>
+<h3 id="s7-24--kommunikacio">Kommunikáció</h3>
+<p>A skipper előre mondja:</p>
+<ul>
+<li>mikor jön nagyobb hullám;</li>
+<li>mikor kell kapaszkodni;</li>
+<li>mikor tilos mozogni;</li>
+<li>mi a visszafordulási terv.</li>
+</ul>
+<p>A csendes, egyértelmű kommunikáció csökkenti a pánikot.</p>
+<hr />
+<h2 id="s7-25">7.25 Gyakori hibák<button class="bm-btn" type="button" data-sec="s7-25" aria-pressed="false" aria-label="Könyvjelző: 7.25 Gyakori hibák"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s7-25--gyorsabban-atmegyek-rajta">„Gyorsabban átmegyek rajta.”</h3>
+<p>A dinamikus ütés a sebesség négyzetével nőhet. Rövidebb idő alatt nagyobb károsodás és sérülés történhet.</p>
+<h3 id="s7-25--a-hajo-c-kategorias-ezt-birnia-kell">„A hajó C kategóriás, ezt bírnia kell.”</h3>
+<p>A kategória nem komfort- vagy kezelhetőségi ígéret, és nem veszi figyelembe a vezető hibáját. A CE tervezési kategória (<a class="xref" href="ch04.html#s4-20">4.20</a>) azt mondja meg, milyen tervezési szél- és hullámviszonyokra, milyen terhelés mellett értékelték a hajót – nem azt, hogy az adott napon, az adott terheléssel és személyzettel ezt a tengert biztonságosan át lehet vészelni. A besorolást a gyártó megfelelőségi nyilatkozata és adattáblája adja meg, nem a hajó hossza; a C kategória felső értékei (legfeljebb 6 Beaufort, legfeljebb 2 m szignifikáns hullámmagasság) tervezési határok, nem ajánlott üzemi célértékek.</p>
+<h3 id="s7-25--csak-teljesen-szembol-szabad-venni-a-hullamot">„Csak teljesen szemből szabad venni a hullámot.”</h3>
+<p>A pontosan szemből vett hullám (head sea) néha a legnagyobb ütést adja. Enyhe ferdeség javíthat, de túl nagy szög oldalhullámot hoz.</p>
+<h3 id="s7-25--koveto-hullam-konnyebb-mert-nem-ut">„Követő hullám könnyebb, mert nem üt.”</h3>
+<p>Lehet kevésbé ütős, de surf-riding, stuffing és broach miatt veszélyesebb.</p>
+<h3 id="s7-25--a-trim-mindent-megold">„A trim mindent megold.”</h3>
+<p>A trim finomhangolás. A fő szabályozó a sebesség és irány.</p>
+<h3 id="s7-25--ha-az-elso-ot-hullam-jo-volt-a-tenger-jo">„Ha az első öt hullám jó volt, a tenger jó.”</h3>
+<p>Hullámcsoportokban nagyobb szettek érkezhetnek.</p>
+<hr />
+<h2 id="s7-26">7.26 Ellenőrző feladatok<button class="bm-btn" type="button" data-sec="s7-26" aria-pressed="false" aria-label="Könyvjelző: 7.26 Ellenőrző feladatok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s7-26--1-feladat">1. feladat</h3>
+<p>Szemből jövő rövid hullámban a hajó minden második hullámról elrugaszkodik és laposan csapódik le. Mi az első beavatkozás?</p>
+<h4 id="s7-26--megoldas">Megoldás</h4>
+<p>Sebesség csökkentése. Ezután kis betrim és enyhe ferde hullámkeresztezés próbálható. A sebesség a fő tényező.</p>
+<h3 id="s7-26--2-feladat">2. feladat</h3>
+<p>Követő hullámban a GPS-sebesség gázadás nélkül nő, a far jobbra-balra mozog. Mi kezdődik?</p>
+<h4 id="s7-26--megoldas-2">Megoldás</h4>
+<p>Surf-riding és broaching előjele. Fokozatosan, de korán vissza kell venni a sebességet, stabil hullámszöget és propellerfogást kell fenntartani; hirtelen, teljes gázelvétel az orrot a hullámvölgybe nyomhatja (<a class="xref" href="ch07.html#s7-12">7.12</a>). Ha a jelek ismétlődnek, a megoldás nem a finomhangolás, hanem az irány- vagy útvonalváltás (<a class="xref" href="ch07.html#s7-9">7.9</a>, döntési ágak).</p>
+<h3 id="s7-26--3-feladat">3. feladat</h3>
+<p>Oldalhullámban a dőlés hullámról hullámra nő. Mit kell tenni?</p>
+<h4 id="s7-26--megoldas-3">Megoldás</h4>
+<p>Valószínű roll-rezonancia. Sebességet és irányt kell változtatni, kerülni a pontos beam sea-t, az utasokat középre helyezni.</p>
+<h3 id="s7-26--4-feladat">4. feladat</h3>
+<p>A hajó siklásban periodikusan fel-le bólint sima vízen. Mi a valószínű jelenség?</p>
+<h4 id="s7-26--megoldas-4">Megoldás</h4>
+<p>Porpoising. Enyhe betrim, sebességcsökkentés, terheléskorrekció vagy kis trimlap szükséges.</p>
+<h3 id="s7-26--5-feladat">5. feladat</h3>
+<p>Követő hullámban az orrban két felnőtt ül, a trimlapok lent vannak. Miért veszélyes?</p>
+<h4 id="s7-26--megoldas-5">Megoldás</h4>
+<p>Az orr túlterhelt és lenyomott, ezért a hullámvölgybe fúródhat. Stuffing és broaching kockázata nő. Követő hullámban a súlyt nem előre, hanem középre kell hozni, és a trimlapokat fel kell venni – a személyzet mozgatását nyugodt pillanatban, kapaszkodva kell végrehajtani.</p>
+<h3 id="s7-26--6-feladat">6. feladat</h3>
+<p>A hullámokkal szemben erős kifelé tartó áramlat van a kikötőbejáratban. Mire számíts?</p>
+<h4 id="s7-26--megoldas-6">Megoldás</h4>
+<p>Rövidebb, meredekebb, magasabb és gyakrabban törő hullámokra. A nyílt vízi előrejelzés alábecsülheti a bejárati kockázatot.</p>
+<hr />
+<h2 id="a-7-fejezet-osszefoglalasa">A 7. fejezet összefoglalása<button class="bm-btn" type="button" data-sec="a-7-fejezet-osszefoglalasa" aria-pressed="false" aria-label="Könyvjelző: A 7. fejezet összefoglalása"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>A hullámkezelés fő szabályozói a sebesség és az irány; a trim csak finomhangolás.</li>
+<li>A hajó a találkozási periódusra reagál, amely sebesség- és irányfüggő.</li>
+<li>Rezonanciában a roll vagy pitch hullámról hullámra nőhet.</li>
+<li>Slammingnél a becsapódási terhelés a relatív sebesség négyzetével nő.</li>
+<li>Airborne állapotban a kormányhatás és propellerterhelés átmenetileg eltűnik.</li>
+<li>Head sea esetén az elrugaszkodást és lapos leesést kell elkerülni.</li>
+<li>Enyhe bow sea csökkentheti az ütést, de növeli a rollt.</li>
+<li>Beam sea rollt és rezonanciát okozhat.</li>
+<li>Following sea kevésbé ütős, de surf-riding, stuffing, pooping és broach szempontjából veszélyes; nincs rá általános recept, a döntés a domináns jelenségtől függ, kezdőnek a legjobb az elkerülés.</li>
+<li>Porpoising, chine walking és bow steering különböző dinamikus instabilitások.</li>
+<li>A propellerfogás elvesztése irányíthatósági probléma, nem csak teljesítményvesztés.</li>
+<li>Sekély víz és ellentétes áramlat a hullámokat gyorsan meredekíti.</li>
+<li>A visszafordulást tartalékkal, nem a kontrollhatáron kell megkezdeni.</li>
+<li>Hullámos vízen a leggyengébb utas állapota is operatív korlát.</li>
+</ol>
+<h2 id="kovetkezo-fejezet">Következő fejezet<button class="bm-btn" type="button" data-sec="kovetkezo-fejezet" aria-pressed="false" aria-label="Könyvjelző: Következő fejezet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="kovetkezo-fejezet--8-navigacio">8. Navigáció</h3>
+<p>A következő rész témái:</p>
+<ul>
+<li>földrajzi helyzet, irány és távolság;</li>
+<li>papír- és elektronikus tengeri térképek;</li>
+<li>mélységadatok és chart datum;</li>
+<li>IALA bójarendszer;</li>
+<li>laterális, kardinális és veszélyjelek;</li>
+<li>iránytű, variáció és deviáció;</li>
+<li>GPS, chartplotter és telefon korlátai;</li>
+<li>waypoint, route, bearing, COG, SOG és XTE;</li>
+<li>dead reckoning és estimated position;</li>
+<li>pilotage, leading line és biztonsági kontúr;</li>
+<li>útvonal megtervezése és folyamatos ellenőrzése.</li>
+</ul>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=7">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><a class="btn" rel="prev" href="ch06.html">‹ 6. fejezet</a><a class="btn" rel="next" href="ch08.html">8. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>

@@ -1,0 +1,1422 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>5. fejezet – Motor és hajtás</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">5. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="5">
+<h1 id="5-fejezet-motor-es-hajtas">5. fejezet – Motor és hajtás</h1>
+<p><em>Mit kell értenie a skippernek anélkül, hogy motorszerelővé válna?</em></p>
+<p>A tengeren a motor nem egyszerű kényelmi berendezés. Egyetlen motorral hajtott kis motorcsónakon a meghajtás elvesztése percek alatt navigációs vészhelyzetté válhat, ha a hajó:</p>
+<ul>
+<li>sziklás part felé sodródik;</li>
+<li>szűk kikötőbejáratban van;</li>
+<li>erős szél vagy áramlat éri;</li>
+<li>törőhullámos zónában tartózkodik;</li>
+<li>nincs használható horgonya;</li>
+<li>nem tud segítséget hívni.</li>
+</ul>
+<p>A skippernek nem feltétlenül kell motort javítania a vízen. Azt azonban tudnia kell:</p>
+<ol>
+<li>hogyan működik a rendszer alapelve;</li>
+<li>mely hibák oldhatók meg biztonságosan;</li>
+<li>mikor kell azonnal megállni;</li>
+<li>hogyan akadályozható meg, hogy egy kis hiba teljes motorpusztulássá váljon;</li>
+<li>mikor kell horgonyozni és segítséget kérni.</li>
+</ol>
+<p>A legfontosabb különbség a jó és a rossz hibakeresés között:</p>
+<blockquote>
+<p><strong>A jó hibakeresés először a hajó biztonságát stabilizálja, és csak utána foglalkozik a motorral.</strong></p>
+</blockquote>
+<hr />
+<h2 id="s5-1">5.1 A meghajtási lánc<button class="bm-btn" type="button" data-sec="s5-1" aria-pressed="false" aria-label="Könyvjelző: 5.1 A meghajtási lánc"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Egy motorcsónak meghajtása több egymásra épülő részből áll:</p>
+<pre tabindex="0"><code class="lang-text">üzemanyag + levegő
+        ↓
+motor égési folyamata
+        ↓
+főtengely nyomatéka
+        ↓
+hajtómű / áttétel
+        ↓
+propellertengely
+        ↓
+propeller tolóereje
+        ↓
+hajó mozgása
+</code></pre>
+<p>A hiba bármelyik szinten lehet:</p>
+<ul>
+<li>nincs megfelelő üzemanyag;</li>
+<li>nincs levegő vagy hibás az égés;</li>
+<li>túlmelegszik a motor;</li>
+<li>nincs kenés;</li>
+<li>az elektronika korlátozza a teljesítményt;</li>
+<li>a hajtómű nem kapcsol;</li>
+<li>a propeller sérült vagy megcsúszik;</li>
+<li>a hajó túlterhelt, ezért a hibátlan motor sem képes elérni a szükséges üzemállapotot.</li>
+</ul>
+<p>Ezért a „motor nem megy” túl általános tünet. Pontosítani kell:</p>
+<ul>
+<li>nem forgat az önindító;</li>
+<li>forgat, de nem indul;</li>
+<li>elindul, majd leáll;</li>
+<li>alapjáraton jár, terhelésre leáll;</li>
+<li>felpörög, de a hajó nem gyorsul;</li>
+<li>nem éri el a normál fordulatszámot;</li>
+<li>riasztást ad vagy korlátozott üzemre vált;</li>
+<li>vibrál vagy szokatlan zajt ad.</li>
+</ul>
+<hr />
+<h2 id="s5-2">5.2 Külmotor felépítése<button class="bm-btn" type="button" data-sec="s5-2" aria-pressed="false" aria-label="Könyvjelző: 5.2 Külmotor felépítése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A külmotor egyetlen egységben tartalmazza:</p>
+<ul>
+<li>a motort;</li>
+<li>a hajtóművet;</li>
+<li>a kormányozható forgáspontot;</li>
+<li>a trim- és tiltmechanizmust;</li>
+<li>a propellert;</li>
+<li>sok esetben a töltőrendszert és a hidraulikus kormányzás csatlakozását.</li>
+</ul>
+<h3 id="s5-2--felso-egyseg-powerhead">Felső egység – powerhead</h3>
+<p>Itt található:</p>
+<ul>
+<li>a motorblokk;</li>
+<li>a hengerfej;</li>
+<li>a szívó- és kipufogórendszer;</li>
+<li>a befecskendezés vagy porlasztó;</li>
+<li>a gyújtás;</li>
+<li>az alternátor vagy töltőtekercs;</li>
+<li>a motorvezérlő elektronika;</li>
+<li>az olajozási rendszer.</li>
+</ul>
+<h3 id="s5-2--kozepresz">Középrész</h3>
+<p>Tartalmazza:</p>
+<ul>
+<li>a függőleges hajtótengelyt;</li>
+<li>a kipufogóutat;</li>
+<li>a kormányzási és felfüggesztési elemeket;</li>
+<li>a trim/tilt egységet;</li>
+<li>a motorbakokat.</li>
+</ul>
+<h3 id="s5-2--also-egyseg-gearcase">Alsó egység – gearcase</h3>
+<p>Tartalmazza:</p>
+<ul>
+<li>a vízszivattyút és impellert;</li>
+<li>az előre–üres–hátra kapcsoló fogaskerekeket;</li>
+<li>a hajtóműolajat;</li>
+<li>a propellertengelyt;</li>
+<li>a vízbeömlő nyílásokat;</li>
+<li>a skeget;</li>
+<li>a propellert.</li>
+</ul>
+<p>A külmotor egyik fő előnye, hogy a teljes hajtás kiemelhető a vízből. Ez:</p>
+<ul>
+<li>csökkenti a korróziót;</li>
+<li>lehetővé teszi a sekélyvízi használatot;</li>
+<li>megkönnyíti a propeller vizsgálatát;</li>
+<li>egyszerűsíti a cserét.</li>
+</ul>
+<p>Hátránya, hogy a motor nagy tömege a farra kerül, és a teljes kormányzó- és hajtóerő ugyanazon mozgó egységből származik.</p>
+<hr />
+<h2 id="s5-3">5.3 Kétütemű és négyütemű külmotor<button class="bm-btn" type="button" data-sec="s5-3" aria-pressed="false" aria-label="Könyvjelző: 5.3 Kétütemű és négyütemű külmotor"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-3--hagyomanyos-ketutemu">Hagyományos kétütemű</h3>
+<p>A hagyományos kétütemű motor minden főtengelyfordulatra adhat munkaütemet. A kenőolaj az üzemanyaggal keverve vagy külön olajadagoló rendszerből jut a motorba.</p>
+<p>Előnyök:</p>
+<ul>
+<li>egyszerűbb szerkezet;</li>
+<li>jó teljesítmény/tömeg arány;</li>
+<li>gyors gázreakció;</li>
+<li>régebbi kis motorokon könnyű javíthatóság.</li>
+</ul>
+<p>Hátrányok:</p>
+<ul>
+<li>nagyobb fogyasztás és emisszió;</li>
+<li>füst és szag;</li>
+<li>érzékenység a helyes olajkeverékre;</li>
+<li>régi porlasztós rendszereknél rosszabb alapjárat és hidegindítás.</li>
+</ul>
+<p>Ha előkevert üzemanyagot igényel, a keverési arányt kizárólag a motor gyártói előírása alapján szabad meghatározni. A „biztonságból több olaj” nem helyes: túl sok olaj gyertyakokszosodást, füstöt és rossz égést okozhat, túl kevés pedig súlyos kenéshiányt.</p>
+<h3 id="s5-3--kozvetlen-befecskendezeses-ketutemu">Közvetlen befecskendezéses kétütemű</h3>
+<p>A korszerűbb kétütemű rendszerek külön olajozással és közvetlen vagy fejlett befecskendezéssel működhetnek. Ezek üzemeltetése és diagnosztikája típusfüggő; nem kezelhetők úgy, mint egy régi porlasztós motor.</p>
+<h3 id="s5-3--negyutemu">Négyütemű</h3>
+<p>A négyütemű motor külön motorolaj-rendszerrel működik, hasonló alapelven, mint az autómotor.</p>
+<p>Előnyök:</p>
+<ul>
+<li>alacsonyabb fogyasztás;</li>
+<li>csendesebb járás;</li>
+<li>kisebb emisszió;</li>
+<li>stabil alapjárat;</li>
+<li>általában kényelmesebb túraüzem.</li>
+</ul>
+<p>Hátrányok:</p>
+<ul>
+<li>nagyobb tömeg lehet;</li>
+<li>összetettebb szelepvezérlés;</li>
+<li>rendszeres motorolaj- és szűrőcsere;</li>
+<li>több elektronika és érzékelő;</li>
+<li>bizonyos helyzetekben érzékenyebb a helytelen tárolási pozícióra.</li>
+</ul>
+<p>A négyütemű külmotort csak a gyártó által engedélyezett oldalára szabad fektetni. Rossz oldalra fektetve olaj kerülhet a hengerekbe vagy a szívórendszerbe.</p>
+<hr />
+<h2 id="s5-4">5.4 Belmotor<button class="bm-btn" type="button" data-sec="s5-4" aria-pressed="false" aria-label="Könyvjelző: 5.4 Belmotor"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Belmotornál a motor a hajótesten belül helyezkedik el.</p>
+<p>Előnyei:</p>
+<ul>
+<li>a tömeg beljebb és alacsonyabban elhelyezhető;</li>
+<li>nagyobb motor és dízelhajtás alkalmazható;</li>
+<li>védettebb géptér;</li>
+<li>hosszú távú, nagy terhelésű üzemre alkalmas lehet.</li>
+</ul>
+<p>Hátrányai:</p>
+<ul>
+<li>nehezebb hozzáférés;</li>
+<li>a géptérben tűz-, üzemanyag- és szén-monoxid-kockázat;</li>
+<li>a tengely, tömszelence vagy vízbevezetés vízbetörési pont lehet;</li>
+<li>nagyobb rendszerösszetettség.</li>
+</ul>
+<h3 id="s5-4--tengelyhajtas">Tengelyhajtás</h3>
+<p>A motor egy váltón keresztül merev tengelyt forgat, amely a hajófenéken átvezetve hajtja a propellert.</p>
+<p>Jellemző:</p>
+<ul>
+<li>robusztus rendszer;</li>
+<li>fix tolóerő-irány;</li>
+<li>a kormánylapátot a propellervíz teszi hatékonnyá;</li>
+<li>hátramenetben eltérő irányhatás és prop walk (a propeller oldalra húzó hatása, lásd 6. fejezet) jelentkezhet;</li>
+<li>a tengely és a kormány sérülékeny sekély vízben.</li>
+</ul>
+<h3 id="s5-4--v-drive">V-drive</h3>
+<p>A motor fordítva, a farhoz közel áll, kimenőtengelye előre néz. A V-alakú hajtómű a forgást visszafordítja, így a propellertengely a motor alatt hátrafelé halad a propellerig. Kompakt belső tér, de összetettebb hajtási vonal.</p>
+<hr />
+<h2 id="s5-5">5.5 Sterndrive vagy Z-hajtás<button class="bm-btn" type="button" data-sec="s5-5" aria-pressed="false" aria-label="Könyvjelző: 5.5 Sterndrive vagy Z-hajtás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A sterndrive esetén a motor a hajóban van, a hajtómű pedig a farfalon kívül.</p>
+<p>Előnyök:</p>
+<ul>
+<li>autószerű benzinmotor vagy dízel használható;</li>
+<li>a hajtómű kormányozható;</li>
+<li>jó hatásfok;</li>
+<li>trimmelhető;</li>
+<li>a fürdőplatform környezete tisztább lehet, mint külmotorral.</li>
+</ul>
+<p>Hátrányok:</p>
+<ul>
+<li>gumiharmonikák és átvezetések a vízvonal alatt;</li>
+<li>korrózióérzékenység;</li>
+<li>nehezebb karbantartás;</li>
+<li>a géptéri benzines rendszernél robbanásveszélyes gőzök;</li>
+<li>a hajtómű sérülékeny sekély vízben.</li>
+</ul>
+<h3 id="s5-5--gumiharmonikak-bellows">Gumiharmonikák (bellows)</h3>
+<p>A hajtás és a farfal között tömítő gumielemek lehetnek:</p>
+<ul>
+<li>kardánharmonika;</li>
+<li>kipufogóharmonika;</li>
+<li>váltókábel-harmonika.</li>
+</ul>
+<p>Repedésük vagy hibájuk vízbetörést okozhat. A csereperiódus típusfüggő; a gyártói szerviztervet kell követni.</p>
+<h3 id="s5-5--gepteri-szelloztetes">Géptéri szellőztetés</h3>
+<p>Benzines belmotor vagy sterndrive esetén az indítás előtti szellőztetés létfontosságú. A benzingőz a géptér alsó részeiben összegyűlhet. Ha a hajó rendelkezik géptéri elszívóventilátorral (blower), azt a gyártói és helyi előírás szerint kell használni – az amerikai szövetségi előírás (USCG, 33 CFR 183.610) szerinti, a gyújtáskapcsoló mellé kötelező figyelmeztető címke például így szól: „indítás előtt 4 percig járasd az elszívót, és ellenőrizd a géptér fenekét benzingőzre” (<a href="https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-183/subpart-K/section-183.610" target="_blank" rel="noopener noreferrer">eCFR 33 CFR 183.610</a>). Az európai ISO 11105 szabvány a géptér-szellőztetés kialakítását szabályozza; nyilvánosan hozzáférhető részében indítás előtti időtartam nem szerepel, ezért európai hajón a gyártói kézikönyv és a hajón lévő címke az irányadó. Indítás előtt szaggal, valamint vizuálisan is ellenőrizni kell a szivárgást.</p>
+<blockquote>
+<p><strong>Ha benzinszag van, nem indítunk.</strong></p>
+</blockquote>
+<hr />
+<h2 id="s5-6">5.6 Benzin és dízel<button class="bm-btn" type="button" data-sec="s5-6" aria-pressed="false" aria-label="Könyvjelző: 5.6 Benzin és dízel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-6--benzinmotor">Benzinmotor</h3>
+<p>Előnyök:</p>
+<ul>
+<li>könnyebb motor;</li>
+<li>nagy teljesítmény/tömeg arány;</li>
+<li>magas fordulatszám;</li>
+<li>gyors gyorsulás;</li>
+<li>kis és közepes hajókban elterjedt.</li>
+</ul>
+<p>Kockázatok:</p>
+<ul>
+<li>a benzingőz könnyen gyullad;</li>
+<li>zárt géptérben robbanásveszély;</li>
+<li>üzemanyag öregedése;</li>
+<li>víz és szennyeződés érzékenyen befolyásolja a befecskendezést.</li>
+</ul>
+<h3 id="s5-6--dizelmotor">Dízelmotor</h3>
+<p>Előnyök:</p>
+<ul>
+<li>kedvező részterhelési hatásfok;</li>
+<li>nagy nyomaték;</li>
+<li>hosszú élettartam megfelelő karbantartással;</li>
+<li>a dízelgőz kisebb gyulladási kockázatú, mint a benzingőz.</li>
+</ul>
+<p>Hátrányok:</p>
+<ul>
+<li>nagyobb tömeg;</li>
+<li>magasabb beszerzési és javítási költség;</li>
+<li>üzemanyag-rendszer levegősödése;</li>
+<li>mikrobiológiai szennyeződés és víz a tankban;</li>
+<li>turbó- és nagynyomású befecskendezési rendszer összetettsége.</li>
+</ul>
+<p>A dízel sem „mindig megbízható”. Egy eltömődött előszűrő, levegős üzemanyagcső vagy szennyezett tank ugyanúgy leállíthatja.</p>
+<hr />
+<h2 id="s5-7">5.7 Üzemanyag-rendszer<button class="bm-btn" type="button" data-sec="s5-7" aria-pressed="false" aria-label="Könyvjelző: 5.7 Üzemanyag-rendszer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tipikus rendszer:</p>
+<pre tabindex="0"><code class="lang-text">töltőnyílás
+    ↓
+tank + szellőző
+    ↓
+elzáró / választócsap
+    ↓
+vízleválasztó előszűrő
+    ↓
+üzemanyag-szivattyú
+    ↓
+finomszűrő
+    ↓
+befecskendező vagy porlasztó
+</code></pre>
+<h3 id="s5-7--tank-szellozese">Tank szellőzése</h3>
+<p>Ahogy a motor üzemanyagot vesz fel, levegőnek kell a tankba jutnia. Ha a szellőző elzáródik:</p>
+<ul>
+<li>vákuum alakul ki;</li>
+<li>csökken az üzemanyagáram;</li>
+<li>a motor terhelésre gyengül;</li>
+<li>leállhat;</li>
+<li>a tanksapka kinyitásakor beszívó hang hallható.</li>
+</ul>
+<p>Hordozható tanknál lehet kézi szellőzőcsavar. Ezt a használati módnak megfelelően kell nyitni, szállításkor pedig a gyártó szerint zárni.</p>
+<h3 id="s5-7--primer-bulb">Primer bulb</h3>
+<p>A kézi gumipumpa feltölti az alacsony nyomású üzemanyag-rendszert.</p>
+<p>Normális esetben pumpálás után keményebbé válik. Ha:</p>
+<ul>
+<li>nem keményedik → levegőt szív, nincs üzemanyag, rossz irányban van bekötve vagy szivárog;</li>
+<li>menet közben összeesik → tank- vagy szellőzőelzáródás lehet;</li>
+<li>puha lesz és a motor leáll → üzemanyag-ellátási probléma valószínű.</li>
+</ul>
+<p>A nyíl a motor felé mutat, de a pontos elhelyezést a gyártói rendszer határozza meg.</p>
+<h3 id="s5-7--viz-az-uzemanyagban">Víz az üzemanyagban</h3>
+<p>Víz kerülhet a rendszerbe:</p>
+<ul>
+<li>kondenzációból;</li>
+<li>hibás tanksapkán át;</li>
+<li>szennyezett töltőanyagból;</li>
+<li>repedt tömlőből vagy szellőzőből;</li>
+<li>hosszú tárolás során.</li>
+</ul>
+<p>Tünetek:</p>
+<ul>
+<li>nehéz indítás;</li>
+<li>egyenetlen járás;</li>
+<li>terhelésre leállás;</li>
+<li>korrózió a befecskendező rendszerben;</li>
+<li>vízérzékelő riasztás.</li>
+</ul>
+<p>A vízleválasztó üzemanyagszűrő célja a víz és részecskék kiválasztása. A szűrő típusa, ürítése és csereideje motorfüggő; a kezelési kézikönyv az elsődleges. A Mercury hivatalos üzemanyag-szűrő leírásai is a víz és szennyeződés eltávolítását, valamint a gyártói csereintervallum követését hangsúlyozzák. (<a href="https://www.mercurymarine.com/fi/fi/product/quicksilver-8m0116793-water-separating-fuel-filter-kit-for-outboard-or-sterndrive-and-inboard-engines" target="_blank" rel="noopener noreferrer">Mercury Marine – water-separating fuel filter</a>)</p>
+<h3 id="s5-7--regi-uzemanyag">Régi üzemanyag</h3>
+<p>A benzin idővel oxidálódik, illékony komponenseket veszít, és lerakódást képezhet. Etanoltartalmú benzin vizet vehet fel, majd fázisszétválás alakulhat ki.</p>
+<p>Nem helyes stratégia:</p>
+<ul>
+<li>ismeretlen korú üzemanyagra frisset tölteni és remélni, hogy jó lesz;</li>
+<li>erős oldószerrel „megjavítani” a szennyezett tankot;</li>
+<li>üzemanyagot a vízbe engedni.</li>
+</ul>
+<p>Ha az üzemanyag állapota kétséges, a rendszert szakszerűen kell ellenőrizni és tisztítani.</p>
+<h3 id="s5-7--uzemanyag-szivargas">Üzemanyag-szivárgás</h3>
+<p>Jelek:</p>
+<ul>
+<li>benzinszag;</li>
+<li>nedves csatlakozás;</li>
+<li>repedt tömlő;</li>
+<li>elszíneződés a fenékvízen;</li>
+<li>gyorsan csökkenő tankérték;</li>
+<li>primer bulb nem tartja a nyomást.</li>
+</ul>
+<p>Teendő:</p>
+<ol>
+<li>motor leállítása;</li>
+<li>minden gyújtóforrás megszüntetése;</li>
+<li>elektromos kapcsolók szükségtelen működtetésének kerülése;</li>
+<li>az üzemanyag-ellátás elzárása, ha a csap biztonságosan elérhető;</li>
+<li>tűzoltó készülék készenlétbe helyezése;</li>
+<li>utasok biztonságba helyezése;</li>
+<li>szellőztetés, ha biztonságos;</li>
+<li>segítségkérés.</li>
+</ol>
+<p>Nyílt lángot, dohányzást vagy szikrát nem szabad megengedni.</p>
+<hr />
+<h2 id="s5-8">5.8 Hűtőrendszer<button class="bm-btn" type="button" data-sec="s5-8" aria-pressed="false" aria-label="Könyvjelző: 5.8 Hűtőrendszer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A legtöbb külmotor <strong>nyersvízhűtést</strong> használ: a környező vizet szivattyúzza a motor hűtőjárataiba. Belmotoros és sterndrive rendszereknél viszont gyakori a <strong>zárt hűtőkör</strong> – erről a fejezet végén külön szakasz szól, mert a hibakeresése eltér.</p>
+<p>A nyersvízhűtésű rendszer tipikus elemei:</p>
+<ul>
+<li>vízbeömlők az alsó egységen;</li>
+<li>gumilapátos impeller;</li>
+<li>vízpumpaház;</li>
+<li>csövek és járatok;</li>
+<li>termosztát;</li>
+<li>nyomásszabályzó vagy poppet szelep;</li>
+<li>kipufogóval vagy külön nyíláson távozó víz;</li>
+<li>ellenőrző vízsugár, azaz tell-tale.</li>
+</ul>
+<h3 id="s5-8--impeller">Impeller</h3>
+<p>A rugalmas gumilapátos impeller excentrikus házban forog. Lapátjai hajlanak, és vizet szállítanak.</p>
+<p>Károsíthatja:</p>
+<ul>
+<li>szárazon járatás;</li>
+<li>homok és iszap;</li>
+<li>öregedés;</li>
+<li>hosszú állás;</li>
+<li>túlmelegedés;</li>
+<li>sérült pumpaház.</li>
+</ul>
+<p>A vízpumpa és impeller karbantartása típus- és üzemfüggő. A gyártói kézikönyvet kell követni; a Mercury karbantartási készletei például az impellert, termosztátot, szűrőket és más időszakos elemeket együtt kezelik. (<a href="https://www.mercurymarine.com/us/en/product/mercury-8m0151470-99-20hp-fourstroke-efi-300-hour-maintenance-kit" target="_blank" rel="noopener noreferrer">Mercury Marine – maintenance kit example</a>)</p>
+<h3 id="s5-8--ellenorzo-vizsugar">Ellenőrző vízsugár</h3>
+<p>A tell-tale hasznos jel, de nem teljes hűtőrendszer-diagnosztika.</p>
+<p>Gyenge vagy hiányzó sugár oka lehet:</p>
+<ul>
+<li>eltömődött kifolyónyílás;</li>
+<li>hideg motor és termosztátviselkedés, típustól függően;</li>
+<li>sérült impeller;</li>
+<li>elzárt vízbeömlő;</li>
+<li>túl magasra trimmelt motor;</li>
+<li>levegőt szívó pumpa;</li>
+<li>belső járatelzáródás.</li>
+</ul>
+<p>Ha korábban erős volt, majd hirtelen megszűnik, azt hibának kell tekinteni.</p>
+<h3 id="s5-8--tulmelegedesi-riasztas">Túlmelegedési riasztás</h3>
+<p>Teendő általános sorrendje:</p>
+<ol>
+<li>azonnal csökkentsd a gázt;</li>
+<li>ha a riasztás nem szűnik, állítsd le a motort;</li>
+<li>biztosítsd a hajót sodródás ellen;</li>
+<li>ellenőrizd kívülről a vízbeömlőket és a trimhelyzetet;</li>
+<li>ne nyisd ki forrón a nyomás alatt álló rendszert;</li>
+<li>ne indítsd újra ismételten, ha nincs vízáramlás;</li>
+<li>kérj segítséget, ha az ok nem egyértelmű.</li>
+</ol>
+<p>Ha nincs hűtővíz-áramlás, a motor rövid idejű továbbjáratása is súlyos hengerfej-, tömítés- vagy kipufogókárosodást okozhat.</p>
+<h3 id="s5-8--oblites-sosviz-utan">Öblítés sósvíz után</h3>
+<p>A gyártói előírás szerint friss vízzel történő öblítés csökkentheti a sólerakódást és korróziót. A motor típusától függően:</p>
+<ul>
+<li>külön flush csatlakozó használható;</li>
+<li>öblítőbilincs szükséges;</li>
+<li>a motort járatni kell vagy tilos járatni az adott csatlakozóval.</li>
+</ul>
+<p>Nem szabad általánosítani. Rossz öblítési módszerrel a motor víz nélkül járhat.</p>
+<h3 id="s5-8--zart-hutokor-belmotornal-es-sterndrive-nal">Zárt hűtőkör belmotornál és sterndrive-nál</h3>
+<p>Nagyobb belmotoros és sterndrive rendszereknél a motor nem tengervízzel érintkezik közvetlenül, hanem <strong>zárt hűtőkörben keringő hűtőfolyadékkal</strong>, amit egy <strong>hőcserélő</strong> hűt le a nyersvízkörrel. Ez lassítja a motorblokk korrózióját és stabilabb üzemi hőmérsékletet ad, de több hibapontot is jelent.</p>
+<p>A rendszer elemei a nyersvíz felől:</p>
+<ol>
+<li><strong>vízbeömlő és tolózár</strong> a hajótesten;</li>
+<li><strong>tengervízszűrő</strong> – átlátszó fedelű szűrőház, amiben látni kell a vizet;</li>
+<li><strong>nyersvízszivattyú</strong> impellerrel;</li>
+<li><strong>hőcserélő</strong> – itt adja át a hőt a zárt kör;</li>
+<li><strong>kipufogó vízbefecskendezés</strong> – a nyersvíz a kipufogóba távozik, egyben hűti azt.</li>
+</ol>
+<p>Hibakeresés túlmelegedésnél – először a hajót kell biztosítani (lásd „Túlmelegedési riasztás” fent), és csak leállított motornál szabad a rendszerhez nyúlni. Gyakori okok, a kívülről ellenőrizhetőtől a szervizfeladat felé haladva:</p>
+<ul>
+<li><strong>eltömődött tengervízszűrő</strong> – gyakori ok: fűcsomó, nejlonzacskó vagy medúza rövid idő alatt lezárhatja. Az átlátszó fedélen át sokszor bontás nélkül is látszik;</li>
+<li><strong>zárt tolózár</strong> – vízre tétel, telelés vagy szerelés után gyakori, hogy a fenékátvezetés tolózárját zárva felejtik;</li>
+<li><strong>hűtőfolyadékszint</strong> a tágulási tartályban – hidegen ellenőrizendő, forró rendszert nyitni tilos;</li>
+<li><strong>impeller állapota</strong>;</li>
+<li><strong>hőcserélő elmeszesedése</strong> – ez már szervizfeladat.</li>
+</ul>
+<blockquote>
+<p><strong>A tengervízszűrő a vízvonal alatti nyílás része.</strong> Ha a szűrőház a vízvonal alatt van, a fedél nyitásakor a tenger nyitott tolózáron át akadálytalanul befolyik a hajóba. Szűrőt tisztítani csak az adott rendszer kézikönyve szerint szabad: <strong>motor leállítva</strong>, a szűrő előtti <strong>tolózár elzárva</strong>, a fedél tömítése épen és a helyén visszaszerelve. A tolózár visszanyitása után ellenőrizni kell, hogy a fedél nem szivárog, majd indítás után, hogy a hűtővíz ténylegesen áramlik (kipufogóvíz, hőmérséklet). Ha a tolózár nem zárható, akad vagy nem tudod, melyik csap tartozik a szűrőhöz, ne bontsd a vízen.</p>
+</blockquote>
+<p>Ez a szerkezet főként belmotorra és sterndrive-ra jellemző. A legtöbb külmotornak nincs a hajótestben külön tengervízszűrője és tolózára; ott a gyártói kézikönyv szerinti öblítés és vízbeömlő-ellenőrzés a megfelelő.</p>
+<p>Fontos megkülönböztetés: a nyersvízhűtésű külmotornál a tell-tale sugár az elsődleges visszajelzés, zárt körnél viszont a <strong>hőmérséklet-kijelző és a kipufogóból távozó víz</strong> együtt ad képet. Ha a kipufogóból nem jön víz, a kipufogótömlő rövid idő alatt megéghet, még mielőtt a hőmérő elmozdulna.</p>
+<h3 id="s5-8--korrozio-es-anodok">Korrózió és anódok</h3>
+<p>Tengervízben az eltérő nemességű fémek galvánelemet alkotnak: a kevésbé nemes fém oldódni kezd. A hajtómű, a propellertengely és a hőcserélő védelme az <strong>áldozati anód</strong>, amely szándékosan a rendszer leggyengébb fémje, ezért az korrodálódik a drága alkatrészek helyett.</p>
+<p><strong>Anódanyag a víz szerint:</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Víz</th>
+<th>Anódanyag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sós víz</td>
+<td>cink vagy alumínium</td>
+</tr>
+<tr>
+<td>brakkvíz</td>
+<td>alumínium</td>
+</tr>
+<tr>
+<td>édesvíz</td>
+<td>magnézium</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Rossz anyagválasztás mellett az anód vagy nem véd (túl nemes), vagy irreálisan gyorsan fogy. A magnéziumanód sós vízben nagyon gyorsan elfogy, és alumínium hajtóműveken túlvédelmet, a festék leválását is okozhatja. A gyártói előírás az irányadó.</p>
+<p><strong>Kezelési szabályok:</strong></p>
+<ul>
+<li>az anódot cserélni kell, amikor eredeti tömegének körülbelül <strong>felét elvesztette</strong> – nem akkor, amikor elfogy;</li>
+<li>az anódot <strong>soha nem szabad lefesteni, zsírozni vagy bevonni</strong>: a szigetelt anód nem véd semmit;</li>
+<li>az érintkezési felületnek tisztának és fémesen csupasznak kell lennie;</li>
+<li>a <strong>bonding rendszer</strong> – a fém alkatrészek összekötése – biztosítja, hogy az anód valóban minden védendő elemet lefedjen;</li>
+<li>a <strong>kikötői kóboráram</strong> (stray current) néhány hét alatt felemésztheti az anódokat.</li>
+</ul>
+<p><strong>Ha az anód feltűnően gyorsan fogy</strong>, annak több oka lehet, és ezek közül a parti hálózat csak az egyik:</p>
+<ul>
+<li>a <strong>saját hajó DC rendszere</strong>: a fémes részekhez érő vagy rosszul szigetelt pozitív vezeték, hibás földelési (negatív) visszavezetés, nedves csatlakozó – ez parti áram nélkül, nyílt vízen is fogyaszthatja az anódot;</li>
+<li><strong>anód- vagy bondinghiba</strong>: rossz anyagú anód, laza vagy oxidált érintkezés, megszakadt bonding vezeték, újonnan beépített, a rendszerbe nem bekötött fém alkatrész;</li>
+<li><strong>parti áram és szomszédos hajók</strong>: hibás parti kábel, hiányzó galvanikus leválasztó, a szomszéd hajó szivárgó árama.</li>
+</ul>
+<p>Az, hogy a fogyás csak egy adott kikötőhelyen jelentkezik, a parti oldal felé mutat, de önmagában nem bizonyíték. Az okot mérés dönti el: a hajó DC rendszerének szivárgóáram-mérése minden fogyasztó kikapcsolt állapotában, illetve a hajótest-potenciál mérése referenciaelektróddal, parti árammal és anélkül. Ezek mérési eljárása és határértékei hajó- és gyártófüggők; ha nincs meg hozzá a műszered és a gyakorlatod, a gyors anódfogyás <strong>hajóvillamossági szervizfeladat</strong>, mert a drága fém alkatrészek (hajtómű, propeller, tengely) már veszélyben lehetnek.</p>
+<p>A hajós köznyelvben elterjedt „elektrolízis” szó rendszerint ezt a kóboráram okozta korróziót jelenti, és nem azonos a galvanikus korrózióval.</p>
+<hr />
+<h2 id="s5-9">5.9 Kenés<button class="bm-btn" type="button" data-sec="s5-9" aria-pressed="false" aria-label="Könyvjelző: 5.9 Kenés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-9--negyutemu-motorolaj">Négyütemű motorolaj</h3>
+<p>Feladata:</p>
+<ul>
+<li>csapágyak és hengerfal kenése;</li>
+<li>hőelvezetés;</li>
+<li>szennyeződések lebegtetése;</li>
+<li>korrózióvédelem;</li>
+<li>hidraulikus vezérlőelemek működtetése, ha van.</li>
+</ul>
+<p>Olajszintet a gyártó által előírt motorhelyzetben és eljárással kell mérni. Túl kevés olaj kenéshiányt, túl sok olaj habosodást, szellőzési problémát vagy olajégést okozhat.</p>
+<h3 id="s5-9--ketutemu-olaj">Kétütemű olaj</h3>
+<p>Külön olajtartályos motornál ellenőrizni kell:</p>
+<ul>
+<li>olajszint;</li>
+<li>megfelelő specifikáció;</li>
+<li>cső és csatlakozás;</li>
+<li>alacsony olajszint riasztás.</li>
+</ul>
+<p>Nem minden kétütemű olaj azonos. Léghűtéses és vízhűtéses motorolaj nem csereszabatos automatikusan.</p>
+<h3 id="s5-9--hajtomuolaj">Hajtóműolaj</h3>
+<p>Az alsó egység fogaskerekeit és csapágyait keni.</p>
+<p>Figyelmeztető jelek:</p>
+<ul>
+<li>tejszerű olaj → víz jutott be;</li>
+<li>fémforgács → kopás vagy sérülés;</li>
+<li>olajfolyás a propellertengelynél;</li>
+<li>szokatlan hajtóműzaj;</li>
+<li>nehéz kapcsolás.</li>
+</ul>
+<p>A propeller és a hajtómű közé, a propellertengelyre tekeredett horgászzsinór károsíthatja a tengelytömítést. Ezért a propellert időszakosan le kell venni és a tengelyt ellenőrizni, a gyártói eljárás szerint.</p>
+<hr />
+<h2 id="s5-10">5.10 Elektromos rendszer<button class="bm-btn" type="button" data-sec="s5-10" aria-pressed="false" aria-label="Könyvjelző: 5.10 Elektromos rendszer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tipikus kis motorcsónak elektromos rendszere:</p>
+<ul>
+<li>indítóakkumulátor;</li>
+<li>esetleges fogyasztói akkumulátor;</li>
+<li>főkapcsoló;</li>
+<li>biztosítékok és megszakítók;</li>
+<li>motor kábelkötege;</li>
+<li>alternátor vagy töltőrendszer;</li>
+<li>műszerek;</li>
+<li>bilgepumpa;</li>
+<li>navigációs fények;</li>
+<li>VHF, plotter és egyéb fogyasztók.</li>
+</ul>
+<h3 id="s5-10--akkumulator">Akkumulátor</h3>
+<p>Gyakori hibák:</p>
+<ul>
+<li>laza saru;</li>
+<li>korrózió;</li>
+<li>lemerülés;</li>
+<li>belső cellahiba;</li>
+<li>rossz főkapcsoló-állás;</li>
+<li>túl kicsi vagy nem megfelelő indítóáramú akkumulátor;</li>
+<li>vibráció miatt sérült rögzítés.</li>
+</ul>
+<p>A sarukat megfelelően rögzíteni kell, de nem szabad úgy túlhúzni, hogy az akkumulátorpólus sérüljön. Szárnyas anyát nagy motor főkábelén sok gyártó nem javasol; a konkrét kézikönyv az irányadó.</p>
+<h3 id="s5-10--fokapcsolo">Főkapcsoló</h3>
+<p>Lehetséges állások:</p>
+<ul>
+<li>OFF;</li>
+<li>1;</li>
+<li>2;</li>
+<li>BOTH;</li>
+<li>külön motor- és house-bank kapcsolás.</li>
+</ul>
+<p>Járó motornál a főkapcsolót OFF állásba kapcsolni a legtöbb rendszerben tilos, csak ott szabad, ahol a gyártó ezt kifejezetten megengedi: a töltőrendszer (az alternátor egyenirányítója, szabályozója) károsodhat. A hajó saját kapcsolási rajzát kell ismerni.</p>
+<h3 id="s5-10--toltes">Töltés</h3>
+<p>Járó motornál a feszültség általában magasabb, mint nyugalmi akkumulátornál, de a pontos érték rendszertől és töltési stratégiától függ.</p>
+<p>Figyelmeztető jelek:</p>
+<ul>
+<li>folyamatosan csökkenő feszültség;</li>
+<li>töltésriasztás;</li>
+<li>villogó műszerek;</li>
+<li>nehéz újraindítás;</li>
+<li>égett szag vagy meleg kábel.</li>
+</ul>
+<h3 id="s5-10--fenekvizszivattyu">Fenékvízszivattyú</h3>
+<p>Az automata bilgepumpa gyakran közvetlen, biztosított tápot kap, hogy a főkapcsoló kikapcsolt állapotában is működhessen. Ennek vezetékezését nem szabad találomra módosítani.</p>
+<hr />
+<h2 id="s5-11">5.11 Indítási reteszek és kezelőszervek<button class="bm-btn" type="button" data-sec="s5-11" aria-pressed="false" aria-label="Könyvjelző: 5.11 Indítási reteszek és kezelőszervek"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A motor több biztonsági feltétel miatt nem indulhat:</p>
+<ul>
+<li>nincs üresben;</li>
+<li>a kill switch nincs a helyén;</li>
+<li>nincs elég akkufeszültség;</li>
+<li>a távirányító nincs megfelelő állásban;</li>
+<li>immobilizer vagy kulcsrendszer nem engedélyez;</li>
+<li>a motor túl van trimmelve egyes rendszereknél;</li>
+<li>hibakód tiltja az indítást.</li>
+</ul>
+<h3 id="s5-11--uresallas-kapcsolo">Üresállás-kapcsoló</h3>
+<p>Ha az önindító egyáltalán nem forgat, elsőként ellenőrizd:</p>
+<ul>
+<li>valóban üresben van-e;</li>
+<li>mozgasd finoman a kart üres állás körül;</li>
+<li>ne adj nagy gázt és ne kényszerítsd a kart.</li>
+</ul>
+<h3 id="s5-11--kill-switch">Kill switch</h3>
+<p>A mechanikus vagy elektronikus motorleállítót indulás előtt ellenőrizni kell, és menet közben a vezetőhöz kell kapcsolni.</p>
+<p>Hiba esetén:</p>
+<ul>
+<li>a motor forgathat, de nem indul;</li>
+<li>járó motor azonnal leáll;</li>
+<li>elektronikus rendszer nem ismeri fel a jeladót.</li>
+</ul>
+<p>A tartalék kill cord legyen elérhető, de ne legyen úgy elhelyezve, hogy bárki véletlenül működtesse.</p>
+<hr />
+<h2 id="s5-12">5.12 Kormányzás<button class="bm-btn" type="button" data-sec="s5-12" aria-pressed="false" aria-label="Könyvjelző: 5.12 Kormányzás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-12--mechanikus-kabelkormany">Mechanikus kábelkormány</h3>
+<p>Egyszerű, de:</p>
+<ul>
+<li>a kábel korrodálhat;</li>
+<li>megszorulhat;</li>
+<li>nagy motoron nehéz kormányerőt adhat;</li>
+<li>a csatlakozások kilazulhatnak.</li>
+</ul>
+<p>Indulás előtt teljesen fordítsd jobbra és balra. Akadás, holtjáték vagy szokatlan erő figyelmeztető jel.</p>
+<h3 id="s5-12--hidraulikus-kormany">Hidraulikus kormány</h3>
+<p>Előnye:</p>
+<ul>
+<li>kisebb kormányerő;</li>
+<li>nagyobb motorokhoz alkalmas;</li>
+<li>jó iránytartás.</li>
+</ul>
+<p>Hibajelek:</p>
+<ul>
+<li>szivacsos érzés;</li>
+<li>növekvő holtjáték;</li>
+<li>olajszivárgás;</li>
+<li>a motor lassan elfordul álló kormánynál;</li>
+<li>levegő a rendszerben.</li>
+</ul>
+<p>Hidraulikus szivárgással nem célszerű elindulni.</p>
+<h3 id="s5-12--elektromos-es-joystick-rendszer">Elektromos és joystick rendszer</h3>
+<p>Modern többmotoros vagy steer-by-wire rendszerben a kormány parancsot küld az aktuátornak. Előnye a precíz vezérlés, de:</p>
+<ul>
+<li>tápellátás-függő;</li>
+<li>szenzor- és hálózathibára érzékeny;</li>
+<li>kalibrációt igényelhet;</li>
+<li>vészüzemi eljárása típusfüggő.</li>
+</ul>
+<p>A skippernek tudnia kell, hogyan viselkedik áramvesztéskor és van-e kézi tartalék.</p>
+<hr />
+<h2 id="s5-13">5.13 Power trim és tilt<button class="bm-btn" type="button" data-sec="s5-13" aria-pressed="false" aria-label="Könyvjelző: 5.13 Power trim és tilt"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-13--trim-tartomany">Trim tartomány</h3>
+<p>Menet közbeni finom beállítás. A tolóerő irányát és a hajó futási szögét módosítja.</p>
+<h3 id="s5-13--tilt-tartomany">Tilt tartomány</h3>
+<p>Nagyobb kiemelés:</p>
+<ul>
+<li>sekély vízhez;</li>
+<li>trailerezéshez;</li>
+<li>propellerellenőrzéshez;</li>
+<li>kikötői tároláshoz.</li>
+</ul>
+<p>Nagy tiltben a motor általában nem használható nagy teljesítménnyel. A vízbeömlő kiemelkedhet, a kormányzás és hajtás túlterhelődhet.</p>
+<h3 id="s5-13--trim-tilt-hiba">Trim/tilt hiba</h3>
+<p>Lehetséges okok:</p>
+<ul>
+<li>lemerült akkumulátor;</li>
+<li>biztosíték vagy relé;</li>
+<li>elektromos motorhiba;</li>
+<li>alacsony hidraulikafolyadék;</li>
+<li>mechanikus szorulás;</li>
+<li>kézi kioldószelep nyitva.</li>
+</ul>
+<p>A legtöbb rendszer rendelkezik kézi kioldással, de annak használata motoronként eltérő, és a nehéz motor hirtelen leeshet. Csak a kézikönyv szerint, biztonságos megtámasztással szabad működtetni.</p>
+<hr />
+<h2 id="s5-14">5.14 Propeller, agy és skeg<button class="bm-btn" type="button" data-sec="s5-14" aria-pressed="false" aria-label="Könyvjelző: 5.14 Propeller, agy és skeg"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-14--propeller-serulese">Propeller sérülése</h3>
+<p>Kis sérülés is okozhat:</p>
+<ul>
+<li>vibrációt;</li>
+<li>csapágyterhelést;</li>
+<li>tömítéskárosodást;</li>
+<li>rossz gyorsulást;</li>
+<li>nagyobb fogyasztást;</li>
+<li>kavitációt.</li>
+</ul>
+<p>A <strong>kavitáció</strong> a lapátfelület mögötti nyomáscsökkenés miatt kialakuló gőzbuborék-képződés és -összeomlás, amely idővel kirágja a lapát anyagát. Nem tévesztendő össze a <strong>ventilációval</strong>, amikor a propeller a felszínről vagy a kipufogóból levegőt szív be. A két jelenség részletes elhatárolása az <a class="xref" href="ch01.html#s1-20">1.20</a> alfejezetben található.</p>
+<p>Görbült vagy hiányos lapáttal nagy teljesítményen továbbmenni károsíthatja a hajtóművet.</p>
+<h3 id="s5-14--megcsuszo-propelleragy">Megcsúszó propelleragy</h3>
+<p>Sok propeller gumis vagy kompozit aggyal csatlakozik a tengelyhez. Ütközéskor az agy megcsúszhat, részben védve a hajtóművet.</p>
+<p>Tünet:</p>
+<ul>
+<li>alacsony terhelésen mozog a hajó;</li>
+<li>gázadásra felpörög a motor;</li>
+<li>a hajó nem gyorsul megfelelően;</li>
+<li>lehűlés után átmenetileg ismét foghat.</li>
+</ul>
+<p>Ez könnyen összetéveszthető ventilációval. Ventiláció jellemzően trimhez, kanyarhoz vagy hullámhoz kötődik; agycsúszás egyenesben és ismételten, terhelésre is jelentkezhet.</p>
+<h3 id="s5-14--skeg">Skeg</h3>
+<p>A hajtómű alsó részén, a propeller alá, annál mélyebbre lefelé nyúló uszony:</p>
+<ul>
+<li>részben védi a propellert;</li>
+<li>iránystabilitást ad;</li>
+<li>a hajtómű szerkezeti része.</li>
+</ul>
+<p>Erősen görbült skeg:</p>
+<ul>
+<li>oldalra húzást;</li>
+<li>vibrációt;</li>
+<li>repedést;</li>
+<li>kormányzási problémát okozhat.</li>
+</ul>
+<hr />
+<h2 id="s5-15">5.15 Műszerek és riasztások<button class="bm-btn" type="button" data-sec="s5-15" aria-pressed="false" aria-label="Könyvjelző: 5.15 Műszerek és riasztások"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Lehetséges műszerek:</p>
+<ul>
+<li>fordulatszámmérő;</li>
+<li>sebesség;</li>
+<li>trimjelző;</li>
+<li>üzemanyagszint;</li>
+<li>motorhőmérséklet;</li>
+<li>olajnyomás;</li>
+<li>feszültség;</li>
+<li>fogyasztás;</li>
+<li>motoróra;</li>
+<li>víznyomás;</li>
+<li>hibakód-kijelző.</li>
+</ul>
+<h3 id="s5-15--hangriasztas">Hangriasztás</h3>
+<p>A riasztás mintázata motorfüggő:</p>
+<ul>
+<li>folyamatos hang;</li>
+<li>szakaszos sípolás;</li>
+<li>adott számú ismétlés;</li>
+<li>lámpa vagy kijelzőüzenet.</li>
+</ul>
+<p>Nem szabad emlékezetből más márka kódját alkalmazni. Az adott hajó rövid riasztási táblázata legyen a fedélzeten.</p>
+<h3 id="s5-15--limp-mode-vagy-guardian-mode">Limp mode vagy guardian mode</h3>
+<p>Ezekben a vész-, illetve motorvédelmi üzemmódokban a motorvezérlő súlyos paramétereltérés (például túlmelegedés, alacsony olajnyomás, túlpörgés) esetén korlátozhatja:</p>
+<ul>
+<li>a fordulatszámot;</li>
+<li>a gázt;</li>
+<li>egyes hengerek működését.</li>
+</ul>
+<p>Ez nem „bosszantó elektronikai hiba”, amelyet újraindítással meg kell kerülni. A rendszer a motor védelmében léphet működésbe.</p>
+<h3 id="s5-15--ismeretlen-riasztasnal">Ismeretlen riasztásnál</h3>
+<ol>
+<li>gáz vissza;</li>
+<li>biztonságos irány és helyzet;</li>
+<li>műszerek leolvasása;</li>
+<li>szükség szerint motor leállítása;</li>
+<li>kézikönyv vagy riasztási kártya ellenőrzése;</li>
+<li>ne töröld a hibát ismételt indítással anélkül, hogy az okot megértenéd.</li>
+</ol>
+<h3 id="s5-15--alacsony-olajnyomas-riasztas">Alacsony olajnyomás riasztás</h3>
+<p>Az olajnyomás-riasztás nem ugyanaz, mint a túlmelegedés, ezért nem kezelhető ugyanazzal a recepttel. Túlmelegedésnél a gázcsökkentés és a motor rövid, terheletlen járatása bizonyos rendszereknél még segíthet; olajnyomás hiányában viszont a csapágyak és a hengerfal kenés nélkül maradhatnak, és <strong>a motor alapjáraton is gyorsan, véglegesen károsodhat</strong>.</p>
+<p>Ezért alacsony olajnyomás riasztásnál:</p>
+<ol>
+<li>gáz vissza;</li>
+<li><strong>amint a személyek biztonsága és a hajó helyzete megengedi, állítsd le a motort</strong> – ha a motor nélkül a hajó azonnal veszélybe sodródna (szikla, hajóút, hullámtörő), előbb a minimális manőverrel juss biztonságos helyre, vagy horgonyozz;</li>
+<li>biztosítsd a hajót sodródás ellen;</li>
+<li>a teendőt az <strong>adott motor kézikönyve</strong> szerint folytasd: hol és hogyan kell olajszintet mérni, mi a riasztás jelentése, szabad-e újraindítani;</li>
+<li>ha az ok nem egyértelmű, ne indítsd újra – kérj segítséget.</li>
+</ol>
+<p>Kétütemű, külön olajtartályos motornál az „alacsony olajszint” és az „olajellátási hiba” riasztás jelentése is gyártófüggő; a riasztási kártyán ezt is rögzíteni kell.</p>
+<hr />
+<h2 id="s5-16">5.16 Motor nem forgat – diagnosztikai sorrend<button class="bm-btn" type="button" data-sec="s5-16" aria-pressed="false" aria-label="Könyvjelző: 5.16 Motor nem forgat – diagnosztikai sorrend"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<pre tabindex="0"><code class="lang-text">kulcs elfordítva → semmi vagy csak kattanás
+</code></pre>
+<p>Ellenőrizd:</p>
+<ol>
+<li>főkapcsoló megfelelő állásban;</li>
+<li>akkumulátorsaru rögzítve;</li>
+<li>kill switch a helyén;</li>
+<li>váltókar üresben;</li>
+<li>távirányító csatlakozva;</li>
+<li>akkufeszültség és világítás viselkedése;</li>
+<li>főbiztosíték, ha biztonságosan elérhető;</li>
+<li>nincs-e égett szag vagy forró kábel.</li>
+</ol>
+<h3 id="s5-16--csak-kattan">Csak kattan</h3>
+<p>Lehetséges:</p>
+<ul>
+<li>gyenge akkumulátor;</li>
+<li>rossz csatlakozás;</li>
+<li>hibás indítórelé;</li>
+<li>beszorult önindító;</li>
+<li>mechanikusan megszorult motor.</li>
+</ul>
+<p>Ne próbáld korlátlanul. A kábel túlmelegedhet, az akkumulátor gázt termelhet, és az önindító károsodhat.</p>
+<h3 id="s5-16--bikazas">Bikázás</h3>
+<p>Tengeren végzett bikázás szikra- és polaritási kockázatú. Csak a hajó és motor gyártói eljárása szerint, megfelelő kábelekkel, üzemanyaggőztől mentes környezetben végezhető. Zárt benzines géptérben különösen veszélyes.</p>
+<hr />
+<h2 id="s5-17">5.17 Motor forgat, de nem indul<button class="bm-btn" type="button" data-sec="s5-17" aria-pressed="false" aria-label="Könyvjelző: 5.17 Motor forgat, de nem indul"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A belső égéshez alapvetően kell:</p>
+<ul>
+<li>megfelelő üzemanyag;</li>
+<li>levegő;</li>
+<li>gyújtás vagy kompressziógyújtás;</li>
+<li>megfelelő időzítés és kompresszió.</li>
+</ul>
+<p>A vízen biztonságosan ellenőrizhető alapok:</p>
+<ol>
+<li>van-e üzemanyag;</li>
+<li>helyes tank van-e kiválasztva;</li>
+<li>nyitva van-e a szellőző;</li>
+<li>primer bulb feltöltött-e;</li>
+<li>gyorscsatlakozó teljesen a helyén van-e;</li>
+<li>kill switch helyes-e;</li>
+<li>üresben van-e;</li>
+<li>nincs-e víz- vagy motorvédelmi riasztás;</li>
+<li>a gyártó szerinti hidegindítási eljárást használod-e.</li>
+</ol>
+<h3 id="s5-17--elarasztott-motor">Elárasztott motor</h3>
+<p>Régi porlasztós benzines motor túl sok üzemanyagtól „megszívhatja magát”. A megoldás típusfüggő. Elektronikus befecskendezésű motornál a fojtókar találomra történő pumpálása nem segít és kárt okozhat.</p>
+<h3 id="s5-17--dizel-levegosodes">Dízel levegősödés</h3>
+<p>Ha a dízelrendszer levegőt szívott, légteleníteni kell. A nagynyomású common-rail rendszer csöveit nem szabad járó vagy indítózott motornál lazítani: a nagy nyomású üzemanyag súlyos befecskendezési sérülést okozhat.</p>
+<hr />
+<h2 id="s5-18">5.18 Motor elindul, majd leáll<button class="bm-btn" type="button" data-sec="s5-18" aria-pressed="false" aria-label="Könyvjelző: 5.18 Motor elindul, majd leáll"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Lehetséges okok:</p>
+<ul>
+<li>tank szellőzője zárt;</li>
+<li>üzemanyagcső levegőt szív;</li>
+<li>eltömődött szűrő;</li>
+<li>víz az üzemanyagban;</li>
+<li>alapjárati rendszer hibája;</li>
+<li>túlmelegedés;</li>
+<li>alacsony olajnyomás;</li>
+<li>elektronikus védelem;</li>
+<li>kill switch vagy kábelkontakt.</li>
+</ul>
+<h3 id="s5-18--megkulonbozteto-jelek">Megkülönböztető jelek</h3>
+<ul>
+<li>primer pumpálásra javul → alacsony nyomású üzemanyag-ellátás;</li>
+<li>tanksapka nyitására javul → szellőző;</li>
+<li>nagy gáznál leáll, kis gáznál jár → szűrő, pumpa vagy tankellátás;</li>
+<li>riasztással együtt leáll → a riasztás szerinti védelem;</li>
+<li>hullámban jelentkezik → laza csatlakozás, a tank szívócsöve (pickup) vagy kill switch kontakt is lehet.</li>
+</ul>
+<p>A tanksapka próbaszerű meglazítása csak jól szellőző helyen, kifolyásveszély nélkül végezhető. Nem maradhat nyitva menet közben.</p>
+<hr />
+<h2 id="s5-19">5.19 Motor felpörög, a hajó nem gyorsul<button class="bm-btn" type="button" data-sec="s5-19" aria-pressed="false" aria-label="Könyvjelző: 5.19 Motor felpörög, a hajó nem gyorsul"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Lehetséges okok:</p>
+<ul>
+<li>propellerventiláció;</li>
+<li>propelleragy megcsúszása;</li>
+<li>sérült propeller;</li>
+<li>túlzott trim;</li>
+<li>motor túl magasra emelve;</li>
+<li>nagy kanyar;</li>
+<li>hínár vagy kötél a propelleren;</li>
+<li>hajtómű nem kapcsol teljesen.</li>
+</ul>
+<p>Teendő:</p>
+<ol>
+<li>gáz vissza;</li>
+<li>hajó kiegyenesítése;</li>
+<li>enyhe betrimmelés;</li>
+<li>fokozatos terhelés;</li>
+<li>ha ismétlődik, motor leállítása és propellerellenőrzés biztonságos helyen;</li>
+<li>soha ne nyúlj a propellerhez úgy, hogy a motor indítható állapotban van.</li>
+</ol>
+<p>A kulcsot ki kell venni, a kill switch-et le kell választani, és többmotoros hajón minden motort biztosítani kell.</p>
+<hr />
+<h2 id="s5-20">5.20 Motor nem éri el a normál fordulatszámot<button class="bm-btn" type="button" data-sec="s5-20" aria-pressed="false" aria-label="Könyvjelző: 5.20 Motor nem éri el a normál fordulatszámot"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Lehetséges okok:</p>
+<ul>
+<li>túlterhelt hajó;</li>
+<li>rossz tömegelosztás;</li>
+<li>túl nagy menetemelkedésű (pitch) propeller;</li>
+<li>szennyezett hajófenék;</li>
+<li>sérült propeller;</li>
+<li>üzemanyag-ellátási korlátozás;</li>
+<li>gyújtás- vagy hengerteljesítmény-hiba;</li>
+<li>motorvédelmi mód;</li>
+<li>erős szél és hullám;</li>
+<li>víz a hajóban.</li>
+</ul>
+<p>Először ne a propellert cseréld. Ellenőrizd:</p>
+<ul>
+<li>korábban elérte-e a fordulatot;</li>
+<li>változott-e a terhelés;</li>
+<li>tiszta-e a fenék;</li>
+<li>van-e fenékvíz;</li>
+<li>jelentkezik-e vibráció vagy riasztás;</li>
+<li>azonos körülmények között történt-e a mérés.</li>
+</ul>
+<p>A teljesgáz-fordulatszámot csak biztonságos körülmények között, gyártói határokon belül szabad ellenőrizni.</p>
+<hr />
+<h2 id="s5-21">5.21 Üzemanyag-fogyasztás és hatótáv<button class="bm-btn" type="button" data-sec="s5-21" aria-pressed="false" aria-label="Könyvjelző: 5.21 Üzemanyag-fogyasztás és hatótáv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-21--sebesseg-fogyasztas-es-gazdasagossag">Sebesség, fogyasztás és gazdaságosság</h3>
+<p>A fontos mutató nem csak a liter/óra, hanem a liter/tengeri mérföld:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.10903em;">NM</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.7936em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a fogyasztás liter/óra;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> a sebesség csomóban;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.10903em;">NM</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a fogyasztás liter/tengeri mérföld.</li>
+</ul>
+<h4 id="s5-21--pelda">Példa</h4>
+<p>18 l/h fogyasztás 20 csomónál:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.10903em;">NM</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">18</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">9</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">l/NM</span></span></span></span></span></span></div>
+<p>12 l/h fogyasztás 10 csomónál:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.10903em;">NM</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">10</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">l/NM</span></span></span></span></span></span></div>
+<p>Az alacsonyabb óránkénti fogyasztás ellenére a lassabb, siklás előtti átmeneti üzem (amikor a hajó még a saját orrhullámát „tolja”) rosszabb lehet távolságra vetítve.</p>
+<h3 id="s5-21--hasznalhato-uzemanyag">Használható üzemanyag</h3>
+<p>A névleges tankkapacitás nem feltétlenül teljesen felhasználható:</p>
+<ul>
+<li>a pickup nem a legalacsonyabb ponton van;</li>
+<li>dőlés és hullámzás levegőt szívhat;</li>
+<li>a kijelző pontatlan;</li>
+<li>tartalék kell a kerülőre és romló időre.</li>
+</ul>
+<h3 id="s5-21--harmadolasi-szabaly">„Harmadolási szabály”</h3>
+<p>Gyakori kiindulópont:</p>
+<ul>
+<li>egyharmad kifelé;</li>
+<li>egyharmad vissza;</li>
+<li>egyharmad tartalék.</li>
+</ul>
+<p>Ez nem minden útra elég. Szembeszél, hullám, kitérő, várakozás vagy segítségnyújtás nagyobb tartalékot igényelhet.</p>
+<p>A harmadolás csak kiinduló heurisztika. Nem a névleges tartálytérfogatból kell számolni, hanem a <strong>használható</strong> üzemanyagból: a tartályban lévő mennyiségből előbb le kell vonni azt a nem kivehető részt, amelyet a tank és a szívócső kialakítása miatt a motor nem tud felhasználni. A tényleges tervet a szakaszonkénti, literalapú számítás adja, eltérő terhelésű szakaszokra külön fogyasztással (<a class="xref" href="ch15.html#s15-8">15.8</a>, <a class="xref" href="ch15.html#s15-9">15.9</a>).</p>
+<h3 id="s5-21--hatotav">Hatótáv</h3>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2408em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.10903em;">NM</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">s</span><span class="mord mathnormal mtight">ab</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span><span class="mord mathnormal mtight">e</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span></span></span></span></span> a hatótáv tengeri mérföldben, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">s</span><span class="mord mathnormal mtight">ab</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span><span class="mord mathnormal mtight">e</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a használható üzemanyag literben.</p>
+<p>Ha 90 literből csak 75 litert tekintünk tervezhetőnek, és a fogyasztás 0,9 l/NM:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2019em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">9</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">75</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">83</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>Ez elméleti hatótáv az adott üzemállapotban, nem javasolt útvonalhossz. A visszaút és tartalék miatt csak egy része használható kifelé.</p>
+<hr />
+<h2 id="s5-22">5.22 Egy- és kétmotoros hajó<button class="bm-btn" type="button" data-sec="s5-22" aria-pressed="false" aria-label="Könyvjelző: 5.22 Egy- és kétmotoros hajó"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-22--egy-motor">Egy motor</h3>
+<p>Előny:</p>
+<ul>
+<li>kisebb tömeg;</li>
+<li>kisebb fogyasztás;</li>
+<li>egyszerűbb karbantartás;</li>
+<li>kisebb költség.</li>
+</ul>
+<p>Hátrány:</p>
+<ul>
+<li>egyetlen meghajtási hibapont;</li>
+<li>motorhiba esetén azonnal sodródó hajó.</li>
+</ul>
+<p>A jó horgony, kommunikáció és karbantartás ezért különösen fontos.</p>
+<h3 id="s5-22--ket-motor">Két motor</h3>
+<p>Előny:</p>
+<ul>
+<li>meghajtási redundancia;</li>
+<li>differenciált tolóerővel jó manőverezés;</li>
+<li>nagyobb teljesítmény.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>közös üzemanyagszennyezés mindkettőt leállíthatja;</li>
+<li>közös akkumulátor- vagy vezérlési hiba;</li>
+<li>propeller vagy kötél mindkettőt érintheti;</li>
+<li>kétszeres karbantartási igény;</li>
+<li>egy motoron a hajó nem feltétlenül képes siklani.</li>
+</ul>
+<p>A redundancia akkor valódi, ha a rendszerek megfelelően szeparáltak.</p>
+<hr />
+<h2 id="s5-23">5.23 Szén-monoxid<button class="bm-btn" type="button" data-sec="s5-23" aria-pressed="false" aria-label="Könyvjelző: 5.23 Szén-monoxid"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A szén-monoxid színtelen, szagtalan és íztelen gáz. Benzin- és dízelmotor kipufogógázában is jelen lehet.</p>
+<p>Veszélyes területek:</p>
+<ul>
+<li>zárt kabin;</li>
+<li>ponyvával lezárt cockpit;</li>
+<li>magas farfal mögötti holttér;</li>
+<li>fürdőplatform;</li>
+<li>lassan haladó vagy álló hajó mögötti „station wagon effect” (a far mögötti szívóhatás a kipufogógázt visszahúzza a cockpitba);</li>
+<li>másik hajó kipufogója mellett;</li>
+<li>generátor közelében.</li>
+</ul>
+<p>Tünetei könnyen összetéveszthetők tengeri betegséggel:</p>
+<ul>
+<li>fejfájás;</li>
+<li>szédülés;</li>
+<li>hányinger;</li>
+<li>gyengeség;</li>
+<li>zavartság;</li>
+<li>álmosság;</li>
+<li>eszméletvesztés.</li>
+</ul>
+<p>Az amerikai parti őrség külön figyelmeztet arra, hogy CO a hajón kívül is felhalmozódhat, és tünetei hasonlíthatnak a tengeri betegség vagy az alkohol hatásához. (<a href="https://uscgboating.org/recreational-boaters/carbon-monoxide.php" target="_blank" rel="noopener noreferrer">USCG Boating Safety – Carbon Monoxide</a>)</p>
+<p>Teendő gyanú esetén:</p>
+<ol>
+<li>motor és generátor leállítása, ha biztonságos;</li>
+<li>az érintett személy friss levegőre vitele;</li>
+<li>vészjelzés és orvosi segítség;</li>
+<li>megfelelő szellőztetés;</li>
+<li>nem szabad egyszerűen „pihenni hagyni”.</li>
+</ol>
+<p>Kabinban megfelelő tengeri CO-riasztó szükséges, a gyártói telepítési és csereutasítás szerint.</p>
+<hr />
+<h2 id="s5-24">5.24 Indulás előtti motor-ellenőrzés<button class="bm-btn" type="button" data-sec="s5-24" aria-pressed="false" aria-label="Könyvjelző: 5.24 Indulás előtti motor-ellenőrzés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-24--vizualis-ellenorzes">Vizuális ellenőrzés</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs üzemanyag- vagy olajszivárgás.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A fenékben nincs szokatlan víz.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Az akkumulátor rögzített, a saruk feszesek.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A kormány teljes úton szabadon mozog.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A propeller és skeg ép.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs kötél vagy horgászzsinór a tengelyen.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A motor rögzítése és farfal ép.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A vízbeömlők tiszták.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A megfelelő üzemanyagtank van csatlakoztatva.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A tank szellőzése működik.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Van elegendő motor- és hajtóműolaj a gyártói ellenőrzés szerint.</li>
+</ul>
+<h3 id="s5-24--inditas-utan">Indítás után</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Megjelent a normál hűtővízjel.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs riasztás.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Stabil az alapjárat.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Normális a feszültség és műszerkép.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Előre és hátra szabályosan kapcsol.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs szokatlan vibráció vagy füst.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A kill switch próbája megtörtént a gyártói módon.</li>
+</ul>
+<p>A Yamaha és más motorgyártók külön indulás előtti és út utáni ellenőrzőlistákat biztosítanak; ezek mindig az adott motor kézikönyvével együtt használandók. (<a href="https://yamahaoutboards.com/owner-center/videos/boating/pre-and-post-check-yamaha-boating-academy" target="_blank" rel="noopener noreferrer">Yamaha Outboards – pre and post check</a>)</p>
+<hr />
+<h2 id="s5-25">5.25 Út utáni ellenőrzés<button class="bm-btn" type="button" data-sec="s5-25" aria-pressed="false" aria-label="Könyvjelző: 5.25 Út utáni ellenőrzés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Propeller és hajtómű sérülésmentes.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs új olaj- vagy üzemanyagfolyás.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Fenékvíz mennyisége normális.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Sós víz után a motor a gyártó szerint öblítve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A motor megfelelő tárolási helyzetben.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Üzemanyag-rendszer a gyártói tárolási mód szerint.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Akkumulátor és főkapcsoló megfelelő állásban.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Hibakód és riasztás feljegyezve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Fogyasztás és motoróra rögzítve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Minden rendellenesség javításra kijelölve a következő út előtt.</li>
+</ul>
+<p>A „majd legközelebb megnézem” gyakran azt jelenti, hogy a hiba induláskor, időnyomás alatt kerül elő.</p>
+<hr />
+<h2 id="s5-26">5.26 Karbantartási alapelv<button class="bm-btn" type="button" data-sec="s5-26" aria-pressed="false" aria-label="Könyvjelző: 5.26 Karbantartási alapelv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A pontos periódus mindig a gyártói kézikönyvből származik. A tipikus karbantartási csoportok:</p>
+<ul>
+<li>motorolaj és szűrő;</li>
+<li>hajtóműolaj;</li>
+<li>üzemanyag-szűrők;</li>
+<li>vízpumpa és impeller;</li>
+<li>termosztát;</li>
+<li>gyújtógyertyák;</li>
+<li>anódok;</li>
+<li>vezérműszíj vagy lánc ellenőrzése;</li>
+<li>szelephézag, ha előírt;</li>
+<li>korrózióvédelem;</li>
+<li>propellertengely-zsírzás;</li>
+<li>kormány és trimrendszer;</li>
+<li>akkumulátor;</li>
+<li>szoftver és diagnosztika;</li>
+<li>sterndrive gumiharmonikák, kardán és igazítás;</li>
+<li>dízel előszűrő és vízleválasztó.</li>
+</ul>
+<p>A használati körülmények módosíthatják az igényt:</p>
+<ul>
+<li>sós víz;</li>
+<li>homokos sekély víz;</li>
+<li>sok alapjárat;</li>
+<li>nagy terhelés;</li>
+<li>hosszú tárolás;</li>
+<li>magas hőmérséklet;</li>
+<li>ritka használat.</li>
+</ul>
+<p>A motor ritka használata nem feltétlenül kímélő. A hosszú állás üzemanyag-, korróziós, tömítés- és akkumulátorproblémát okozhat.</p>
+<hr />
+<h2 id="s5-27">5.27 Ismeretlen kölcsönmotor átvétele<button class="bm-btn" type="button" data-sec="s5-27" aria-pressed="false" aria-label="Könyvjelző: 5.27 Ismeretlen kölcsönmotor átvétele"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Kérdezd meg és mutattasd meg:</p>
+<ol>
+<li>pontos indítási eljárás;</li>
+<li>kill switch és tartalék;</li>
+<li>normál hűtővízsugár;</li>
+<li>riasztások jelentése;</li>
+<li>trim és tilt;</li>
+<li>üzemanyagtank és szellőzés;</li>
+<li>tényleges üzemanyagmennyiség;</li>
+<li>főkapcsoló és akkumulátor;</li>
+<li>motorfelnyitás vagy sekélyvízi mód;</li>
+<li>vészhelyzeti telefonszám;</li>
+<li>vontatási pont és horgony;</li>
+<li>ismert hiba vagy sajátosság.</li>
+</ol>
+<p>Készíts fényképet:</p>
+<ul>
+<li>műszerekről indítás után;</li>
+<li>üzemanyagszintről;</li>
+<li>propellerről;</li>
+<li>meglévő sérülésekről;</li>
+<li>riasztási kártyáról.</li>
+</ul>
+<p>A próbakör alatt ne hagyd el azonnal a kikötő környezetét. Ellenőrizd a rendszert kis sebességen, majd rövid siklási próbával.</p>
+<hr />
+<h2 id="s5-28">5.28 Motorhiba esetén alkalmazandó sorrend<button class="bm-btn" type="button" data-sec="s5-28" aria-pressed="false" aria-label="Könyvjelző: 5.28 Motorhiba esetén alkalmazandó sorrend"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-28--aviate-navigate-communicate-tengeri-megfeleloje">AVIATE – NAVIGATE – COMMUNICATE tengeri megfelelője</h3>
+<p>A repülésből ismert prioritási sor – előbb vezesd a gépet, aztán navigálj, csak utána kommunikálj – a hajón is működik, kiegészítve a sodródás megállításával és a hiba értékelésével.</p>
+<h4 id="s5-28--1-iranyitsd-a-hajot">1. Irányítsd a hajót</h4>
+<ul>
+<li>gáz vissza;</li>
+<li>utasok kapaszkodjanak;</li>
+<li>tartsd az orrot biztonságos irányba;</li>
+<li>kerüld a törőhullámot és sekély vizet.</li>
+</ul>
+<h4 id="s5-28--2-allitsd-meg-a-sodrodasi-veszelyt">2. Állítsd meg a sodródási veszélyt</h4>
+<ul>
+<li>horgony, ha megfelelő a mélység és fenék;</li>
+<li>sodródó horgony, ha van és indokolt;</li>
+<li>távolság a parttól, hajóktól és akadályoktól.</li>
+</ul>
+<h4 id="s5-28--3-ertekeld-a-hibat">3. Értékeld a hibát</h4>
+<ul>
+<li>tűz, üzemanyag, vízbetörés vagy túlmelegedés?</li>
+<li>javítható alapvető kezelési hiba?</li>
+<li>romlik-e a helyzet?</li>
+</ul>
+<h4 id="s5-28--4-kommunikalj-koran">4. Kommunikálj korán</h4>
+<ul>
+<li>VHF;</li>
+<li>segélykérés (MAYDAY) vagy sürgősségi közlemény (PAN-PAN), a helyzet súlyossága szerint;</li>
+<li>kölcsönző;</li>
+<li>parti kapcsolattartó.</li>
+</ul>
+<h4 id="s5-28--5-csak-biztonsagos-hibakeresest-vegezz">5. Csak biztonságos hibakeresést végezz</h4>
+<ul>
+<li>kapcsoló;</li>
+<li>kill cord;</li>
+<li>tank és szellőző;</li>
+<li>primer;</li>
+<li>látható propellerakadály;</li>
+<li>biztosíték a kézikönyv szerint.</li>
+</ul>
+<p>Kerülendő:</p>
+<ul>
+<li>forró motoron hűtőrendszert bontani;</li>
+<li>üzemanyagcsövet nyitni;</li>
+<li>nagynyomású dízelrendszert lazítani;</li>
+<li>vízben a propellerhez nyúlni;</li>
+<li>ismételten riasztás ellenére terhelni a motort.</li>
+</ul>
+<hr />
+<h2 id="s5-29">5.29 Gyakori tévedések<button class="bm-btn" type="button" data-sec="s5-29" aria-pressed="false" aria-label="Könyvjelző: 5.29 Gyakori tévedések"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-29--ha-van-hutovizsugar-biztos-jo-a-hutes">„Ha van hűtővízsugár, biztos jó a hűtés.”</h3>
+<p>Az ellenőrző ág folyhat úgy is, hogy a motor más részein elégtelen a vízáramlás. A hőmérséklet-riasztást mindig komolyan kell venni.</p>
+<h3 id="s5-29--a-dizel-nem-all-le">„A dízel nem áll le.”</h3>
+<p>Leállhat szennyezett üzemanyagtól, levegősödéstől, szűrőeltömődéstől, hűtési vagy elektromos hibától.</p>
+<h3 id="s5-29--ket-motorral-nem-lehet-meghajtasi-veszhelyzet">„Két motorral nem lehet meghajtási vészhelyzet.”</h3>
+<p>Közös tank, közös akkumulátor, üzemanyagszennyezés vagy kötél mindkettőt érintheti.</p>
+<h3 id="s5-29--a-muszer-szerint-van-meg-negyed-tank">„A műszer szerint van még negyed tank.”</h3>
+<p>A tankjelző alakfüggő és dőlésre érzékeny lehet. A fogyasztást és motorórát is követni kell.</p>
+<h3 id="s5-29--a-motor-ujraindult-tehat-megjavult">„A motor újraindult, tehát megjavult.”</h3>
+<p>Túlmelegedés, laza kontakt vagy üzemanyag-ellátási hiba átmenetileg eltűnhet, majd rosszabb helyen visszatérhet.</p>
+<h3 id="s5-29--a-propeller-csak-kicsit-serult">„A propeller csak kicsit sérült.”</h3>
+<p>A kiegyensúlyozatlanság hosszú távon tömítés-, csapágy- és hajtóműkárosodást okozhat.</p>
+<hr />
+<h2 id="s5-30">5.30 Elektromos energiamérleg és hibakeresés<button class="bm-btn" type="button" data-sec="s5-30" aria-pressed="false" aria-label="Könyvjelző: 5.30 Elektromos energiamérleg és hibakeresés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az <a class="xref" href="ch05.html#s5-10">5.10</a> felsorolta, mi tartozik az elektromos rendszerhez. Ez a szakasz azt mutatja meg, hogyan tervezd meg az energiafelhasználást, és hogyan keresd meg módszeresen a hibát.</p>
+<p>Kis motorcsónakon az elektromos rendszer két teljesen különböző feladatot lát el:</p>
+<ul>
+<li><strong>indítás</strong> – rövid ideig nagyon nagy áram, néhány másodpercig;</li>
+<li><strong>fogyasztás</strong> – kis áram hosszú ideig, akár egész nap.</li>
+</ul>
+<p>A két igény műszakilag ellentétes, és a legtöbb elektromos gond abból ered, hogy ugyanaz az akkumulátor csinálja mindkettőt.</p>
+<h3 id="s5-30--az-energiamerleg-logikaja">Az energiamérleg logikája</h3>
+<p>Mennyi amperórát (Ah) veszel ki egy nap alatt, és mennyit tudsz visszatölteni? Ez mutatja meg, hogy a napok során fogy-e a tartalékod. Azt viszont, hogy egy horgonyzós nap végén el tudod-e még indítani a motort, az Ah-mérleg önmagában nem dönti el (lásd lent: „Mérleg és indíthatóság”).</p>
+<p>Egy fogyasztó napi igénye:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span></span> az áramfelvétel amperben, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span> a napi működési idő órában, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span></span> pedig a fogyasztás amperórában.</p>
+<p>Az alábbi értékek <strong>tipikus nagyságrendek</strong>, nem konkrét termékadatok. A saját eszközeid tényleges felvételét a gyártói adatlapról vagy méréssel kell megállapítani.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Fogyasztó</th>
+<th>Tipikus áram (12 V)</th>
+<th>Tipikus napi idő</th>
+<th>Nagyságrendi napi igény</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chartplotter</td>
+<td>néhány tized – 1,5 A</td>
+<td>8 h</td>
+<td>5–12 Ah</td>
+</tr>
+<tr>
+<td>VHF készenlétben</td>
+<td>néhány tized A</td>
+<td>10 h</td>
+<td>3–6 Ah</td>
+</tr>
+<tr>
+<td>Hordozható kompresszoros hűtő</td>
+<td>átlagolva 1–2 A</td>
+<td>12 h</td>
+<td>12–25 Ah</td>
+</tr>
+<tr>
+<td>LED navigációs és fedélzeti világítás</td>
+<td>0,5–1,5 A</td>
+<td>2–3 h</td>
+<td>2–4 Ah</td>
+</tr>
+<tr>
+<td>Telefon és tablet töltés</td>
+<td>1–2 A a 12 V oldalon</td>
+<td>néhány óra</td>
+<td>5–12 Ah</td>
+</tr>
+<tr>
+<td>Műszerek, halradar, egyéb</td>
+<td>változó</td>
+<td>változó</td>
+<td>3–8 Ah</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Egy nyugodt adriai kirándulónapon a nagyságrendi összeg így könnyen <strong>40–60 Ah</strong> körül alakul.</p>
+<h4 id="s5-30--szampelda">Számpélda</h4>
+<p>Vegyünk egy napot 45 Ah becsült fogyasztással. A hajón egyetlen, névlegesen 80 Ah-s ólomsavas akkumulátor van.</p>
+<p>Ólomsavas akkumulátornál a névleges kapacitásnak tipikusan csak a fele tekinthető rendszeresen felhasználhatónak, ha nem akarod az élettartamot rombolni:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">ha</span><span class="mord mathnormal mtight" style="margin-right:0.04398em;">sz</span><span class="mord mathnormal mtight">n</span><span class="mord mathnormal mtight">os</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">80</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">40</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">Ah</span></span></span></span></span></span></div>
+<p>A napi 45 Ah tehát <strong>már önmagában több, mint a rendelkezésre álló hasznos kapacitás</strong> – és ebből még indítani is kellene.</p>
+<p>A töltés oldala: egy kisebb-közepes külmotor töltőrendszere névlegesen jellemzően 10–20 A-t adhat (nagy motoroké ennél több), de a tényleges nettó töltőáram alacsonyabb, mert az akkumulátor részben feltöltött állapotban egyre kevesebbet fogad be. Ha aznap összesen két órát jár a motor, és ebből nettó 8 A jut az akkumulátorra:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">t</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">lt</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">16</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">Ah</span></span></span></span></span></span></div>
+<p>A mérleg <strong>mínusz 29 Ah naponta</strong> (<span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">45</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">29</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">Ah</span></span></span></span></span></span>). Az első nap végén még marad valamennyi tartalék, és a motor jó eséllyel elindul – ezért nem tűnik fel a probléma. A hiány viszont halmozódik: a második-harmadik napon az akkumulátor a mélykisütés tartományába kerül, és akkor jön az a reggel, amikor a motor csak kattan.</p>
+<p>Ez a lassú felhalmozódás teszi a hibát alattomossá. Aki csak az adott napot nézi, azt látja, hogy „minden működött”.</p>
+<blockquote>
+<p><strong>A horgonyzós nap nem az időjáráson, hanem az energiamérlegen bukik el.</strong> Ha a napi fogyasztás tartósan nagyobb, mint a tényleges töltés, a tartalék napról napra fogy, és a hasznos kapacitás csak azt határozza meg, mikor fogy el.</p>
+</blockquote>
+<h4 id="s5-30--merleg-es-indithatosag">Mérleg és indíthatóság</h4>
+<p>A pozitív vagy kiegyenlített Ah-mérleg <strong>nem bizonyítja</strong>, hogy a motor el fog indulni. Az amperóra azt mutatja, mennyi töltés van még az akkumulátorban; az indításhoz viszont rövid ideig nagyon nagy áramot kell leadnia, elfogadható feszültségen. Ez három további dologtól függ:</p>
+<ul>
+<li>az <strong>akkumulátor állapotától</strong> – egy öreg, szulfátosodott vagy hidegben dolgozó akkumulátor papíron sok Ah-t tárolhat, mégsem tudja leadni az indítóáramot;</li>
+<li>a <strong>pillanatnyi terheléstől</strong> – ha indításkor a hűtő, a plotter és a töltők is ugyanarról az akkumulátorról mennek, kevesebb jut az indítónak;</li>
+<li>a motor <strong>indítóáram-igényétől</strong> és a kábelek, csatlakozások állapotától (lásd lent: feszültségesés).</li>
+</ul>
+<p>Az indíthatóságot ezért az indítás alatti feszültségesés (lásd „Feszültségértékek diagnózishoz”), külön indítóakkumulátor és – ahol van – az akkumulátorfigyelő adatai együtt mutatják. A legbiztosabb védelem a fogyasztóktól leválasztott indítóakkumulátor.</p>
+<h4 id="s5-30--megoldasi-iranyok">Megoldási irányok</h4>
+<ul>
+<li>nagyobb vagy külön fogyasztói bank;</li>
+<li>napelem;</li>
+<li>a <strong>kényelmi</strong> fogyasztók visszafogása: hűtő előhűtése parton, kijelzők fényerejének csökkentése, felesleges műszerek kikapcsolása.</li>
+</ul>
+<p>A <strong>biztonsági fogyasztók</strong> maradjanak működőképesek. Ha horgonyzás alatt a chartplotter vagy egy külön alkalmazás adja a <strong>horgonyriasztást</strong>, annak kikapcsolása a riasztást is megszünteti; ilyenkor vagy kis fogyasztású üzemmódot, vagy más riasztóeszközt kell használni. Ugyanez igaz a VHF-ra és a horgonyfényre (lásd 10. fejezet).</p>
+<p><strong>Motorjáratás töltés céljából</strong> csak úgy, hogy a szén-monoxid kockázatát kezeled (<a class="xref" href="ch05.html#s5-23">5.23</a>): figyeld, hová fúj a kipufogó, a kabin és a fürdőplatform ne legyen a kipufogógáz útjában, legyen szellőzés, és <strong>senki ne fürödjön, ne tartózkodjon a far közelében</strong>, amíg a motor jár. A szél a kipufogógázt a hajóra és a szomszéd hajókra is visszafújhatja. (<a href="https://uscgboating.org/recreational-boaters/carbon-monoxide-protect.php" target="_blank" rel="noopener noreferrer">USCG – Carbon Monoxide</a>)</p>
+<h3 id="s5-30--indito-es-fogyasztoi-bank-szetvalasztasa">Indító- és fogyasztói bank szétválasztása</h3>
+<p>A leggyakoribb elektromos tervezési hiba a kis hajókon: <strong>minden egyetlen akkumulátorról megy</strong>. Ilyenkor a hűtő, a plotter és a telefonok ugyanazt a tartalékot fogyasztják, amiből a motort is indítani kellene.</p>
+<p>A helyes felépítés:</p>
+<ul>
+<li><strong>indítóakkumulátor</strong> – nagy pillanatnyi áramra tervezve, sekély kisütésre; kizárólag az indító és a motor;</li>
+<li><strong>fogyasztói (house) bank</strong> – mély ciklusra tervezve; plotter, hűtő, világítás, töltők.</li>
+</ul>
+<p>A két bank összekapcsolása a töltéshez történhet választórelével, feszültségérzékelő relével (VSR), DC-DC töltővel vagy a főkapcsoló megfelelő állásával – a hajó saját kapcsolási rajza az irányadó. Az indítóakkumulátort úgy kell bekötni, hogy a fogyasztók <strong>ne tudják lemeríteni</strong>.</p>
+<p>Ha a hajón csak egy akkumulátor van, akkor legalább egy szabály tartandó: <strong>az indításhoz szükséges töltöttséget nem szabad felélni.</strong></p>
+<h3 id="s5-30--feszultsegertekek-diagnozishoz">Feszültségértékek diagnózishoz</h3>
+<p>A feszültség a legegyszerűbb diagnosztikai jel, de csak akkor mond igazat, ha jól méred, és tudod, milyen akkumulátorról van szó.</p>
+<p><strong>Nyugalmi feszültség</strong> csak akkor értelmezhető, ha az akkumulátort néhány órája sem nem töltötték, sem nem terhelték. Frissen töltött akkumulátor felületi töltése hamis, magas értéket mutat.</p>
+<p>Ólomsavas 12 V-os rendszernél az alábbiak <strong>tipikus nagyságrendek</strong>, nem pontos küszöbök:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Nyugalmi feszültség</th>
+<th>Nagyságrendi töltöttség</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kb. 12,7 V fölött</td>
+<td>közel teli</td>
+</tr>
+<tr>
+<td>kb. 12,5 V</td>
+<td>jelentős tartalék</td>
+</tr>
+<tr>
+<td>kb. 12,3 V</td>
+<td>nagyjából fele</td>
+</tr>
+<tr>
+<td>kb. 12,0 V</td>
+<td>kevés tartalék</td>
+</tr>
+<tr>
+<td>kb. 11,8 V alatt</td>
+<td>mélyen lemerült</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Járó motornál a töltési feszültség tipikusan a 13,5–14,5 V nagyságrendjében mozog, típustól és szabályozótól függően. Ha járó motornál a feszültség tartósan a nyugalmi érték körül vagy alatta marad, az <strong>gyanújel</strong> a töltőrendszerre, de önmagában nem bizonyítja, hogy a töltés nem működik. Ugyanezt a képet adhatja:</p>
+<ul>
+<li><strong>alapjárat vagy alacsony fordulat</strong> – sok külmotor töltőtekercse alapjáraton csak kevés áramot ad;</li>
+<li><strong>nagy egyidejű terhelés</strong> – ha a bekapcsolt fogyasztók annyit visznek el, amennyit a töltés ad, a nettó töltőáram nulla körül van, és a feszültség nem emelkedik;</li>
+<li><strong>mélyen lemerült akkumulátor</strong>, amely az első percekben minden áramot elnyel;</li>
+<li><strong>mérési hiba</strong> – rossz pontról mért feszültség (például egy távoli fogyasztónál, feszültségeséssel).</li>
+</ul>
+<p>Értelmes mérés: a fogyasztók nagy részét lekapcsolva, a motor kézikönyve szerinti, alapjáratnál magasabb fordulaton, néhány perc járatás után, közvetlenül az akkumulátor pólusain. Ha a feszültség így sem emelkedik a nyugalmi érték fölé, a töltőrendszer (töltőtekercs, szabályozó/egyenirányító, biztosíték, kábelezés) ellenőrzése <strong>szervizfeladat</strong>; addig az energiamérleget töltés nélkül kell tervezni.</p>
+<p>Indítás alatt a feszültség mindig leesik; a lényeg, hogy <strong>mennyire</strong>. Egészséges rendszernél a mélypont tipikusan 10 V fölött marad. A 9 V körüli vagy alacsonyabb bezuhanás gyenge akkumulátorra, rossz csatlakozásra vagy megszorult motorra utal.</p>
+<blockquote>
+<p><strong>Ezek nagyságrendek.</strong> AGM, gél és különösen lítium (LiFePO4) akkumulátornál a görbe eltér – lítiumnál a feszültség hosszan lapos, ezért töltöttségbecslésre alig alkalmas. Az elsődleges forrás mindig a gyártó adatlapja és a töltési előírás.</p>
+</blockquote>
+<h3 id="s5-30--biztositekok-es-megszakitok">Biztosítékok és megszakítók</h3>
+<p>A biztosíték nem a fogyasztót védi, hanem <strong>a vezetéket</strong>. Azért van, hogy zárlat esetén a kábel ne izzon fel és ne gyújtsa meg a hajót (<a class="xref" href="ch12.html#s12-13">12.13</a>).</p>
+<p>Jellemző típusok:</p>
+<ul>
+<li>lapos, autós típusú biztosíték – kis fogyasztói körök;</li>
+<li>üvegcsöves biztosíték – régebbi berendezéseknél;</li>
+<li>nagy áramú blokkbiztosíték az akkumulátor közvetlen közelében, a főkábelen;</li>
+<li>termikus vagy mágneses megszakító – visszakapcsolható, gyakran bilgepumpánál.</li>
+</ul>
+<blockquote>
+<p><strong>Nagyobb értékű biztosítékot betenni tilos.</strong> A kiolvadt biztosíték nem a probléma, hanem a probléma jelzése. A nagyobb biztosíték nem javít, csak elveszi a vezetéktől a védelmet, és tűzveszélyt hoz létre.</p>
+</blockquote>
+<p>Ha kiolvadt egy biztosíték:</p>
+<ol>
+<li>kapcsold le az adott kört;</li>
+<li>keresd meg, mi történt a hiba pillanatában – új eszközt kötöttek be, kábel dörzsölődött, nedvesség érte a csatlakozót;</li>
+<li>nézd át a vezetéket a dörzsölődési pontokon, átvezetéseknél, a motorbak környékén;</li>
+<li>cseréld <strong>azonos értékű</strong> biztosítékra;</li>
+<li>ha azonnal újra kiolvad, ne próbálkozz tovább: zárlat van, a kört üzemen kívül kell hagyni.</li>
+</ol>
+<h3 id="s5-30--multimeteres-alapmeres">Multiméteres alapmérés</h3>
+<p><strong>A műszer beállítása.</strong> Mérés előtt ellenőrizd, hogy a multiméter <strong>egyenfeszültség-mérő állásban</strong> van (jelölése jellemzően V⎓, VDC vagy „V” egyenes vonallal), a mérőzsinórok pedig a <strong>COM</strong> és a <strong>V</strong> jelű aljzatban vannak. Az áramméréshez használt (A, mA) aljzatban hagyott zsinórral az akkumulátorra kötve a műszer rövidzárat hoz létre: kiolvadhat a biztosítéka, szikrázhat, rosszabb esetben a zsinór vagy a műszer megsérül. Ha nem ismered a készüléket, előbb olvasd el a leírását, vagy kérj segítséget valakitől, aki ismeri – az akkumulátor rövidzárási árama veszélyes.</p>
+<p><strong>Feszültség terhelés nélkül és terhelés alatt.</strong> Ha terheletlenül jónak látszik, de terhelésre bezuhan, az akkumulátor vagy a csatlakozás gyenge.</p>
+<p><strong>Feszültségesés a vezetéken.</strong> Ez a leggyakrabban kihagyott, mégis legárulkodóbb mérés. A multimétert a kör két pontja közé kötöd – például az akkumulátor pozitív pólusa és a fogyasztó pozitív csatlakozója közé –, <strong>miközben a kör terhelve van</strong>. Amit mérsz, az a vezetéken és a csatlakozásokon elveszett feszültség. Néhány tized volt már sok; egy volt körüli esés komoly hibát jelez: korrodált saru, laza csavar, alulméretezett vagy sérült kábel.</p>
+<p>Ugyanezt a mérést a <strong>negatív ágra is</strong> el kell végezni. A rossz testkapcsolat legalább olyan gyakori hibaforrás, mint a rossz pozitív.</p>
+<p><strong>Szakadás keresése.</strong> Feszültségmentesített körön, folytonosságmérési állásban végig lehet menni a vezetéken. A szakadás jellemzően csatlakozónál, átvezetésnél vagy a motor mozgó részénél van.</p>
+<h3 id="s5-30--bikazas-es-segedinditas-hajon">Bikázás és segédindítás hajón</h3>
+<p>A bikázás azért kockázatos hajón, mert:</p>
+<ul>
+<li>a töltés alatt álló ólomsavas akkumulátor <strong>hidrogéngázt</strong> fejleszthet, ami zárt, rosszul szellőző rekeszben felgyűlik;</li>
+<li>a kábel utolsó csatlakoztatása <strong>szikrázik</strong>, éppen az akkumulátor közelében – ezért a gyártói eljárások jellemzően az akkumulátortól távoli testpontot írják elő utolsó csatlakozásnak;</li>
+<li>a hajón egyszerre lehet jelen benzingőz és akkumulátorgáz;</li>
+<li>fordított polaritás pillanatok alatt tönkreteheti a motorvezérlő elektronikát;</li>
+<li>a kis hajó mozog, a rosszul rögzített kábel lecsúszhat és zárlatot okozhat.</li>
+</ul>
+<p>Ha nincs más lehetőség, a gyártói eljárást kell követni, jó állapotú, megfelelő keresztmetszetű kábellel, jól szellőző környezetben. Benzinszag esetén semmilyen körülmények között nem szabad csatlakoztatni.</p>
+<h3 id="s5-30--korrozio-a-csatlakozasokon">Korrózió a csatlakozásokon</h3>
+<p>A sós, párás adriai környezet a kötéseket támadja meg elsőként. Jellemző tünet, hogy minden működik – amíg nem kell nagy áram.</p>
+<ul>
+<li>zöldes vagy fehéres kiverődés a sarukon és a csatlakozókon;</li>
+<li>felfúvódott, merevvé vált kábelvég a szigetelés alatt – a só a réz mentén felkúszik;</li>
+<li>laza, kézzel elmozdítható saru;</li>
+<li>oxidálódott testpont a farfalon vagy a motorbakon;</li>
+<li>vízbe lógó, be nem tömített csatlakozó a fenékvíz szintjén.</li>
+</ul>
+<p>Az akkumulátorrekesznek szárazon és szellősen kell maradnia, az akkumulátornak rögzítettnek kell lennie. A korrózióvédő anyagot a <strong>kötés meghúzása után</strong>, a fémes érintkezésre kell felvinni, nem alá.</p>
+<h3 id="s5-30--tipikus-hibafak">Tipikus hibafák</h3>
+<p><strong>Az indító nem forog.</strong></p>
+<ol>
+<li>Világítanak-e a műszerek? Ha semmi nincs: főkapcsoló, főbiztosíték vagy fő testkapcsolat.</li>
+<li>Van műszerfény, de kulcsra semmi: indítási retesz (üresállás, motorleállító).</li>
+<li>Egy hangos kattanás, aztán csend: gyenge akkumulátor, rossz saru vagy hibás indítórelé. Mérj feszültségesést az indító főkábelén.</li>
+<li>Gyors kattogás: az akkumulátor terhelésre bezuhan.</li>
+<li>Semmi hang: relé, retesz vagy vezetékszakadás.</li>
+</ol>
+<p><strong>Forog, de nem indul.</strong> Ez rendszerint üzemanyag- vagy gyújtáshiba. Elektromos oldalról annyi tartozik ide, hogy ha az akkumulátor feszültsége forgatás közben nagyon lezuhan, a motorvezérlő és a befecskendezés is alultápláltan dolgozik.</p>
+<p><strong>Terhelésre minden kialszik.</strong> A plotter újraindul, a műszerek villognak, amikor bekapcsol a hűtő vagy indítózol. Klasszikus feszültségesési tünet: gyenge akkumulátor, rossz pozitív vagy negatív kötés, alulméretezett táp. Először a testkapcsolatot mérd.</p>
+<p><strong>A fogyasztó néha működik.</strong> A legnehezebb hiba, mert nem reprodukálható a kikötőben. Jellemző okok: hullámban mozduló, félig szakadt vezeték; nedvesedő csatlakozó; korrodált érintkező; sérült biztosítékfoglalat. Mérés közben óvatosan mozgasd a kábelköteget – a kiugró feszültségesés megmutatja a helyet.</p>
+<p>Kapcsolódó szakaszok: <a class="xref" href="ch05.html#s5-10">5.10</a> (rendszerelemek), <a class="xref" href="ch12.html#s12-13">12.13</a> (elektromos tűz), <a class="xref" href="ch16.html#s16-12">16.12</a> (parti áram), <a class="xref" href="ch17.html#s17-11">17.11</a> (degradált üzem).</p>
+<hr />
+<h2 id="s5-31">5.31 Ellenőrző feladatok<button class="bm-btn" type="button" data-sec="s5-31" aria-pressed="false" aria-label="Könyvjelző: 5.31 Ellenőrző feladatok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s5-31--1-feladat">1. feladat</h3>
+<p>A motor öt perc nagyobb gáz után gyengül és leáll. A primer bulb összeesett. Mi a valószínű ok?</p>
+<h4 id="s5-31--megoldas">Megoldás</h4>
+<p>A motor üzemanyagot szív, de a tankból nem érkezik megfelelő utánpótlás. Valószínű tank-szellőző, pickup vagy csőelzáródás. A rendszert biztonságosan ellenőrizni kell; nem szabad tovább terhelni.</p>
+<h3 id="s5-31--2-feladat">2. feladat</h3>
+<p>Kanyarban a fordulatszám hirtelen felugrik, kiegyenesítés és betrimmelés után visszaáll. Mi történt?</p>
+<h4 id="s5-31--megoldas-2">Megoldás</h4>
+<p>Valószínű propellerventiláció. A propeller levegőt kapott a felszínről vagy kipufogóáramból.</p>
+<h3 id="s5-31--3-feladat">3. feladat</h3>
+<p>Egyenesben minden nagyobb gázadásnál felpörög a motor, de kis gáznál halad. Trimváltoztatás nem segít. Mi lehet?</p>
+<h4 id="s5-31--megoldas-3">Megoldás</h4>
+<p>Megcsúszó propelleragy vagy hajtási hiba valószínű. A propellert és hajtást ellenőrizni kell.</p>
+<h3 id="s5-31--4-feladat">4. feladat</h3>
+<p>Túlmelegedési riasztás szól, de még két mérföld a kikötő. Helyes-e teljes gázzal hazamenni, hogy rövidebb ideig járjon a motor?</p>
+<h4 id="s5-31--megoldas-4">Megoldás</h4>
+<p>Nem. A nagy terhelés gyorsan súlyos motorkárt okozhat. Gáz vissza, szükség szerint leállítás, sodródás biztosítása, alapellenőrzés és segítségkérés szükséges.</p>
+<h3 id="s5-31--5-feladat">5. feladat</h3>
+<p>Egy utas fejfájásra, hányingerre és szédülésre panaszkodik a ponyvával zárt cockpitban. A többiek tengeri betegségre gondolnak. Mi legyen a feltételezés?</p>
+<h4 id="s5-31--megoldas-5">Megoldás</h4>
+<p>Szén-monoxid-mérgezést is feltételezni kell. Motor/generátor leállítása, friss levegő, sürgős orvosi segítség és szellőztetés szükséges.</p>
+<h3 id="s5-31--6-feladat">6. feladat</h3>
+<p>A hajó névleges 100 literes tankkal rendelkezik. A gazdaságos fogyasztás 1 l/NM. Tervezhető-e 50 NM kifelé és 50 NM vissza?</p>
+<h4 id="s5-31--megoldas-6">Megoldás</h4>
+<p>Nem. A teljes tank nem tekinthető felhasználhatónak, és nincs időjárási, kerülő- vagy vészhelyzeti tartalék. Az útvonal meghaladja a biztonságosan tervezhető hatótávot.</p>
+<hr />
+<h2 id="az-5-fejezet-osszefoglalasa">Az 5. fejezet összefoglalása<button class="bm-btn" type="button" data-sec="az-5-fejezet-osszefoglalasa" aria-pressed="false" aria-label="Könyvjelző: Az 5. fejezet összefoglalása"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>A motorhiba előtt a hajó sodródási és navigációs helyzetét kell biztosítani.</li>
+<li>A külmotor egy egységben tartalmazza a motort, hajtóművet, kormányzást és trimet.</li>
+<li>A kétütemű és négyütemű motor kenése és kezelése eltér.</li>
+<li>Benzines belmotornál a géptéri szellőzés és az üzemanyaggőz ellenőrzése létfontosságú.</li>
+<li>A tank szellőzésének hibája terhelésre motorleállást okozhat.</li>
+<li>Az ellenőrző vízsugár hasznos, de nem bizonyítja a teljes hűtőrendszer hibátlanságát.</li>
+<li>Túlmelegedési riasztásnál a terhelést azonnal csökkenteni kell; alacsony olajnyomásnál a motort – amint a hajó és a személyek biztonsága engedi – le kell állítani, és a gyártói utasítás szerint kell eljárni.</li>
+<li>Laza akkumulátorsaru és hibás főkapcsoló gyakori, de komoly hibaforrás.</li>
+<li>A propellerventiláció, agycsúszás és kavitáció eltérő jelenség.</li>
+<li>A hatótávot liter/tengeri mérföld és használható üzemanyag alapján kell számolni.</li>
+<li>Két motor csak akkor jelent valódi redundanciát, ha a közös hibapontok korlátozottak.</li>
+<li>A szén-monoxid tünetei összetéveszthetők tengeri betegséggel.</li>
+<li>A karbantartási periódust mindig az adott motor kézikönyve határozza meg.</li>
+<li>Kölcsönhajón a riasztásokat, üzemanyag-rendszert és vészkezelést indulás előtt meg kell ismerni.</li>
+</ol>
+<h2 id="kovetkezo-fejezet">Következő fejezet<button class="bm-btn" type="button" data-sec="kovetkezo-fejezet" aria-pressed="false" aria-label="Könyvjelző: Következő fejezet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="kovetkezo-fejezet--6-hajokezeles">6. Hajókezelés</h3>
+<p>A következő rész témái:</p>
+<ul>
+<li>kis sebességű manőverezés;</li>
+<li>kormányhatás és propellervíz;</li>
+<li>előre–üres–hátra kapcsolás;</li>
+<li>szél és áramlat;</li>
+<li>indulás és kikötés;</li>
+<li>fordulópont és farseprés;</li>
+<li>trim, trimlap és súlyelosztás;</li>
+<li>siklásba kerülés;</li>
+<li>kanyarodás és sebességkezelés;</li>
+<li>egymotoros és kétmotoros manőver;</li>
+<li>gyakorlófeladatok biztonságos vízen.</li>
+</ul>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=5">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><a class="btn" rel="prev" href="ch04.html">‹ 4. fejezet</a><a class="btn" rel="next" href="ch06.html">6. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>

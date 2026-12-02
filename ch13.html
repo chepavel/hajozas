@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>13. fejezet – VHF és tengeri kommunikáció</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">13. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="13">
+<h1 id="13-fejezet-vhf-es-tengeri-kommunikacio">13. fejezet – VHF és tengeri kommunikáció</h1>
+<p><em>Rádiórendszer, DSC, segélyhívások, csatornák és rádiófegyelem</em></p>
+<p>A tengeri VHF nem telefon a hajóban. Közös, szabályozott rádiórendszer, amelyben:</p>
+<ul>
+<li>a környékbeli hajók ugyanazt a forgalmat hallhatják;</li>
+<li>a parti mentésirányítás azonnal bekapcsolódhat;</li>
+<li>a pozíció és azonosító digitálisan továbbítható;</li>
+<li>a rövid, szabványos üzenet életet menthet.</li>
+</ul>
+<p>A rádió értékét három tényező szorozza össze:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">hasznoss</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">g</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">el</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">rhet</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˝</span></span></span></span></span></span></span><span class="mord">s</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">g</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">m</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">u</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˝</span></span></span></span></span></span></span><span class="mord">k</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">¨</span></span></span></span></span></span></span><span class="mord">d</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˝</span></span></span></span></span></span></span><span class="mord">k</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">pess</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">g</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord text"><span class="mord">kezel</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">si tud</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">s</span></span></span></span></span></span></div>
+<p>A kabinban elzárt, lemerült vagy MMSI nélküli DSC-rádió sokkal kevesebbet ér, mint egy működő, személyzet által begyakorolt készülék.</p>
+<hr />
+<h2 id="s13-1">13.1 Miért jobb a VHF a telefonnál?<button class="bm-btn" type="button" data-sec="s13-1" aria-pressed="false" aria-label="Könyvjelző: 13.1 Miért jobb a VHF a telefonnál?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-1--vhf-elonyei">VHF előnyei</h3>
+<ul>
+<li>egyszerre több közeli hajó és parti állomás hallja;</li>
+<li>nem mobilhálózatra épül;</li>
+<li>szabványos tengeri segélyeljárást használ;</li>
+<li>a hívó fél rádiójelét mentőegység bemérheti;</li>
+<li>DSC-vel azonosító és pozíció küldhető;</li>
+<li>időjárási és navigációs információ fogadható;</li>
+<li>kesztyűben, nedves környezetben is kezelhető hajózási eszköz.</li>
+</ul>
+<h3 id="s13-1--telefon-elonyei">Telefon előnyei</h3>
+<ul>
+<li>közvetlen, privát beszélgetés;</li>
+<li>részletes adat, kép és térkép küldhető;</li>
+<li>a legtöbb utas ismeri;</li>
+<li>partközelben jó kiegészítő.</li>
+</ul>
+<h3 id="s13-1--telefon-korlatai">Telefon korlátai</h3>
+<ul>
+<li>lehet, hogy nincs térerő;</li>
+<li>a hívást a környező hajók nem hallják;</li>
+<li>a készülék nincs mindig vízállóan a személyen;</li>
+<li>a mentésirányító nem feltétlenül kap automatikusan hajóazonosítót és pontos pozíciót;</li>
+<li>vízbe eséskor a hajón maradhat.</li>
+</ul>
+<p>A jó rendszer nem választ a kettő között: fix VHF + kézi VHF + vízálló telefon, az út jellegéhez igazítva.</p>
+<hr />
+<h2 id="s13-2">13.2 Fix és kézi VHF<button class="bm-btn" type="button" data-sec="s13-2" aria-pressed="false" aria-label="Könyvjelző: 13.2 Fix és kézi VHF"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-2--fix-vhf">Fix VHF</h3>
+<p>Előnye:</p>
+<ul>
+<li>nagy, jellemzően 25 W-os adóteljesítmény;</li>
+<li>magas külső antenna;</li>
+<li>hajó elektromos rendszeréről működik;</li>
+<li>DSC és GPS-integráció;</li>
+<li>nagyobb kijelző és hangszóró.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>az akkumulátorrendszer meghibásodása leállíthatja;</li>
+<li>hajóelhagyáskor nem vihető magunkkal;</li>
+<li>az antenna vagy kábel sérülése rejtett hibát okozhat.</li>
+</ul>
+<h3 id="s13-2--1-w-vagy-25-w">1 W vagy 25 W?</h3>
+<p>A készüléken váltható teljesítmény nem „gyenge” és „erős” beállítás, hanem használati szabály:</p>
+<ul>
+<li><strong>rövid távú hívásnál – marina, közeli hajó, kikötői forgalom – 1 W-ot kell használni.</strong> A rádiós alapszabály a szükséges legkisebb teljesítmény. A VHF közös erőforrás: a felesleges 25 W nagy területen foglalja a csatornát, és távoli állomásokat zavar;</li>
+<li><strong>25 W-ot akkor, ha a távolság vagy a helyzet indokolja</strong> – parti állomás hívása, biztonsági forgalom, vészhelyzet;</li>
+<li>egyes csatornák eleve <strong>1 W-ra korlátozottak</strong> (nemzetközileg például a 15-ös és a 17-es, helyenként további csatornák is); sok készülék ezeken automatikusan visszavesz, de ezt a kézikönyvből kell ellenőrizni.</li>
+</ul>
+<p>Vészhelyzetben gyakorlatilag mindig a nagy teljesítmény a helyes. A hiba nem a kis teljesítményű (low-power, „LO”) mód létezése, hanem az, ha valaki rossz helyzetben hagyja rajta – ezért a Mayday előtt a teljesítményt ellenőrizni kell.</p>
+<h3 id="s13-2--kezi-vhf">Kézi VHF</h3>
+<p>Előnye:</p>
+<ul>
+<li>hordozható;</li>
+<li>személyen tartható;</li>
+<li>tartalék rendszer;</li>
+<li>dinghyben és hajóelhagyáskor használható;</li>
+<li>egyes modellek úsznak, DSC/GPS-képesek.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>jellemzően 1–6 W;</li>
+<li>alacsony antenna;</li>
+<li>kisebb hatótáv;</li>
+<li>akkumulátoridő;</li>
+<li>vízállósági fokozat modellenként eltér.</li>
+</ul>
+<p>A kézi rádiót nem a kabinban, hanem a vezető vagy kijelölt személy közelében, rögzítve kell tartani.</p>
+<hr />
+<h2 id="s13-3">13.3 VHF-hatótávolság<button class="bm-btn" type="button" data-sec="s13-3" aria-pressed="false" aria-label="Könyvjelző: 13.3 VHF-hatótávolság"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tengeri VHF közel egyenes vonalban terjed. A fő korlát a rádióhorizont.</p>
+<p>Közelítő képlet:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">[</span><span class="mord"><span class="mord mathrm">NM</span></span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.8em;vertical-align:-0.65em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size2">(</span></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.0061em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.9661em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2339em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.0061em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.9661em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2339em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size2">)</span></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> és <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> az antennák magassága méterben;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span> a közelítő rádióhorizont tengeri mérföldben.</li>
+</ul>
+<h3 id="s13-3--pelda-kezi-radio-es-mentoallomas">Példa – kézi rádió és mentőállomás</h3>
+<ul>
+<li>kézi antenna: 2 m;</li>
+<li>parti antenna: 100 m.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.2061em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mopen">(</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9561em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;">2</span></span><span style="top:-2.9161em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.2061em;vertical-align:-0.25em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9561em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">100</span></span></span><span style="top:-2.9161em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mclose">)</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mopen">(</span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">41</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">10</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">25</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>Ez ideális geometriai közelítés. A valós hatótávot csökkenti:</p>
+<ul>
+<li>hegy, sziget és épület;</li>
+<li>rossz antenna vagy kábel;</li>
+<li>alacsony akkufeszültség;</li>
+<li>hullámvölgy;</li>
+<li>rádiózavar;</li>
+<li>rossz időjárási és terjedési körülmény.</li>
+</ul>
+<p>Két kis hajó kézi rádióval jóval kisebb távolságot érhet el, mert mindkét antenna alacsony.</p>
+<blockquote>
+<p><strong>Antenna-magasság gyakran többet számít, mint néhány watt többletteljesítmény.</strong></p>
+</blockquote>
+<hr />
+<h2 id="s13-4">13.4 Antenna és rendszerellenőrzés<button class="bm-btn" type="button" data-sec="s13-4" aria-pressed="false" aria-label="Könyvjelző: 13.4 Antenna és rendszerellenőrzés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A fix VHF teljes rendszer:</p>
+<ul>
+<li>rádió;</li>
+<li>tápellátás;</li>
+<li>biztosíték;</li>
+<li>koaxiális kábel;</li>
+<li>csatlakozó;</li>
+<li>antenna;</li>
+<li>GPS-adat;</li>
+<li>MMSI-programozás.</li>
+</ul>
+<p>Gyakori hibák:</p>
+<ul>
+<li>korrodált csatlakozó;</li>
+<li>megtört kábel;</li>
+<li>víz az antennában;</li>
+<li>kikötői javítás után kihúzott GPS/NMEA kapcsolat;</li>
+<li>az akkumulátor indítózáskor beeső feszültsége;</li>
+<li>hibás mikrofon/PTT;</li>
+<li>rosszul beállított zajzár (squelch): túl magasra állítva elnyomja a gyenge, távoli jelet, túl alacsonyan folyamatos zúgást hagy;</li>
+<li>túl halk hangerő;</li>
+<li>rossz csatorna és low-power mód.</li>
+</ul>
+<h3 id="s13-4--indulas-elotti-ellenorzes">Indulás előtti ellenőrzés</h3>
+<ul>
+<li>bekapcsol;</li>
+<li>hangerő (a hallható jel erőssége) és – külön – zajzár (squelch: az a küszöb, amely alatt a rádió elnémítja a háttérzajt; épp a zúgás eltűnéséig állítsd);</li>
+<li>megfelelő UTC-idő és GPS-pozíció;</li>
+<li>MMSI megjelenik;</li>
+<li>antenna sértetlen;</li>
+<li>kézi rádió feltöltött;</li>
+<li>helyi eljárás szerinti teszthívás.</li>
+</ul>
+<p>DSC distress riasztást soha nem szabad tesztelés céljából elküldeni. A rádió gyártói tesztfunkcióját vagy helyi engedélyezett radio-check eljárást kell használni. A USCG például külön DSC test call eljárást ír le, és kifejezetten tiltja a distress alert tesztként történő használatát. (<a href="https://www.navcen.uscg.gov/performing-vhf-marine-radio-check" target="_blank" rel="noopener noreferrer">USCG – Performing a VHF Marine Radio Check</a>)</p>
+<hr />
+<h2 id="s13-5">13.5 MMSI<button class="bm-btn" type="button" data-sec="s13-5" aria-pressed="false" aria-label="Könyvjelző: 13.5 MMSI"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az MMSI (Maritime Mobile Service Identity, tengeri mozgószolgálati azonosító) kilencjegyű rádióazonosító. Formátuma az azonosított állomás rendeltetésétől függ (ITU-R M.585), ezért a MID nem mindig az első három számjegy:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Rendeltetés</th>
+<th>Formátum (példa)</th>
+<th>Hol a MID?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>egyedi hajóállomás</td>
+<td><code>MIDxxxxxx</code></td>
+<td>1–3. jegy</td>
+</tr>
+<tr>
+<td>hajócsoport</td>
+<td><code>0MIDxxxxx</code></td>
+<td>2–4. jegy</td>
+</tr>
+<tr>
+<td>parti állomás</td>
+<td><code>00MIDxxxx</code></td>
+<td>3–5. jegy</td>
+</tr>
+<tr>
+<td>egyes kézi (hordozható) VHF-ek, ahol a nemzeti rendszer ezt alkalmazza</td>
+<td><code>8MIDxxxxx</code></td>
+<td>2–4. jegy</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A táblázat a gyakorlatban leggyakoribb formátumokat mutatja, nem a teljes kiosztást; a további speciális formátumokat (például mentőeszközök) és az aktuális kiosztást az ITU-R M.585 legfrissebb változata adja.</p>
+<p>Egyedi <strong>hajóállomásnál</strong> az első három számjegy a <strong>MID (Maritime Identification Digits)</strong>, amely a lobogó szerinti államot azonosítja – Magyarországhoz a 243, Horvátországhoz a 238, Olaszországhoz a 247, Görögországhoz a 237 tartozik.</p>
+<p><strong>Egyes államoknak több MID-jük is van</strong> (Görögországhoz például a 237 mellett a 239, 240 és 241 is tartozik; az Egyesült Királysághoz a 232–235), és a kiosztást az ITU időnként módosítja. Ezért a MID önmagában nem alkalmas kategorikus ítéletre: abból, hogy egy szám nem szerepel a fenti négy között, még nem következik, hogy hibás.</p>
+<p>Amit viszont érdemes tudni: <strong>a hajó hívójele és MMSI-je ugyanahhoz a lobogóállamhoz tartozik.</strong> Magyar lajstromú hajónál magyar hívójelelőtag (HA vagy HG) mellé magyar MID-del (243) kezdődő MMSI jár. A HAA–HAZ és a HGA–HGZ sorozatot az ITU Rádiószabályzat 42. függeléke Magyarországnak osztja ki; a hajóállomás hívójelének lehetséges szerkezetét (például két karakter és két betű, vagy két karakter után négy számjegy) az RR 19.55 sorolja fel (<a href="https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf" target="_blank" rel="noopener noreferrer">ITU Radio Regulations, 2024, 1. kötet, 19. cikk</a>; <a href="https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.102.pdf" target="_blank" rel="noopener noreferrer">2. kötet, 42. függelék</a>). Magyar úszó járműnél a hívójelet hatósági határozat jelöli ki, és ennek másolata a rádióengedély-kérelem melléklete (<a href="https://nmhh.hu/cikk/1601/Eljarasi_tajekoztato_a_tengeri_es_belvizi_mozgo_allomasok_engedelyezeserol" target="_blank" rel="noopener noreferrer">NMHH eljárási tájékoztató</a>); hogy a lehetséges szerkezetek közül a magyar gyakorlat melyiket adja kedvtelési hajónak, azt a saját hajó határozatából kell venni. Ha a kettő látványosan más országra mutat, az rendszerint hibás programozásra, előző tulajdonostól maradt beállításra vagy elavult regisztrációra utal – érdemes ellenőrizni, de nem szabad belőle biztos következtetést levonni. Az aktuális MID-kiosztás az ITU nyilvántartásából ellenőrizhető.</p>
+<p>Kapcsolódhat:</p>
+<ul>
+<li>hajóhoz;</li>
+<li>parti állomáshoz;</li>
+<li>kézi rádióhoz a nemzeti rendszer szerint;</li>
+<li>csoporthoz;</li>
+<li>AIS-hez;</li>
+<li>DSC-hez.</li>
+</ul>
+<p>A helyes regisztráció tartalmazhat:</p>
+<ul>
+<li>hajónév;</li>
+<li>típus és méret;</li>
+<li>hívójel;</li>
+<li>tulajdonos és vészkapcsolat;</li>
+<li>rádió- és biztonsági felszerelés.</li>
+</ul>
+<p>Segélyhíváskor a mentésirányító az MMSI alapján gyorsabban kap képet a hajóról.</p>
+<h3 id="s13-5--programozas">Programozás</h3>
+<p>Sok rádióban az MMSI csak egyszer vagy korlátozott alkalommal írható be, utána szerviz szükséges. Ezért:</p>
+<ul>
+<li>ne találj ki ideiglenes számot;</li>
+<li>ne használd az előző hajó MMSI-jét;</li>
+<li>használt rádiónál ellenőrizd a programozást;</li>
+<li>hajóeladáskor a nemzeti hatóság eljárása szerint frissítsd a regisztrációt.</li>
+</ul>
+<h3 id="s13-5--gps-kapcsolat">GPS-kapcsolat</h3>
+<p>A DSC distress alert csak akkor tartalmaz használható automatikus pozíciót, ha:</p>
+<ul>
+<li>a rádióban belső GNSS van; vagy</li>
+<li>külső chartplottertől helyes pozícióadatot kap.</li>
+</ul>
+<p>A kijelzőn ellenőrizni kell:</p>
+<ul>
+<li>érvényes koordináta;</li>
+<li>friss időbélyeg (UTC);</li>
+<li>nincs <code>NO GPS</code> vagy hasonló figyelmeztetés.</li>
+</ul>
+<p>Ha nincs GNSS-adat, a legtöbb DSC-rádióba <strong>kézzel is beírható</strong> a pozíció és az UTC-idő. Ez jobb a semminél, de elavul: a kézi pozíció a hajó mozgásával egyre pontatlanabb, ezért a készülék kézikönyve szerinti módon rendszeresen frissíteni kell (sok rádió figyelmeztet, ha a kézi pozíció néhány óránál régebbi). A pontos menüt és a figyelmeztetés idejét a gyártói kézikönyv adja.</p>
+<p>A USCG DSC-útmutatója is kiemeli, hogy a helyzet csak belső vagy csatlakoztatott GPS esetén kerül az alertbe. (<a href="https://www.navcen.uscg.gov/dsc-distress" target="_blank" rel="noopener noreferrer">USCG – DSC Distress</a>)</p>
+<hr />
+<h2 id="s13-6">13.6 DSC<button class="bm-btn" type="button" data-sec="s13-6" aria-pressed="false" aria-label="Könyvjelző: 13.6 DSC"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A DSC (Digital Selective Calling, digitális szelektív hívás) digitális hívórendszer.</p>
+<p>Lehetővé teszi:</p>
+<ul>
+<li>distress alert;</li>
+<li>urgency és safety hívás;</li>
+<li>egyedi hajó hívása MMSI alapján;</li>
+<li>csoporthívás;</li>
+<li>all ships call;</li>
+<li>pozíciókérés vagy -küldés egyes készülékeken.</li>
+</ul>
+<p>A DSC nem hangfelvételt küld. Rövid digitális adatcsomagot ad le, amely riasztja a megfelelő rádiókat és átirányíthatja őket a kijelölt hangcsatornára.</p>
+<h3 id="s13-6--dsc-distress-tartalma">DSC distress tartalma</h3>
+<p>Készüléktől és beállítástól függően:</p>
+<ul>
+<li>hívó MMSI;</li>
+<li>pozíció;</li>
+<li>idő;</li>
+<li>vészhelyzet típusa;</li>
+<li>további kommunikáció csatornája.</li>
+</ul>
+<p>A DSC alert nem helyettesíti a hangos Maydayt. A digitális riasztás után Channel 16-on hangüzenetet kell adni, ha lehetséges. (<a href="https://www.rya.org.uk/water-safety/communication/onboard-communications/" target="_blank" rel="noopener noreferrer">RYA – Onboard Communications</a>)</p>
+<hr />
+<h2 id="s13-7">13.7 A legfontosabb csatornák<button class="bm-btn" type="button" data-sec="s13-7" aria-pressed="false" aria-label="Könyvjelző: 13.7 A legfontosabb csatornák"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-7--channel-16-156-800-mhz">Channel 16 – 156,800 MHz</h3>
+<p>Nemzetközi feladata:</p>
+<ul>
+<li>distress;</li>
+<li>urgency;</li>
+<li>safety;</li>
+<li>rövid hívás és kapcsolatfelvétel.</li>
+</ul>
+<p>A rutinbeszélgetést gyorsan át kell vinni megfelelő munkacsatornára (working channel).</p>
+<p><strong>Figyelés a 16-oson:</strong> ha a rádió be van kapcsolva és nem folyik forgalom másik csatornán, a 16-oson kell figyelni. Az ITU Rádiószabályzat szerint a DSC-vel felszerelt hajóállomás tengeren <strong>köteles</strong> automatikus DSC-figyelést tartani a vészhívó frekvenciákon (RR 31.17), a 16-os csatornán (156,8 MHz) pedig a hangfigyelést – ahol megvalósítható – <strong>ajánlja</strong> (RR 31.18, „should, where practicable”). Hogy egy kedvtelési hajóra ezen felül milyen kötelező figyelési szabály vonatkozik, azt a lobogóállam és a hajózási terület nemzeti joga dönti el. Ez nem udvariassági kérdés – a 16-os csak akkor működik segélyhívó csatornaként, ha ténylegesen hallgatja valaki. A fix DSC-rádiók többsége emellett külön vevővel automatikusan, folyamatosan figyeli a 70-es csatornát; ezt külön nem kell bekapcsolni, és ha a menü engedi is, kikapcsolni nem szabad. Egyes kézi DSC-rádiók csak a hangcsatornával váltakozva figyelnek – ezt a kézikönyv mondja meg.</p>
+<h3 id="s13-7--channel-70-156-525-mhz">Channel 70 – 156,525 MHz</h3>
+<p>Kizárólag DSC digitális forgalomra szolgál. Hangkommunikáció tilos. A nemzetközi csatornakiosztás szerint a 70-es csatorna distress, safety és calling DSC-célú csatorna. (<a href="https://www.navcen.uscg.gov/international-vhf-marine-radio-channels-freq" target="_blank" rel="noopener noreferrer">USCG NAVCEN – International VHF Channels</a>; ITU RR 5.226 és 52.159)</p>
+<h3 id="s13-7--channel-13">Channel 13</h3>
+<p>Sok térségben hajó–hajó navigációs biztonsági kommunikációra használják, különösen nagy hajók között. A pontos kötelező használat, teljesítménykorlát és figyelési szabály országonként változhat.</p>
+<h3 id="s13-7--hajo-hajo-munkacsatornak">Hajó–hajó munkacsatornák</h3>
+<p>A nemzetközi csatornakiosztás néhány csatornát kifejezetten hajók közötti forgalomra tart fenn. Ezeket érdemes fejből tudni, mert a 16-osról ide kell átlépni:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th style="text-align:right">Csatorna</th>
+<th>Szerep</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right"><strong>06</strong></td>
+<td>elsődleges nemzetközi hajó–hajó csatorna; SAR-koordinációra is használt</td>
+</tr>
+<tr>
+<td style="text-align:right"><strong>08</strong></td>
+<td>nemzetközi hajó–hajó munkacsatorna</td>
+</tr>
+<tr>
+<td style="text-align:right"><strong>72</strong></td>
+<td>nemzetközi hajó–hajó munkacsatorna (csak hajó–hajó)</td>
+</tr>
+<tr>
+<td style="text-align:right"><strong>77</strong></td>
+<td>nemzetközi hajó–hajó munkacsatorna</td>
+</tr>
+<tr>
+<td style="text-align:right"><strong>09</strong></td>
+<td>több térségben másodlagos hívócsatorna, illetve kishajó- és marinaforgalom</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A nemzetközi kiosztás jó kiindulópont, de nem garancia: a tényleges munkacsatornát mindig a helyi kiosztás, a hívott állomás utasítása és az almanach szerint válaszd. Hajó–hajó egyeztetésre a nemzetközi hajó–hajó csatornák (például 06, 08, 72, 77) jellemzően alkalmasak, de előfordulhat, hogy egy adott térségben valamelyik foglalt vagy más célra kijelölt – ilyenkor a hívott fél vagy a parti állomás javaslata dönt.</p>
+<blockquote>
+<p><strong>Vigyázat a 68-assal.</strong> Az Egyesült Államokban a 68-as elterjedt (nem kereskedelmi) hajó–hajó csatorna, Európában viszont sok helyen kikötői vagy marinacsatornaként használják. Amerikai forrásból származó szokásokat nem lehet automatikusan áthozni – a csatornakiosztás régiónként eltér, és a helyi almanach az irányadó.</p>
+</blockquote>
+<h3 id="s13-7--working-channels">Working channels</h3>
+<p>A kikötők, marinák, VTS, pilot és hajó–hajó beszélgetések munkacsatornái helyiek.</p>
+<p>Nem szabad feltételezni, hogy:</p>
+<ul>
+<li>ugyanaz a marina minden országban ugyanazon a csatornán van;</li>
+<li>egy alkalmazás régi adata helyes;</li>
+<li>a horgászhajók informális csatornája hivatalos.</li>
+</ul>
+<p>Forrás:</p>
+<ul>
+<li>almanach;</li>
+<li>friss pilot book;</li>
+<li>marina honlapja;</li>
+<li>hivatalos Notice to Mariners;</li>
+<li>VTS vagy parti őrség.</li>
+</ul>
+<h3 id="s13-7--dual-watch-es-scan">Dual watch és scan</h3>
+<p>Dual watch általában egy munkacsatorna és a 16-os figyelését váltogatja. Scan több csatornát pásztáz.</p>
+<p>Korlát:</p>
+<ul>
+<li>adás közben nem figyel más csatornát;</li>
+<li>zajos csatorna lefoglalhatja a scant;</li>
+<li>menürendszertől függően a 16-os prioritása eltérhet.</li>
+</ul>
+<hr />
+<h2 id="s13-8">13.8 Rádiófegyelem<button class="bm-btn" type="button" data-sec="s13-8" aria-pressed="false" aria-label="Könyvjelző: 13.8 Rádiófegyelem"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A VHF közös erőforrás.</p>
+<h3 id="s13-8--jo-gyakorlat">Jó gyakorlat</h3>
+<ul>
+<li>előbb hallgatni, utána adni;</li>
+<li>rövid, egyértelmű hívás;</li>
+<li>Channel 16 gyors elhagyása rutinforgalomnál;</li>
+<li>mikrofont 5–10 cm-re tartani;</li>
+<li>normál hangerővel, lassan beszélni;</li>
+<li>az adógomb (PTT, push-to-talk) lenyomása után egy pillanatot várni, és csak utána beszélni;</li>
+<li>minden adás előtt átgondolni az üzenetet;</li>
+<li>helyes hajónév és pozíció;</li>
+<li>szükség esetén fonetikus ábécé.</li>
+</ul>
+<h3 id="s13-8--kerulendo">Kerülendő</h3>
+<ul>
+<li>hosszú magánbeszélgetés;</li>
+<li>zene vagy trágárság;</li>
+<li>névtelen adás;</li>
+<li>hamis segélyhívás;</li>
+<li>distress forgalom zavarása;</li>
+<li>mikrofon véletlen beszorítása;</li>
+<li>Channel 70 hangos használata;</li>
+<li>rádióteszt Channel 16-on, ha helyi szabály más csatornát ír elő.</li>
+</ul>
+<h3 id="s13-8--proszavak">Proszavak</h3>
+<ul>
+<li><strong>THIS IS</strong> – a hívó azonosítása.</li>
+<li><strong>OVER</strong> – befejeztem, választ várok.</li>
+<li><strong>OUT</strong> – befejeztem, nem várok választ.</li>
+<li><strong>ROGER</strong> – az utolsó üzenetet vettem.</li>
+<li><strong>WILCO</strong> – vettem és végrehajtom.</li>
+<li><strong>SAY AGAIN</strong> – ismételd meg.</li>
+<li><strong>CORRECTION</strong> – javítás következik.</li>
+<li><strong>STANDBY</strong> – várj, később válaszolok.</li>
+</ul>
+<p>A <code>ROGER WILCO</code> részben felesleges, mert a WILCO már tartalmazza a vételt és végrehajtást.</p>
+<hr />
+<h2 id="s13-9">13.9 Hívás egy másik hajónak<button class="bm-btn" type="button" data-sec="s13-9" aria-pressed="false" aria-label="Könyvjelző: 13.9 Hívás egy másik hajónak"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<blockquote>
+<p><strong>A fejezet minden rádiós mintája fiktív, adásmentes gyakorlat.</strong> A hajónevek (SEA BIRD, BLUE STAR), a marina és a helyszínnevek, valamint a minta-MMSI kitalált vagy csak illusztrációs célú; a csatornaszámok példák. Élő adásban, „próbaként” ezeket nem szabad leadni. A valós munkacsatornát mindig a tényleges állomás és a helyi kiosztás határozza meg.</p>
+</blockquote>
+<p>Rövid hívás Channel 16-on vagy a helyi calling channelen:</p>
+<pre tabindex="0"><code class="lang-text">BLUE STAR, BLUE STAR, BLUE STAR,
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+OVER.
+</code></pre>
+<p>Válasz:</p>
+<pre tabindex="0"><code class="lang-text">SEA BIRD, THIS IS BLUE STAR.
+GO TO CHANNEL SEVEN SEVEN.
+OVER.
+</code></pre>
+<p>Visszaigazolás:</p>
+<pre tabindex="0"><code class="lang-text">SEVEN SEVEN. SEA BIRD.
+</code></pre>
+<p>Ezután mindkét fél a megfelelő munkacsatornára vált.</p>
+<p>Ha nincs válasz:</p>
+<ul>
+<li>rövid várakozás;</li>
+<li>újabb hívás;</li>
+<li>ellenőrizni a csatornát, rádiót és távolságot;</li>
+<li>nem szabad folyamatosan lefoglalni a 16-ost.</li>
+</ul>
+<p>A USCG hasonló rövid hívási és working-channelre váltási eljárást ír le. (<a href="https://navcen.uscg.gov/radio-information-for-boaters" target="_blank" rel="noopener noreferrer">USCG – Radio Information for Boaters</a>)</p>
+<hr />
+<h2 id="s13-10">13.10 Hívás marinának vagy kikötőnek<button class="bm-btn" type="button" data-sec="s13-10" aria-pressed="false" aria-label="Könyvjelző: 13.10 Hívás marinának vagy kikötőnek"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Előkészítendő:</p>
+<ul>
+<li>hajónév;</li>
+<li>hajótípus és hossz;</li>
+<li>érkezési idő;</li>
+<li>igényelt hely;</li>
+<li>speciális szükséglet;</li>
+<li>marinahívó csatorna.</li>
+</ul>
+<p>Példa (fiktív marina; a valós hívócsatornát az almanach vagy a marina adja):</p>
+<pre tabindex="0"><code class="lang-text">EXAMPLE MARINA, EXAMPLE MARINA,
+THIS IS MOTOR VESSEL SEA BIRD.
+FIVE DECIMAL TWO METRES, FOUR PERSONS,
+REQUESTING BERTHING INSTRUCTIONS.
+OVER.
+</code></pre>
+<p>A marina válaszát ismételd vissza, különösen:</p>
+<ul>
+<li>berth szám;</li>
+<li>port/starboard side-to;</li>
+<li>bow/stern-to;</li>
+<li>melyik oldalon legyen fender;</li>
+<li>waiting area;</li>
+<li>másik csatorna.</li>
+</ul>
+<p>Ha az utasítás nem egyértelmű, kérdezz vissza. A rádión elkerült félreértés olcsóbb, mint a szűk medencében improvizálás.</p>
+<hr />
+<h2 id="s13-11">13.11 Distress, urgency és safety<button class="bm-btn" type="button" data-sec="s13-11" aria-pressed="false" aria-label="Könyvjelző: 13.11 Distress, urgency és safety"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-11--mayday-distress">MAYDAY – distress</h3>
+<p>Súlyos és közvetlen veszély, azonnali segítség szükséges.</p>
+<h3 id="s13-11--pan-pan-urgency">PAN-PAN – urgency</h3>
+<p>Sürgős helyzet egy hajó vagy személy biztonságával kapcsolatban, de még nem súlyos és közvetlen életveszély.</p>
+<h3 id="s13-11--securite-safety">SÉCURITÉ – safety</h3>
+<p>Fontos navigációs vagy meteorológiai biztonsági információ.</p>
+<p>Példák:</p>
+<ul>
+<li>sodródó veszélyes tárgy;</li>
+<li>kialudt navigációs fény;</li>
+<li>hirtelen rossz látás;</li>
+<li>helyi navigációs veszély.</li>
+</ul>
+<p>A Sécurité közlését rendszerint Channel 16-on jelentik be, majd megfelelő munkacsatornán adják le a részleteket a helyi eljárás szerint.</p>
+<hr />
+<h2 id="s13-12">13.12 DSC Mayday<button class="bm-btn" type="button" data-sec="s13-12" aria-pressed="false" aria-label="Könyvjelző: 13.12 DSC Mayday"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A konkrét gomb- és menükezelés rádiótípusonként eltér. Indulás előtt, a kézikönyvből kell megtanulni.</p>
+<p>Általános sorrend:</p>
+<ol>
+<li>Vedd le vagy nyisd fel a distress gomb védőfedelét.</li>
+<li>Ha van idő, válaszd ki a vészhelyzet típusát.</li>
+<li>A készülék előírása szerint tartsd nyomva a distress gombot.</li>
+<li>Ellenőrizd, hogy az alert elment.</li>
+<li>Válts vagy maradj Channel 16-on.</li>
+<li>Add le a hangos Mayday callt és message-et.</li>
+<li>Figyeld a választ és kövesd az utasítást.</li>
+</ol>
+<p>Ha nincs idő típust választani, az undesignated distress alert jobb, mint a késleltetés.</p>
+<p>A DSC-riasztás akkor igazán hatékony, ha:</p>
+<ul>
+<li>MMSI helyes;</li>
+<li>GPS-friss;</li>
+<li>antenna működik;</li>
+<li>a rádió nincs low-power vagy hibás állapotban.</li>
+</ul>
+<hr />
+<h2 id="s13-13">13.13 Mayday voice eljárás<button class="bm-btn" type="button" data-sec="s13-13" aria-pressed="false" aria-label="Könyvjelző: 13.13 Mayday voice eljárás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A Maydaynak két hangos része van:</p>
+<ol>
+<li>distress call;</li>
+<li>distress message.</li>
+</ol>
+<h3 id="s13-13--distress-call">Distress call</h3>
+<pre tabindex="0"><code class="lang-text">MAYDAY, MAYDAY, MAYDAY.
+THIS IS
+SEA BIRD, SEA BIRD, SEA BIRD.
+CALL SIGN [hívójel].
+MMSI [kilenc számjegy].
+</code></pre>
+<h3 id="s13-13--distress-message">Distress message</h3>
+<pre tabindex="0"><code class="lang-text">MAYDAY SEA BIRD.
+CALL SIGN [hívójel]. MMSI [kilenc számjegy].
+MY POSITION IS [szélesség, hosszúság / egyértelmű hely].
+[Mi történt.]
+[Ilyen segítség szükséges.]
+[Ennyi személy van a fedélzeten.]
+[További fontos adat: hajó leírása, sérült, mentőmellény, sodródás.]
+OVER.
+</code></pre>
+<h3 id="s13-13--teljes-pelda">Teljes példa</h3>
+<pre tabindex="0"><code class="lang-text">MAYDAY, MAYDAY, MAYDAY.
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+CALL SIGN HA1234.
+MMSI TWO FOUR THREE ONE TWO THREE FOUR FIVE SIX.
+
+MAYDAY SEA BIRD.
+CALL SIGN HA1234. MMSI TWO FOUR THREE ONE TWO THREE FOUR FIVE SIX.
+POSITION THREE NINER DEGREES, FIVE NINER DECIMAL TWO MINUTES NORTH,
+ZERO TWO THREE DEGREES, FOUR ONE DECIMAL SIX MINUTES EAST.
+ENGINE FAILURE, DRIFTING TOWARDS ROCKS.
+REQUIRE IMMEDIATE ASSISTANCE.
+FOUR PERSONS ON BOARD, TWO CHILDREN, ALL WEARING LIFEJACKETS.
+FIVE METRE WHITE MOTORBOAT WITH BLUE BIMINI.
+OVER.
+</code></pre>
+<p>A pozíció legyen:</p>
+<ul>
+<li>aktuális;</li>
+<li>fok és decimális perc vagy egyértelműen megnevezett formátum;</li>
+<li>észak/dél és kelet/nyugat kimondva;</li>
+<li>szükség esetén ismert ponttól irányszög (bearing) és távolság.</li>
+</ul>
+<p>A distress message elején az azonosítás (név, hívójel, MMSI) azért ismétlődik, mert aki csak a hívás közben kapcsolódott be, enélkül nem tudná, kitől jön az üzenet.</p>
+<p>A RYA is ezt a hármas szerkezetet emeli ki: DSC alert, Mayday voice call, majd részletes distress message. (<a href="https://www.rya.org.uk/water-safety/communication/mayday-and-pan-pan-calls/" target="_blank" rel="noopener noreferrer">RYA – Mayday and Pan-Pan Calls</a>)</p>
+<hr />
+<h2 id="s13-14">13.14 Mit mondj először, ha kevés az idő?<button class="bm-btn" type="button" data-sec="s13-14" aria-pressed="false" aria-label="Könyvjelző: 13.14 Mit mondj először, ha kevés az idő?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha a hajó gyorsan süllyed vagy tűz van, a tökéletes sorrendnél fontosabb a lényegi adat:</p>
+<pre tabindex="0"><code class="lang-text">MAYDAY MAYDAY MAYDAY.
+SEA BIRD.
+POSITION [pozíció].
+SINKING.
+FOUR PERSONS.
+</code></pre>
+<p>Ezután egészítsd ki, ha lehet.</p>
+<p>A mentéshez a legfontosabb:</p>
+<ol>
+<li>distress jelleg;</li>
+<li>pozíció;</li>
+<li>személyek száma;</li>
+<li>hajóazonosítás.</li>
+</ol>
+<p>Ne hagyd a pozíciót a hosszú történet végére.</p>
+<hr />
+<h2 id="s13-15">13.15 Pan-Pan eljárás<button class="bm-btn" type="button" data-sec="s13-15" aria-pressed="false" aria-label="Könyvjelző: 13.15 Pan-Pan eljárás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>DSC-képes rádiónál, ha a helyi eljárás és készülék lehetővé teszi:</p>
+<ul>
+<li>urgency DSC call;</li>
+<li>majd hanghívás Channel 16-on.</li>
+</ul>
+<p>A piros distress gombot Pan-Panhoz nem szabad használni.</p>
+<p>Példa:</p>
+<pre tabindex="0"><code class="lang-text">PAN-PAN, PAN-PAN, PAN-PAN.
+ALL STATIONS, ALL STATIONS, ALL STATIONS.
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+MMSI TWO FOUR THREE ONE TWO THREE FOUR FIVE SIX.
+POSITION [pozíció].
+ENGINE FAILURE, ANCHORED SAFELY, NO IMMEDIATE DANGER.
+FOUR PERSONS ON BOARD.
+REQUEST TOWING ASSISTANCE.
+OVER.
+</code></pre>
+<p><strong>Orvosi eset.</strong> Az orvosi helyzetre nincs külön „orvosi” proword-változat: a jelzést a <strong>sürgősség</strong> határozza meg.</p>
+<ul>
+<li>Ha a beteg élete közvetlen, súlyos veszélyben van (például nem lélegzik normálisan, eszméletlen, súlyos vérzés) – <strong>MAYDAY</strong>.</li>
+<li>Ha sürgős orvosi tanács vagy segítség kell, de nincs közvetlen életveszély – <strong>PAN-PAN</strong>. Az ITU Rádiószabályzat szerint az orvosi tanácsra vonatkozó forgalmat a sürgősségi jelzés megelőzheti, és a tanács a parti állomásokon keresztül kérhető (RR 33.11A).</li>
+<li>Ezután világos szavakkal mondd ki, mi kell: <code>REQUEST MEDICAL ADVICE</code> (orvosi tanács) vagy <code>REQUEST MEDICAL ASSISTANCE</code> / <code>REQUEST MEDICAL EVACUATION</code> (segítség, evakuálás).</li>
+</ul>
+<pre tabindex="0"><code class="lang-text">PAN-PAN, PAN-PAN, PAN-PAN.
+ALL STATIONS, ALL STATIONS, ALL STATIONS.
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+MMSI [kilenc számjegy].
+POSITION [pozíció].
+ONE PERSON WITH SUSPECTED BROKEN ARM, CONSCIOUS AND BREATHING NORMALLY.
+REQUEST MEDICAL ADVICE AND ASSISTANCE.
+FOUR PERSONS ON BOARD.
+OVER.
+</code></pre>
+<p>Ha az állapot romlik – például légzési nehézség, eszméletvesztés vagy súlyos allergiás reakció (anafilaxia) jelei –, a helyzet már közvetlen életveszély: ekkor Mayday a helyes hívás, akkor is, ha korábban Pan-Pan ment ki.</p>
+<blockquote>
+<p><strong>Vigyázat a „MEDICAL” szóval.</strong> Az ITU-szabályzatban a <code>PAN PAN</code> után mondott <code>MAY-DEE-CAL</code> (francia „médical”) <strong>nem</strong> a beteg utasra vonatkozik, hanem a genfi egyezmények által védett <strong>egészségügyi szállítóeszközök</strong> (medical transports, például kórházhajó) bejelentésére szolgál (RR 33.19–33.20). Kis hajóról orvosi segítségkérésre ezért ne használd; a <code>PAN-PAN MEDICO</code> alakot sem érdemes külön prowordként tanulni – a sima <code>PAN-PAN</code> (vagy <code>MAYDAY</code>) és a helyzet világos leírása a helyes. (<a href="https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf" target="_blank" rel="noopener noreferrer">ITU Radio Regulations, 2024, 33. cikk</a>) Ne adj feleslegesen érzékeny egészségügyi részleteket nyílt csatornán; a parti állomás munkacsatornára irányít.</p>
+</blockquote>
+<hr />
+<h2 id="s13-16">13.16 Sécurité eljárás<button class="bm-btn" type="button" data-sec="s13-16" aria-pressed="false" aria-label="Könyvjelző: 13.16 Sécurité eljárás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Példa sodródó veszélyre:</p>
+<pre tabindex="0"><code class="lang-text">SÉCURITÉ, SÉCURITÉ, SÉCURITÉ.
+ALL STATIONS, ALL STATIONS, ALL STATIONS.
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+NAVIGATIONAL WARNING FOLLOWS ON CHANNEL SEVEN TWO.
+</code></pre>
+<p>A munkacsatornán:</p>
+<pre tabindex="0"><code class="lang-text">SÉCURITÉ.
+LARGE UNLIT FLOATING LOG OBSERVED AT [pozíció],
+DRIFTING SOUTHWEST.
+TIME ONE SIX THREE ZERO UTC.
+SEA BIRD. OUT.
+</code></pre>
+<p>A helyi hatóságot is értesíteni kell, és lehet, hogy ők adják ki a hivatalos navigációs figyelmeztetést.</p>
+<hr />
+<h2 id="s13-17">13.17 MSI – tengeri biztonsági információ<button class="bm-btn" type="button" data-sec="s13-17" aria-pressed="false" aria-label="Könyvjelző: 13.17 MSI – tengeri biztonsági információ"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A Sécurité nemcsak arra való, hogy te adj le figyelmeztetést: sokkal gyakrabban te vagy a címzett. A hivatalos tengeri biztonsági információ gyűjtőneve <strong>MSI (Maritime Safety Information)</strong>, és ide tartozik:</p>
+<ul>
+<li>a navigációs figyelmeztetés (bójaeltérés, roncs, sodródó tárgy, lezárt terület);</li>
+<li>az időjárás-előrejelzés és -figyelmeztetés;</li>
+<li>a keresés-mentési közlemény.</li>
+</ul>
+<h3 id="s13-17--hogyan-jut-el-hozzad">Hogyan jut el hozzád?</h3>
+<p><strong>VHF-en, parti állomástól.</strong> A parti állomás a <strong>16-oson bejelenti</strong>, hogy figyelmeztetés következik, és megadja a munkacsatornát, ahol elhangzik. Ez a leggyakoribb csatorna partközelben. Az adás időpontjai menetrend szerintiek, és az almanachban szerepelnek – érdemes indulás előtt megnézni, mikor van a napi adás a saját területen.</p>
+<p><strong>Navtex-en, 518 kHz-en.</strong> Ez a nemzetközi, angol nyelvű MSI-adás. Egy Navtex-vevő automatikusan fogadja és kinyomtatja vagy kijelzi a saját területére vonatkozó üzeneteket, anélkül hogy bárkinek figyelnie kellene. Hatótávja jellemzően több száz tengeri mérföld, tehát jóval túlmutat a VHF-en. Egyes térségekben nemzeti nyelvű adás is fut 490 kHz-en.</p>
+<p>Kis motorcsónakon Navtex ritkán van, de hosszabb parti átkelésnél és több napos úton érdemes megfontolni – vagy legalább tudni, hogy a marina irodája és a parti őrség ugyanezt az információt kapja.</p>
+<p>Az időjárás-vétel részletei a 3. fejezetben, a navigációs figyelmeztetések térképi kezelése a 8. fejezetben szerepel.</p>
+<hr />
+<h2 id="s13-18">13.18 Mayday Relay<button class="bm-btn" type="button" data-sec="s13-18" aria-pressed="false" aria-label="Könyvjelző: 13.18 Mayday Relay"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Három különböző helyzet van, és mindháromban más a teendő. A közös elv: <strong>a mentésirányító (parti állomás, MRCC) tudjon a bajról</strong> – a te feladatod ennek biztosítása, nem a mentés irányítása.</p>
+<p><strong>A) DSC distress riasztást kapsz (a rádió riaszt, a kijelzőn MMSI és pozíció).</strong></p>
+<ol>
+<li>Írd fel a hívó MMSI-jét, pozícióját, a vésztípust és az időt; válts Channel 16-ra, és figyelj.</li>
+<li>Várd a parti állomás nyugtázását. A DSC-nyugtázás rendszerint a parti állomás vagy mentésirányító dolga; ez állítja le a riasztó rádió automatikus ismétlését.</li>
+<li><strong>Ne küldj DSC-nyugtázást vagy DSC-relayt önállóan.</strong> Kis hajóról a helyes lépés: ha néhány perc után sincs parti nyugtázás és hangos forgalom, <strong>hangon</strong>, Channel 16-on értesítsd a parti állomást vagy a mentésirányítót, és add át a riasztás adatait (lásd <a class="xref" href="ch13.html#s13-21">13.21</a>).</li>
+</ol>
+<p><strong>B) Hangos Maydayt hallasz Channel 16-on.</strong></p>
+<ol>
+<li>Írd fel: hajónév, pozíció, a baj jellege, személyek száma, időpont.</li>
+<li>Figyeld, nyugtázza-e a parti állomás. Ha igen, ne zavard a forgalmat; csak akkor jelentkezz, ha érdemi segítséget vagy információt tudsz adni.</li>
+<li>Ha <strong>öt percen belül</strong> sincs parti vagy más hajótól érkező nyugtázás, az ITU Rádiószabályzat szerint a vételt észlelő állomás továbbítja a vészhívást (RR 32.16–32.17). Ha tudsz segíteni, nyugtázhatod a bajba jutottnak hangon, majd <strong>Mayday Relay</strong> formában értesítsd a parti állomást.</li>
+</ol>
+<p><strong>C) Bajt látsz, de rádióforgalmat nem hallasz</strong> (például felborult csónak, vízben lévő ember, füst, vészjel).</p>
+<p>Ilyenkor te vagy az első, aki a bajról tud. <strong>Mayday Relay</strong> hanghívással értesítsd a parti állomást (vagy ha nincs rádiókapcsolat, telefonon a 112-t vagy a helyi parti őrséget). Ha a látott helyzet nem egyértelműen életveszélyes, a parti állomás felé adott <code>PAN-PAN</code> is helyes lehet.</p>
+<p>Mayday Relay tehát akkor indokolt, ha:</p>
+<ul>
+<li>egy másik hajó distress helyzetét észleled;</li>
+<li>annak hívását a parti állomás láthatóan nem vette;</li>
+<li>a bajba jutott nem képes rádiózni;</li>
+<li>ember van veszélyben a parton vagy vízen.</li>
+</ul>
+<p>Ne relayelj automatikusan minden hallott Maydayt. Előbb figyeld, hogy a mentésirányító nyugtázta-e. A Mayday Relay elsődleges címzettje a parti állomás, nem a többi kis hajó: az RR szerint, ha a parton hangfigyelés van és a kapcsolat megbízható, a relayt a parti állomásnak vagy a mentésirányító központnak kell címezni (RR 32.19D), és csak ha ez tartósan nem sikerül, lehet minden hajónak szólni (RR 32.19H). DSC-riasztásra minden hajónak szóló DSC-relayt adni tilos (RR 32.19C).</p>
+<p>Példa (hallott hangos Mayday, parti nyugtázás nélkül). A hívás szerkezete az RR 32.19E szerint: <code>MAYDAY RELAY</code> háromszor; a parti állomás neve vagy <code>ALL STATIONS</code> háromszor; <code>THIS IS</code>; a továbbító hajó neve háromszor; hívójel; és – ha az eredeti riasztás DSC-n jött – az MMSI. Utána jön az eredeti vészüzenet tartalma, amennyire lehet, változatlanul (RR 32.19F). (<a href="https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf" target="_blank" rel="noopener noreferrer">ITU Radio Regulations, 2024, 32. cikk</a>)</p>
+<pre tabindex="0"><code class="lang-text">MAYDAY RELAY, MAYDAY RELAY, MAYDAY RELAY.
+[PARTI ÁLLOMÁS NEVE HÁROMSZOR – VAGY: ALL STATIONS, ALL STATIONS, ALL STATIONS].
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+CALL SIGN [hívójel]. MMSI [kilenc számjegy].
+
+MAYDAY RELAY.
+RECEIVED DISTRESS FROM MOTOR VESSEL BLUE STAR.
+POSITION [pozíció].
+VESSEL TAKING WATER, THREE PERSONS ON BOARD.
+NO COAST STATION ACKNOWLEDGEMENT HEARD.
+OVER.
+</code></pre>
+<p>Ha csak vizuálisan látsz bajt (C eset), a Mayday Relay üzenetben mondd meg:</p>
+<ul>
+<li>mit látsz;</li>
+<li>hol (koordináta vagy ismert ponttól);</li>
+<li>mikor;</li>
+<li>hány embert látsz, milyen állapotban;</li>
+<li>milyen segítséget nyújtasz vagy tudsz nyújtani.</li>
+</ul>
+<p>Ezután kövesd a parti állomás utasítását, és maradj figyelésen a 16-oson.</p>
+<hr />
+<h2 id="s13-19">13.19 Distress forgalom<button class="bm-btn" type="button" data-sec="s13-19" aria-pressed="false" aria-label="Könyvjelző: 13.19 Distress forgalom"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Distress közben a mentésirányító vagy bajban lévő hajó prioritást élvez. Aki tud a distress forgalomról, de nem vesz részt benne és nincs bajban, az érintett frekvencián <strong>nem adhat</strong>, amíg a forgalom lezárását nem jelentik be (ITU RR 32.49).</p>
+<h3 id="s13-19--seelonce-mayday">SEELONCE MAYDAY</h3>
+<p>A distress forgalmat koordináló mentésirányító központ, a helyszíni koordinátor vagy az érintett parti állomás rádiócsendet rendelhet el a forgalmat zavaró állomásoknak – mindenkinek vagy egyetlen állomásnak. Ennek jelzése: <code>SEELONCE MAYDAY</code> (francia „silence, m'aider” kiejtéssel; ITU RR 32.46–32.47). Kis hajóként ezt <strong>hallgatni</strong> kell, nem kiadni.</p>
+<h3 id="s13-19--seelonce-feenee">SEELONCE FEENEE</h3>
+<p>A distress forgalom befejezése: a mentést irányító állomás bejelenti, hogy a rendes forgalom újraindulhat (<code>SEELONCE FEENEE</code>, francia „silence fini” kiejtéssel; ITU RR 32.51–32.52).</p>
+<h3 id="s13-19--regi-kifejezesek-seelonce-distress-es-prudonce">Régi kifejezések: SEELONCE DISTRESS és PRUDONCE</h3>
+<p>Régebbi tankönyvek és SRC-anyagok tanítják a <code>SEELONCE DISTRESS</code> (csendrendelés más állomás részéről) és a <code>PRUDONCE</code> (a csend részleges feloldása) kifejezést. Az ITU Rádiószabályzat 2024-es kiadásában ezek rendelkezései (RR 32.48 és 32.53) <strong>törölve</strong> szerepelnek (WRC-23); ha mégis hallod őket, a szándékuk a fenti, de magad ne használd őket. Hogy a nemzeti SRC-vizsga éppen mit vár, azt az aktuális vizsgaanyag alapján ellenőrizd.</p>
+<p>Ezeket nem szabad laikusan vagy feleslegesen használni; a mentésirányító állomás utasítása az elsődleges. (<a href="https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf" target="_blank" rel="noopener noreferrer">ITU Radio Regulations, 2024, 32. cikk</a>)</p>
+<p>Ha distress forgalmat hallasz:</p>
+<ul>
+<li>ne zavard;</li>
+<li>írd fel a pozíciót;</li>
+<li>figyeld, tudsz-e biztonságosan segíteni;</li>
+<li>csak releváns információval jelentkezz.</li>
+</ul>
+<hr />
+<h2 id="s13-20">13.20 Téves DSC distress alert<button class="bm-btn" type="button" data-sec="s13-20" aria-pressed="false" aria-label="Könyvjelző: 13.20 Téves DSC distress alert"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha véletlenül riasztást küldtél:</p>
+<ol>
+<li><strong>Ne csak kapcsold ki a rádiót.</strong></li>
+<li><strong>Állítsd le az automatikus ismétlést.</strong> A DSC-rádió parti nyugtázásig néhány percenként automatikusan megismétli a riasztást; az ismétlést a gyártói kézikönyv szerinti módon kell megszakítani (a menü és a gomb rádiónként eltér – ezt az indulás előtti ismerkedésnél kell megnézni, nem a hibás riasztás után).</li>
+<li>A készülék menüjében küldd el a digitális distress cancellationt, <strong>ha a rádió támogatja</strong> – nem minden készülék tudja, és ahol tudja, ott is eltérő a menüje (ITU RR 32.53C).</li>
+<li>Minden esetben <strong>hangon is</strong> töröld Channel 16-on (RR 32.53C–E):
+<ul>
+<li><code>ALL STATIONS</code>;</li>
+<li>hajónév;</li>
+<li>MMSI;</li>
+<li>pozíció;</li>
+<li>a distress alert téves volt és törlendő.</li>
+</ul>
+</li>
+<li>Maradj figyelésen a 16-oson, és válaszolj a parti állomás kérdéseire; kövesd az utasítását.</li>
+<li>Ha nem vagy biztos benne, hogy a parti állomás hallotta a hangos törlést (például gyenge jel), értesítsd az illetékes parti állomást vagy mentésirányítót más úton is (telefon).</li>
+</ol>
+<p>Példa:</p>
+<pre tabindex="0"><code class="lang-text">ALL STATIONS, ALL STATIONS, ALL STATIONS.
+THIS IS SEA BIRD, SEA BIRD, SEA BIRD.
+MMSI TWO FOUR THREE ONE TWO THREE FOUR FIVE SIX.
+POSITION [pozíció].
+PLEASE CANCEL MY DISTRESS ALERT OF ONE FOUR TWO FIVE UTC.
+OVER.
+</code></pre>
+<p>A minta az ITU RR 32.53E szerinti szerkezetet követi; a végén <code>OVER</code>, mert a parti állomás visszakérdezhet. A USCG kifejezetten figyelmeztet: a rádió puszta kikapcsolása nem megfelelő, mert újra bekapcsolva ismét adhat; digitális és hangos törlés szükséges. (<a href="https://www.navcen.uscg.gov/dsc-distress" target="_blank" rel="noopener noreferrer">USCG – DSC Distress</a>)</p>
+<p>A gyors, őszinte törlés nem „beismerés”, hanem a mentési erőforrások védelme.</p>
+<hr />
+<h2 id="s13-21">13.21 Beérkező DSC distress<button class="bm-btn" type="button" data-sec="s13-21" aria-pressed="false" aria-label="Könyvjelző: 13.21 Beérkező DSC distress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha rádiód riaszt:</p>
+<ol>
+<li>nézd meg a hívó MMSI-jét, pozícióját és vésztípusát;</li>
+<li>válts/figyelj Channel 16-on;</li>
+<li>írd fel az adatokat;</li>
+<li>várd a parti állomás nyugtázását;</li>
+<li>ha néhány perc után sincs nyugtázás és hangos forgalom, <strong>hangon</strong> értesítsd a parti állomást vagy a mentésirányítót (lásd <a class="xref" href="ch13.html#s13-18">13.18</a>, A eset);</li>
+<li>csak akkor indulj segíteni, ha saját hajód és személyzeted nem kerül veszélybe.</li>
+</ol>
+<p>Rekreációs hajó ne küldjön önállóan distress-nyugtázást DSC-n. Az ITU-szabályzat szerint hajóállomás csak parti vagy mentésirányítói utasításra, vagy szigorú feltételekkel (nincs parti DSC-nyugtázás, nincs hangforgalom, legalább öt perc eltelt és a riasztás megismétlődött) nyugtázhat DSC-n (RR 32.34A) – és mivel a DSC-nyugtázás leállítja a bajba jutott rádiójának ismétlését, egy elhamarkodott nyugtázás késleltetheti, hogy a part tudomást szerezzen a bajról. A parti állomás eljárása és a rádiós szabályok irányadók.</p>
+<hr />
+<h2 id="s13-22">13.22 Fonetikus ábécé<button class="bm-btn" type="button" data-sec="s13-22" aria-pressed="false" aria-label="Könyvjelző: 13.22 Fonetikus ábécé"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Betű</th>
+<th>Kódszó</th>
+<th>Betű</th>
+<th>Kódszó</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Alfa</td>
+<td>N</td>
+<td>November</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Bravo</td>
+<td>O</td>
+<td>Oscar</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Charlie</td>
+<td>P</td>
+<td>Papa</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Delta</td>
+<td>Q</td>
+<td>Quebec</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Echo</td>
+<td>R</td>
+<td>Romeo</td>
+</tr>
+<tr>
+<td>F</td>
+<td>Foxtrot</td>
+<td>S</td>
+<td>Sierra</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Golf</td>
+<td>T</td>
+<td>Tango</td>
+</tr>
+<tr>
+<td>H</td>
+<td>Hotel</td>
+<td>U</td>
+<td>Uniform</td>
+</tr>
+<tr>
+<td>I</td>
+<td>India</td>
+<td>V</td>
+<td>Victor</td>
+</tr>
+<tr>
+<td>J</td>
+<td>Juliett</td>
+<td>W</td>
+<td>Whiskey</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Kilo</td>
+<td>X</td>
+<td>X-ray</td>
+</tr>
+<tr>
+<td>L</td>
+<td>Lima</td>
+<td>Y</td>
+<td>Yankee</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Mike</td>
+<td>Z</td>
+<td>Zulu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Fontos írásmódok:</p>
+<ul>
+<li><strong>Alfa</strong>, nem Alpha;</li>
+<li><strong>Juliett</strong> két t-vel;</li>
+<li><strong>X-ray</strong>;</li>
+<li><strong>Quebec</strong>.</li>
+</ul>
+<p>A számokat tengeri rádióban gyakran egyenként mondjuk. Nemzetközi kiejtésben például:</p>
+<ul>
+<li>0 – ZE-RO;</li>
+<li>3 – TREE;</li>
+<li>4 – FOW-ER;</li>
+<li>5 – FIFE;</li>
+<li>9 – NIN-ER.</li>
+</ul>
+<p>A lényeg az egyértelműség. Helyi parti állomásnak érthetően, lassan kell közölni.</p>
+<hr />
+<h2 id="s13-23">13.23 Pozíció rádión<button class="bm-btn" type="button" data-sec="s13-23" aria-pressed="false" aria-label="Könyvjelző: 13.23 Pozíció rádión"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-23--szelesseg-es-hosszusag">Szélesség és hosszúság</h3>
+<p>Gyakori formátum:</p>
+<pre tabindex="0"><code class="lang-text">39° 59.2&#x27; N
+23° 41.6&#x27; E
+</code></pre>
+<p>Kimondva:</p>
+<pre tabindex="0"><code class="lang-text">THREE NINER DEGREES
+FIVE NINER DECIMAL TWO MINUTES NORTH
+ZERO TWO THREE DEGREES
+FOUR ONE DECIMAL SIX MINUTES EAST
+</code></pre>
+<p>A hosszúság fokszámát szükség esetén vezető nullákkal közöld.</p>
+<h3 id="s13-23--ismert-ponttol">Ismert ponttól</h3>
+<p>Partközelben gyorsabb és közérthetőbb lehet (a világítótorony nevét a térképről vagy a hajózási kézikönyvből vedd, pontosan úgy, ahogy ott szerepel):</p>
+<pre tabindex="0"><code class="lang-text">TWO MILES SOUTHWEST OF [ISMERT VILÁGÍTÓTORONY NEVE] LIGHTHOUSE
+</code></pre>
+<p>A legjobb gyakran mindkettő:</p>
+<ul>
+<li>koordináta;</li>
+<li>ismert ponttól relatív hely.</li>
+</ul>
+<h3 id="s13-23--bearing">Bearing</h3>
+<p>Ha bearinget adsz:</p>
+<ul>
+<li>valódi vagy mágneses;</li>
+<li>honnan mérve;</li>
+<li>távolság;</li>
+<li>időpont.</li>
+</ul>
+<h3 id="s13-23--what3words-es-terkeplink">What3words és térképlink</h3>
+<p>Kiegészítőként telefonon hasznos lehet, de tengeri rádión nem helyettesíti a szabványos koordinátát vagy ismert navigációs pontot.</p>
+<hr />
+<h2 id="s13-24">13.24 Rádiózás rossz körülmények között<button class="bm-btn" type="button" data-sec="s13-24" aria-pressed="false" aria-label="Könyvjelző: 13.24 Rádiózás rossz körülmények között"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-24--szelzaj">Szélzaj</h3>
+<ul>
+<li>fordulj háttal a szélnek, hogy a mikrofont a szél ne érje közvetlenül;</li>
+<li>árnyékold a testeddel;</li>
+<li>beszélj közelről, normál hangerővel;</li>
+<li>ne kiabálj, mert torzíthat.</li>
+</ul>
+<h3 id="s13-24--gyenge-jel">Gyenge jel</h3>
+<ul>
+<li>menj magasabb, nyitottabb helyre, ha biztonságos;</li>
+<li>kézi rádió antennáját tartsd függőlegesen;</li>
+<li>használj high-power módot, ha indokolt;</li>
+<li>ellenőrizd az akkumulátort;</li>
+<li>ismételd a pozíciót és kulcsszavakat;</li>
+<li>kérj relayt.</li>
+</ul>
+<h3 id="s13-24--vizben">Vízben</h3>
+<p>Vízálló kézi VHF:</p>
+<ul>
+<li>személyhez rögzítve;</li>
+<li>antennája a víz fölött;</li>
+<li>száj közelében;</li>
+<li>hullámhegyen jobb terjedés lehet.</li>
+</ul>
+<p>A készülék IP-besorolását és úszóképességét nem szabad feltételezni.</p>
+<hr />
+<h2 id="s13-25">13.25 Engedélyek és jogi környezet<button class="bm-btn" type="button" data-sec="s13-25" aria-pressed="false" aria-label="Könyvjelző: 13.25 Engedélyek és jogi környezet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tengeri rádió használata általában három külön követelményt érint:</p>
+<ol>
+<li><strong>rádióállomás-engedély</strong> a hajóhoz vagy hordozható készülékhez;</li>
+<li><strong>kezelői bizonyítvány</strong> a rádió használójának;</li>
+<li><strong>megfelelőségi jelöléssel rendelkező (köznyelven: típusjóváhagyott) készülék</strong>.</li>
+</ol>
+<p>A pontos rendszer lobogóállam és ország szerint változik. Európában gyakori a <strong>Short Range Certificate (SRC)</strong> vagy nemzeti megfelelője, amely VHF-re és VHF-DSC-re szól. A <strong>Long Range Certificate (LRC)</strong> a GMDSS hosszabb hatótávú rendszereinek – MF/HF rádió, GMDSS-célú műholdas berendezés – kezelésére vonatkozó képesítés.</p>
+<p>Négy dolgot érdemes külön kezelni, mert nem következnek egymásból:</p>
+<ol>
+<li><strong>a berendezés típusa</strong> – VHF, MF/HF, GMDSS-műholdas terminál, vagy fogyasztói műholdas telefon, üzenetküldő, személyi helymeghatározó;</li>
+<li><strong>a szolgáltatás</strong> – a műholdas telefonhoz vagy kommunikátorhoz jellemzően előfizetés tartozik, és nem feltétlenül része a GMDSS-nek;</li>
+<li><strong>a hajó rádióengedélye</strong> – a hajón üzemeltetett rádióállomásra szól, a lobogóállam szabályai szerint;</li>
+<li><strong>a kezelő jogosultsága</strong> – SRC, LRC vagy nemzeti megfelelő, aszerint, hogy milyen tengeri rádióállomást kezel.</li>
+</ol>
+<p>Egy fogyasztói műholdas telefon vagy kommunikátor tehát <strong>nem automatikusan</strong> LRC-köteles GMDSS-berendezés; hogy kell-e hozzá engedély vagy képesítés, azt a konkrét készülék, a szolgáltatás és a lobogóállam (illetve a felségvíz) szabálya dönti el. Kétség esetén a lobogóállam hírközlési hatóságánál vagy a bérbeadónál kell ellenőrizni.</p>
+<h3 id="s13-25--a-keszulekre-vonatkozo-kovetelmeny">A készülékre vonatkozó követelmény</h3>
+<p>Az EU-ban a forgalomba hozott rádióberendezésnek – így a szabadidős hajón használt tengeri VHF-nek is – meg kell felelnie a <strong>rádióberendezés-irányelvnek (RED, 2014/53/EU)</strong>, és ennek megfelelő jelöléssel kell rendelkeznie. Ezt nem szabad összemosni a <strong>hajófelszerelési irányelvvel (MED, 2014/90/EU, „kormánykerék”-jelölés)</strong>, amely az egyezmény hatálya alá tartozó hajók felszerelésére vonatkozik. A RED- vagy MED-megfelelőség a <strong>készülékről</strong> szól; a hajó rádióengedélyét és a kezelő képesítését nem pótolja. Ebből következik két gyakorlati tilalom:</p>
+<ul>
+<li><strong>nem tengeri készülékkel – PMR, CB, amatőr rádió – a tengeri sávban adni tilos</strong>, akkor is, ha a készülék technikailag képes rá;</li>
+<li>a nem típusjóváhagyott, jellemzően internetről rendelt olcsó készülék nemcsak szabálysértés, hanem a DSC-vészjelzés szempontjából is megbízhatatlan.</li>
+</ul>
+<p>Vészhelyzetben a VHF engedély és képesítés nélkül is használható – de ez kizárólag a vészhelyzetre vonatkozik, a rutinforgalomra nem.</p>
+<p>Külföldi hajóbérlésnél ellenőrizendő:</p>
+<ul>
+<li>elfogadják-e a bizonyítványodat;</li>
+<li>a hajó rádióengedélye érvényes-e;</li>
+<li>MMSI a hajóhoz tartozik-e;</li>
+<li>a kézi rádió használható-e az adott engedéllyel;</li>
+<li>milyen csatornák és teljesítménykorlátok érvényesek.</li>
+</ul>
+<p>Belvízi európai utakon ATIS lehet kötelező, és a DSC használata korlátozott lehet. Ez külön rendszer, nem szabad tengeri beállítással automatikusan használni. (<a href="https://www.rya.org.uk/boating-abroad/european-inland-waterways/atis-and-rainwat/" target="_blank" rel="noopener noreferrer">RYA – ATIS and RAINWAT</a>)</p>
+<hr />
+<h2 id="s13-26">13.26 Kölcsönhajó rádióátvétele<button class="bm-btn" type="button" data-sec="s13-26" aria-pressed="false" aria-label="Könyvjelző: 13.26 Kölcsönhajó rádióátvétele"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Átvételkor kérdezd meg és írd fel:</p>
+<ul>
+<li>hajónév;</li>
+<li>call sign;</li>
+<li>MMSI;</li>
+<li>marina és kölcsönző csatornája;</li>
+<li>parti őrség helyi hívási eljárása;</li>
+<li>rádió kezelése;</li>
+<li>GPS-adat frissül-e;</li>
+<li>kézi VHF helye;</li>
+<li>vészhelyzeti telefon;</li>
+<li>nyelvi lehetőségek.</li>
+</ul>
+<p>A Mayday-kártyára előre kerüljön:</p>
+<pre tabindex="0"><code class="lang-text">VESSEL NAME:
+CALL SIGN:
+MMSI:
+TYPE/COLOR:
+PERSONS ON BOARD:
+</code></pre>
+<p>Pánikban még a saját hajónév felidézése is nehéz lehet.</p>
+<hr />
+<h2 id="s13-27">13.27 Kommunikáció nyelvi nehézségnél<button class="bm-btn" type="button" data-sec="s13-27" aria-pressed="false" aria-label="Könyvjelző: 13.27 Kommunikáció nyelvi nehézségnél"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Nemzetközi vízen az angol alapvető közös nyelv, de nem minden beszélő folyékony.</p>
+<p>Használj:</p>
+<ul>
+<li>rövid mondatokat;</li>
+<li>szabványos szavakat;</li>
+<li>számok egyenkénti közlését;</li>
+<li>fonetikus ábécét;</li>
+<li>ismétlést;</li>
+<li>visszaolvasást.</li>
+</ul>
+<p>Rossz:</p>
+<blockquote>
+<p>„We have kind of a problem with the engine and maybe need someone eventually.”</p>
+</blockquote>
+<p>Jobb:</p>
+<blockquote>
+<p>„ENGINE FAILURE. ANCHORED. FOUR PERSONS. NO IMMEDIATE DANGER. REQUEST TOW.”</p>
+</blockquote>
+<p>Ne használj humort, szlenget vagy többértelmű rövidítést vészhelyzetben.</p>
+<hr />
+<h2 id="s13-28">13.28 VHF ellenőrzőlista<button class="bm-btn" type="button" data-sec="s13-28" aria-pressed="false" aria-label="Könyvjelző: 13.28 VHF ellenőrzőlista"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A fix VHF bekapcsol és normál hangerőn hallható.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Antenna és kábel szemmel rendben van.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A rádió érvényes GPS-pozíciót mutat.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> MMSI helyes és regisztrált.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Tudom, hogyan küldhető DSC distress alert.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A Mayday-kártya a rádió mellett van.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A kézi VHF feltöltött, rögzített és elérhető.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismerem a helyi marina, VTS és munkacsatornákat.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Channel 16 és 70 szerepét minden rádiókezelő ismeri.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Tudom, hogyan kell ezen a rádión az automatikus ismétlést leállítani és a téves distress alertet törölni (digitálisan, ha támogatja, és hangon).</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Legalább egy másik felnőtt képes segélyhívásra.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A hajó rádióengedélye és a kezelői bizonyítvány megfelel a fedélzeti berendezéseknek és az útvonalnak.</li>
+</ul>
+<hr />
+<h2 id="s13-29">13.29 Ellenőrző feladatok<button class="bm-btn" type="button" data-sec="s13-29" aria-pressed="false" aria-label="Könyvjelző: 13.29 Ellenőrző feladatok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s13-29--1-feladat-hatotavolsag">1. feladat – Hatótávolság</h3>
+<p>Miért érhet el egy 25 W-os fix VHF sokkal távolabb, mint egy 5 W-os kézi készülék, miközben a teljesítmény csak ötszörös?</p>
+<h4 id="s13-29--megoldas">Megoldás</h4>
+<p>Nem csak a teljesítmény számít. A fix rádió külső antennája sokkal magasabban lehet, ezért nagyobb a rádióhorizontja. Az antenna és kábel hatásfoka is jobb lehet.</p>
+<h3 id="s13-29--2-feladat-dsc-gps-nelkul">2. feladat – DSC GPS nélkül</h3>
+<p>A rádió MMSI-je helyes, de <code>NO POSITION</code> felirat látszik. Mit küld a distress alert?</p>
+<h4 id="s13-29--megoldas-2">Megoldás</h4>
+<p>Az MMSI-t és a riasztást elküldheti, de automatikus aktuális GPS-pozíció nélkül. Ha a rádió engedi, vészhelyzet előtt is érdemes kézzel beírni a pozíciót és az UTC-időt – ekkor a riasztás ezt a (rendszeresen frissítendő) kézi pozíciót küldi. A hangos Maydayben azonnal közölni kell a pozíciót, és a GPS-kapcsolatot indulás előtt javítani kell.</p>
+<h3 id="s13-29--3-feladat-channel-70">3. feladat – Channel 70</h3>
+<p>Valaki hangosan próbál marinát hívni a 70-es csatornán. Mi a hiba?</p>
+<h4 id="s13-29--megoldas-3">Megoldás</h4>
+<p>A Channel 70 kizárólag DSC digitális forgalomra szolgál; hangkommunikáció nem megengedett.</p>
+<h3 id="s13-29--4-feladat-mayday-prioritas">4. feladat – Mayday prioritás</h3>
+<p>A hajó gyorsan süllyed, és csak néhány másodperc van adni. Melyik adatokat mondd először?</p>
+<h4 id="s13-29--megoldas-4">Megoldás</h4>
+<p>Mayday, hajónév, pozíció, a veszély jellege és személyek száma. A részletes történet később következhet.</p>
+<h3 id="s13-29--5-feladat-teves-alert">5. feladat – Téves alert</h3>
+<p>Véletlenül megnyomtad a DSC distress gombot. Kikapcsolod a rádiót. Elég?</p>
+<h4 id="s13-29--megoldas-5">Megoldás</h4>
+<p>Nem. Le kell állítani az automatikus ismétlést, el kell küldeni a digitális cancellationt, ha a rádió támogatja, és minden esetben Channel 16-on hangosan törölni kell a riasztást az MMSI, a hajónév és a riasztás UTC-idejének megadásával, majd figyelésen maradni.</p>
+<h3 id="s13-29--6-feladat-pan-pan">6. feladat – Pan-Pan</h3>
+<p>Motorhiba van, a hajó biztonságosan horgonyoz, mindenki jól van, de vontatás kell. Mayday?</p>
+<h4 id="s13-29--megoldas-6">Megoldás</h4>
+<p>Jellemzően Pan-Pan, mert sürgős segítség kell, de nincs közvetlen súlyos veszély. Ha a horgony csúszik, és a hajó part vagy szikla felé sodródik, a helyzet már súlyos és közvetlen veszély: ekkor nem „fokozatosan emelünk”, hanem azonnal Mayday (DSC Distress) a helyes hívás, akkor is, ha korábban Pan-Pan ment ki (<a class="xref" href="ch13.html#s13-11">13.11</a>, <a class="xref" href="ch13.html#s13-12">13.12</a>).</p>
+<hr />
+<h2 id="a-13-fejezet-osszefoglalasa">A 13. fejezet összefoglalása<button class="bm-btn" type="button" data-sec="a-13-fejezet-osszefoglalasa" aria-pressed="false" aria-label="Könyvjelző: A 13. fejezet összefoglalása"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>A VHF közös tengeri biztonsági rendszer, nem magántelefon.</li>
+<li>Fix VHF hatótávolságát az antenna magassága és állapota nagymértékben meghatározza.</li>
+<li>Kézi VHF fontos tartalék és hajóelhagyási eszköz.</li>
+<li>Az MMSI csak helyes regisztrációval ad teljes mentési információt; a MID helye az MMSI rendeltetésétől függ.</li>
+<li>DSC-pozícióhoz működő belső vagy külső GPS-kapcsolat kell; ennek hiányában kézi, rendszeresen frissített pozíció és UTC-idő.</li>
+<li>Channel 16 distress, urgency, safety és rövid calling célú.</li>
+<li>Channel 70 kizárólag DSC digitális forgalomra használható.</li>
+<li>Rutinbeszélgetést gyorsan working channelre kell vinni.</li>
+<li>DSC distress alert után hangos Mayday szükséges, ha lehetséges.</li>
+<li>Maydaynél a pozíció, veszély és személyek száma legyen korán az üzenetben.</li>
+<li>Pan-Pan sürgős, de még nem közvetlen súlyos veszélyre szolgál.</li>
+<li>DSC-riasztás, hallott hangos Mayday és látott baj: három külön eljárás; a Mayday Relay a parti állomásnak szól, és csak indokolt esetben, a parti nyugtázás figyelése után adandó.</li>
+<li>Téves alertnél az automatikus ismétlést le kell állítani, és – ha a rádió tudja – digitálisan, minden esetben pedig hangosan törölni kell; a rádió kikapcsolása nem elég.</li>
+<li>Fonetikus ábécé, rövid mondatok és visszaolvasás csökkenti a félreértést.</li>
+<li>Berendezéstípus, szolgáltatás, hajó rádióengedélye és kezelői képesítés külön kérdés, és országonként eltérhet; a készülék megfelelősége (RED/MED) egyiket sem pótolja.</li>
+<li>A Mayday-kártyát és a rádió kezelését indulás előtt kell előkészíteni.</li>
+</ol>
+<h2 id="kovetkezo-fejezet">Következő fejezet<button class="bm-btn" type="button" data-sec="kovetkezo-fejezet" aria-pressed="false" aria-label="Könyvjelző: Következő fejezet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="kovetkezo-fejezet--14-emberi-tenyezok">14. Emberi tényezők</h3>
+<p>A következő rész témái:</p>
+<ul>
+<li>fáradtság, stressz és figyelem;</li>
+<li>tengeri betegség;</li>
+<li>alkohol, gyógyszer és dehidratáció;</li>
+<li>döntési torzítások;</li>
+<li>plan continuation és sunk-cost hatás;</li>
+<li>authority gradient és crew resource management;</li>
+<li>gyerekek és nem úszó utas;</li>
+<li>skipper-terhelés és feladatmegosztás;</li>
+<li>checklist, briefing és debriefing;</li>
+<li>hogyan ismerd fel, hogy nem a tenger, hanem a saját állapotod lett a fő kockázat.</li>
+</ul>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=13">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><a class="btn" rel="prev" href="ch12.html">‹ 12. fejezet</a><a class="btn" rel="next" href="ch14.html">14. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>

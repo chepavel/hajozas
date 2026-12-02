@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Előszó és 0. fejezet – Amit az első kifutás előtt tudni kell</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">Előszó és 0. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="0">
+<h1 id="eloszo">Előszó</h1>
+<p>Ez a könyv nem egyetlen ország vizsgatételeinek kibővített változata. A célja az, hogy a benne szereplő tudás valódi tengeri motorcsónakos helyzetekben használható legyen.</p>
+<p>A gyakorlati célállapot:</p>
+<blockquote>
+<p>Megkapom egy ismeretlen motorcsónak kulcsát egy idegen tengeri kikötőben. Képes vagyok felmérni a hajót, az időjárást, a tengert és a személyzetet, megtervezni az utat, biztonságosan kihajózni, kezelni a váratlan helyzeteket és visszahozni mindenkit.</p>
+</blockquote>
+<p>A könyv alapértelmezett példahajója egy 4,5–7 méter hosszú, egy külmotoros, siklótestű motorcsónak vagy RIB, jellemzően családi személyzettel. Ahol szükséges, külön kitérünk:</p>
+<ul>
+<li>a vízkiszorításos és félsikló hajókra;</li>
+<li>a kabinos hajókra;</li>
+<li>a katamaránokra;</li>
+<li>a vitorlások motoros üzemére;</li>
+<li>a nagyobb, többmotoros hajók eltérő viselkedésére.</li>
+</ul>
+<p>Kiemelt figyelmet kapnak a gyerekek, a nem úszó utasok, valamint azok a helyzetek, amelyekben a skipper tapasztalata még korlátozott.</p>
+<h2 id="a-konyv-modszere">A könyv módszere<button class="bm-btn" type="button" data-sec="a-konyv-modszere" aria-pressed="false" aria-label="Könyvjelző: A könyv módszere"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A fejezetek általában az alábbi sorrendben épülnek fel:</p>
+<ol>
+<li><strong>Intuíció</strong> – mit lát és mit érez a hajóvezető?</li>
+<li><strong>Fizikai magyarázat</strong> – miért történik?</li>
+<li><strong>Képlet vagy modell</strong> – hogyan írható le pontosabban?</li>
+<li><strong>Gyakorlati példa</strong> – mit jelent egy valódi kis hajón?</li>
+<li><strong>Hibajelek</strong> – miből ismerhető fel a veszély?</li>
+<li><strong>Döntés és beavatkozás</strong> – mit tegyen a skipper?</li>
+</ol>
+<p>A képletek célja nem a szükségtelen matematizálás. Segítenek felismerni az összefüggéseket, például azt, hogy a hullámhossz a periódus négyzetével nő, vagy hogy a dinamikus nyomás a sebesség négyzetével változik.</p>
+<h2 id="a-skipper-felelossege">A skipper felelőssége<button class="bm-btn" type="button" data-sec="a-skipper-felelossege" aria-pressed="false" aria-label="Könyvjelző: A skipper felelőssége"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tengeren a döntés nem redukálható egyetlen számra. A hajó biztonsága egy rendszer eredménye:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">haj</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">id</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˝</span></span></span></span></span></span></span><span class="mord">j</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">r</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">s</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">tenger</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">u</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">tvonal</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">szem</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">lyzet</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">skipper</span></span></span></span></span></span></div>
+<p>A lánc legerősebb eleme nem képes korlátlanul kompenzálni a leggyengébbet. Egy jó hajó nem teszi biztonságossá a rossz döntést. Egy jó forecast nem teszi alkalmassá a túlterhelt hajót. Egy tapasztalt skipper sem tudja megszüntetni a fizikai korlátokat.</p>
+<h2 id="hogyan-olvasd-ezt-a-konyvet">Hogyan olvasd ezt a könyvet?<button class="bm-btn" type="button" data-sec="hogyan-olvasd-ezt-a-konyvet" aria-pressed="false" aria-label="Könyvjelző: Hogyan olvasd ezt a könyvet?"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ez a könyv terjedelmes, és <strong>nem arra készült, hogy az elejétől a végéig elolvasd, mielőtt először vízre szállsz</strong>. Az első kifutáshoz azonban nem csak biztonsági felszerelés kell: időjárási, kitérési, navigációs és vészjelzési alapok is, mert ezek hiányát a vízen már nincs idő pótolni. A többi akkor válik érthetővé, amikor már van mihez kötnöd.</p>
+<p>Három sávban érdemes haladni.</p>
+<h3 id="hogyan-olvasd-ezt-a-konyvet--1-az-elso-kifutas-elott-kotelezo-minimum">1. Az első kifutás előtt – kötelező minimum</h3>
+<p>Ez nem néhány óra, hanem néhány estényi olvasás, és tényleg el kell olvasni. A minimum nem azért ennyi, mert a többi nem fontos, hanem mert ezek nélkül már az első, rövid partközeli út sem tervezhető meg felelősen.</p>
+<p><strong>Biztonsági alapok:</strong></p>
+<ul>
+<li><strong>0. fejezet</strong> teljes egészében – ez a minimális vörös vonal;</li>
+<li><strong><a class="xref" href="ch12.html#s12-3">12.3</a></strong> mentőmellény, <strong><a class="xref" href="ch12.html#s12-4">12.4</a></strong> ember a vízben, <strong><a class="xref" href="ch12.html#s12-5">12.5</a></strong> a MOB megelőzése;</li>
+<li><strong><a class="xref" href="ch19.html#s19-2">19.2</a></strong> a vezetői képesítés – hogy egyáltalán jogszerűen indulj el;</li>
+<li>az <strong>A. függelék</strong> indulás előtti listái.</li>
+</ul>
+<p><strong>Időjárás és visszatérési döntés:</strong></p>
+<ul>
+<li><strong><a class="xref" href="ch03.html#s3-14">3.14</a></strong> zivatarok, <strong><a class="xref" href="ch03.html#s3-19">3.19</a></strong> forecastforrások, <strong><a class="xref" href="ch03.html#s3-21">3.21</a></strong> négylépcsős forecast-rutin és <strong><a class="xref" href="ch03.html#s3-23">3.23</a></strong> go/no-go döntés – hogy tudd, mikor ne indulj el, és mikor fordulj vissza;</li>
+<li><strong><a class="xref" href="ch03.html#s3-26">3.26</a></strong> gyors indulás előtti meteorológiai ellenőrzőlista.</li>
+</ul>
+<p><strong>Kitérési alapok (COLREG):</strong></p>
+<ul>
+<li><strong><a class="xref" href="ch09.html#s9-2">9.2</a>–<a class="xref" href="ch09.html#s9-5">9.5</a></strong> felelősség, figyelés (lookout), biztonságos sebesség és ütközési kockázat;</li>
+<li><strong><a class="xref" href="ch09.html#s9-6">9.6</a>–<a class="xref" href="ch09.html#s9-10">9.10</a></strong> elkerülő manőver, előzés, szembetalálkozás, keresztezés, give-way és stand-on.</li>
+</ul>
+<p><strong>Helyzet, mélység és útvonal:</strong></p>
+<ul>
+<li><strong><a class="xref" href="ch08.html#s8-6">8.6</a></strong> chart datum és mélység, <strong><a class="xref" href="ch08.html#s8-7">8.7</a></strong> under-keel clearance, <strong><a class="xref" href="ch08.html#s8-10">8.10</a>–<a class="xref" href="ch08.html#s8-11">8.11</a></strong> laterális és kardinális jelek;</li>
+<li><strong><a class="xref" href="ch08.html#s8-15">8.15</a>–<a class="xref" href="ch08.html#s8-16">8.16</a></strong> GPS és chartplotter alapfogalmak, <strong><a class="xref" href="ch13.html#s13-23">13.23</a></strong> pozíció megadása rádión;</li>
+<li><strong><a class="xref" href="ch15.html#s15-7">15.7</a></strong> abort point és decision gate, <strong><a class="xref" href="ch15.html#s15-9">15.9</a></strong> üzemanyag-tervezés – legalább a harmadolás elve és annak korlátai, valamint a literalapú számítás (a ténylegesen kivehető üzemanyagból, nem a névleges tartálytérfogatból).</li>
+</ul>
+<p><strong>Vészjelzés:</strong></p>
+<ul>
+<li><strong><a class="xref" href="ch13.html#s13-7">13.7</a></strong> a legfontosabb VHF-csatornák, <strong><a class="xref" href="ch13.html#s13-12">13.12</a></strong> DSC Mayday és <strong><a class="xref" href="ch13.html#s13-13">13.13</a></strong> a Mayday-eljárás;</li>
+<li><strong><a class="xref" href="ch12.html#s12-22">12.22</a></strong> vészjelző eszközök.</li>
+</ul>
+<p><strong>Felügyelt hajókezelés:</strong></p>
+<ul>
+<li><strong><a class="xref" href="ch06.html#s6-1">6.1</a></strong> a kezelőszervek nyelve és <strong><a class="xref" href="ch06.html#s6-21">6.21</a></strong> gyakorlóprogram védett vízen;</li>
+<li>az első kifutások lehetőleg tapasztalt hajóvezető vagy oktató mellett, védett vízen, jó időben, rövid és könnyen megszakítható útvonalon történjenek.</li>
+</ul>
+<p>Ez a minimum <strong>nem tesz kész skipperré</strong>. Annyit ad, hogy jó időben, védett, ismert partközeli vízen, rövid úton – lehetőleg felügyelet mellett – felismerd a saját korlátaidat, és időben eldöntsd, hogy el se indulj, vagy visszafordulj. A könyv többi része és a gyakorlati képzés erre a minimumra épül; a jogszerű vezetéshez szükséges képzést és vizsgát semmilyen olvasmány nem pótolja.</p>
+<h3 id="hogyan-olvasd-ezt-a-konyvet--2-az-elso-szezonban">2. Az első szezonban</h3>
+<p>Ezeket akkor vedd elő, amikor a téma először szembejön veled a vízen:</p>
+<ul>
+<li><strong>1. és 4. fejezet</strong> – miért viselkedik így a hajó;</li>
+<li><strong>6. fejezet</strong> – hajókezelés, kikötés, manőverezés, a minimumon túl;</li>
+<li><strong>3. fejezet</strong> teljes egészében – időjárás és a go/no-go döntés részletei;</li>
+<li><strong>10. fejezet</strong> – kikötés és horgonyzás;</li>
+<li><strong>11. fejezet</strong> – partközeli hajózás, fürdőmegálló, vontatott sportok;</li>
+<li><strong>9. fejezet</strong> – COLREG, a fények, jelek és korlátozott látás szabályai;</li>
+<li><strong>12. fejezet</strong> teljes egészében, nyugodt körülmények között;</li>
+<li><strong>15. fejezet</strong> – passage planning, mielőtt hosszabb útra indulsz;</li>
+<li><strong>19. fejezet</strong> – papírok, belépés, biztosítás, mielőtt először külföldre mész.</li>
+</ul>
+<h3 id="hogyan-olvasd-ezt-a-konyvet--3-referencia-amikor-kell">3. Referencia – amikor kell</h3>
+<p>Ezeket nem kell előre elolvasni. Akkor keresd elő őket, amikor a helyzet előáll:</p>
+<ul>
+<li><strong>2. és 7. fejezet</strong> – hullámtan és haladó hullámkezelés;</li>
+<li><strong>5. fejezet</strong> – motor, hibakeresés, elektromos rendszer;</li>
+<li><strong>8. fejezet</strong> – navigáció, térkép, plotter, a minimumon túl;</li>
+<li><strong>13., 14., 16. és 17. fejezet</strong> – VHF részletek, emberi tényezők, seamanship, haladó hajózás;</li>
+<li><strong>18. fejezet</strong> – esettanulmányok; ezeket érdemes szezon előtt átolvasni, mert olcsón tanítanak.</li>
+</ul>
+<h3 id="hogyan-olvasd-ezt-a-konyvet--a-ket-fuggelek">A két függelék</h3>
+<p>Az <strong>A. függelék</strong> minden ellenőrzőlistát egy helyen tartalmaz – ezt érdemes kinyomtatni és a hajón tartani. A <strong>B. függelék</strong> a fogalomtár: ha egy szakszó megakaszt, itt kereshetsz rá.</p>
+<blockquote>
+<p><strong>Egyetlen olvasási szabály:</strong> ha egy fejezet nehéznek tűnik, valószínűleg nem a te hibád, hanem az, hogy még nincs hozzá tapasztalatod. Tedd félre, és gyere vissza rá a szezon közepén.</p>
+</blockquote>
+<h2 id="a-2-0-s-kiadasrol">A 2.0-s kiadásról<button class="bm-btn" type="button" data-sec="a-2-0-s-kiadasrol" aria-pressed="false" aria-label="Könyvjelző: A 2.0-s kiadásról"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ez a kiadás tartalmilag ugyanaz a könyv, mint az előző munkakéziratok, de végigment rajta egy teljes szakmai audit és egy tőle független második átnézés. A javítások zöme biztonsági eljárásokat érint: a vészhívások (Mayday, Pan-Pan, Sécurité) és a DSC-riasztás formáit az ITU rádiószabályzatához, a kitérési szabályokat a COLREG szövegéhez igazítottuk, és ahol egy szám vagy eljárás csak bizonyos hajóra, körülményre vagy országra igaz, ott ezt a feltételt most ki is mondjuk. A számpéldákat újraszámoltuk, a fejezetek közötti hivatkozásokat és a szóhasználatot egységesítettük, a fogalomtár bővült.</p>
+<p>A könyv ettől sem lett hatósági szabályzat vagy gyártói kézikönyv. Ahol a szöveg és a te hajód kézikönyve, a helyi előírás vagy a hivatalos tengeri tájékoztatás eltér, mindig az utóbbiak az irányadók.</p>
+<hr />
+<h1 id="0-fejezet-amit-az-elso-kifutas-elott-tudni-kell">0. fejezet – Amit az első kifutás előtt tudni kell</h1>
+<p>Ez még nem a teljes biztonsági fejezet. Ez a minimális vörös vonal: azok az alapok, amelyeknek már az első tengeri kifutás előtt működniük kell.</p>
+<h2 id="s0-1">0.1 Mentőmellény<button class="bm-btn" type="button" data-sec="s0-1" aria-pressed="false" aria-label="Könyvjelző: 0.1 Mentőmellény"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A mentőmellény nem egyszerűen „legyen a hajóban”. Megfelelő méretűnek, működőképesnek, az adott személyre alkalmasnak és a megfelelő helyzetben ténylegesen viseltnek kell lennie.</p>
+<p>Különösen indokolt a folyamatos viselés:</p>
+<ul>
+<li>gyereknél;</li>
+<li>nem úszó vagy gyenge úszó személynél;</li>
+<li>egyedüli hajózáskor;</li>
+<li>rossz látási viszonyok között;</li>
+<li>hideg vízben;</li>
+<li>erős szélben vagy hullámzásban;</li>
+<li>nagy sebességnél;</li>
+<li>nyitott orrfedélzeten vagy kis szabadoldalú hajón;</li>
+<li>kikötőbejárat, zátony vagy surf zone közelében.</li>
+</ul>
+<h3 id="s0-1--nem-minden-felhajtoeszkoz-azonos">Nem minden felhajtóeszköz azonos</h3>
+<p>A gyártói címkén és tanúsításon kell ellenőrizni:</p>
+<ul>
+<li>a felhasználó testtömeg-tartományát;</li>
+<li>a mellbőségre vagy méretre vonatkozó előírást;</li>
+<li>a felhajtóerőt;</li>
+<li>hogy felhajtóerő-segítő eszközről vagy mentőmellényről van-e szó;</li>
+<li>automatikus vagy kézi felfújású-e;</li>
+<li>alkalmas-e nem úszó személyre;</li>
+<li>alkalmas-e gyermek számára;</li>
+<li>tartalmaz-e hevedert, gallért, fényt vagy sípot.</li>
+</ul>
+<p>Egy egyszerű sportmellény segíthet fennmaradni, de nem biztos, hogy eszméletlen embert arccal felfelé fordít. A felfújható mellény pedig csak akkor ér valamit, ha karbantartott, megfelelően viselik, és az adott felhasználó számára engedélyezett.</p>
+<h3 id="s0-1--illeszkedesproba">Illeszkedéspróba</h3>
+<p>A mellény akkor túl nagy, ha a vállánál megemelve jelentősen felcsúszik a fejre vagy az áll fölé. Gyermeknél a lábközi heveder különösen fontos lehet. A próba lehetőleg ellenőrzött, sekély vízben is történjen meg, még mielőtt valódi vészhelyzetben lenne rá szükség.</p>
+<h2 id="s0-2">0.2 Motorleállító kapcsoló<button class="bm-btn" type="button" data-sec="s0-2" aria-pressed="false" aria-label="Könyvjelző: 0.2 Motorleállító kapcsoló"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A mechanikus <strong>motorleállító zsinór (kill cord)</strong> vagy elektronikus motorleállító összeköti a vezetőt a hajóval. Ha a vezető kiesik vagy elmozdul a kormányállástól, a motor leáll – de csak akkor, ha a zsinór vagy a jeladó ténylegesen a vezetőhöz van csatlakoztatva, és a rendszer működik.</p>
+<blockquote>
+<p><strong>Két szó, két dolog.</strong> A <strong>kill cord</strong> a zsinór, amely a vezetőt a hajóhoz köti; a <strong>kill switch</strong> maga a kapcsoló, amelyből a zsinór kihúzódik. A köznyelv gyakran felcseréli őket, de ellenőrzéskor érdemes tudni, hogy a zsinór épsége és a kapcsoló működése két külön dolog – mindkettőt próbálni kell.</p>
+</blockquote>
+<p>Ez azért kritikus, mert egy járó motorral, elfordított kormánnyal magára maradt kis motorcsónak szűk körökben kezdhet haladni. A vízbe esett vezetőt vagy utast újra és újra eltalálhatja a hajótest vagy a propeller.</p>
+<p>A kill cordot:</p>
+<ul>
+<li>a gyártó kézikönyve szerint kell rögzíteni – jellemzően a vezető testére, ruházatára vagy mentőmellényére, a gyártó által megadott ponton és módon (például csuklóra, combra vagy a mellény erre szolgáló gyűrűjére), úgy, hogy a vezető kiesésekor biztosan kihúzódjon;</li>
+<li>nem a kormányra, ülésre vagy kapaszkodóra;</li>
+<li>indulás előtt próbával kell ellenőrizni: a zsinór kihúzásakor a motornak le kell állnia;</li>
+<li>vezetőcsere esetén az új vezetőhöz kell csatlakoztatni.</li>
+</ul>
+<p>Vezeték nélküli (elektronikus) motorleállítónál a viselt jeladó, a párosítás, az elem állapota és a riasztás módja típusonként eltér; ezeket a konkrét rendszer kézikönyvéből kell megismerni. Egyes országokban a motorleállító használatát jogszabály is előírja – a pontos feltételeket a helyi szabályozásból kell ellenőrizni.</p>
+<p>A tartalék indítókapocs legyen ismert és elérhető helyen, hogy a hajó a vezető vízbe esése után a fedélzeten maradt, felkészített személy által újraindítható legyen. Ez nem helyettesíti a MOB-eljárást és az előzetes oktatást.</p>
+<h2 id="s0-3">0.3 Valaki a parton tudja, hol vagy<button class="bm-btn" type="button" data-sec="s0-3" aria-pressed="false" aria-label="Könyvjelző: 0.3 Valaki a parton tudja, hol vagy"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Még rövid családi kirándulás előtt is legyen olyan személy a parton, aki ismeri:</p>
+<ul>
+<li>az indulási helyet és időt;</li>
+<li>a tervezett útvonalat;</li>
+<li>a megállókat;</li>
+<li>a hajó típusát, színét és lehetőleg fényképét;</li>
+<li>a fedélzeten lévők számát és nevét;</li>
+<li>a skipper telefonszámát;</li>
+<li>a kölcsönző vagy kikötő elérhetőségét;</li>
+<li>a tervezett visszaérkezést;</li>
+<li>azt az időpontot, amikor késés esetén először telefonáljon, majd segítséget kérjen.</li>
+</ul>
+<p>A tervet visszaérkezés után le kell zárni. Ellenkező esetben a parton maradt személy feleslegesen riaszthatja a mentőszolgálatot.</p>
+<h2 id="s0-4">0.4 Kommunikáció<button class="bm-btn" type="button" data-sec="s0-4" aria-pressed="false" aria-label="Könyvjelző: 0.4 Kommunikáció"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A telefon hasznos, de nem tekinthető önmagában teljes tengeri kommunikációs rendszernek.</p>
+<p>Korlátai:</p>
+<ul>
+<li>nincs mindenhol térerő;</li>
+<li>vízbe eshet vagy lemerülhet;</li>
+<li>vészhelyzetben nem hallja egyszerre minden közeli hajó;</li>
+<li>a segélyhívó nem feltétlenül látja azonnal a hajózási helyzetet;</li>
+<li>kesztyűben, vizes kézzel vagy pánikban nehezebb használni.</li>
+</ul>
+<p>Partközeli kis hajón minimum:</p>
+<ul>
+<li>feltöltött, vízállóan tárolt telefon;</li>
+<li>offline térkép vagy megfelelő navigációs eszköz;</li>
+<li>külső akkumulátor;</li>
+<li>a helyi segélyhívó és kölcsönző száma;</li>
+<li>pontos helymeghatározásra alkalmas GPS.</li>
+</ul>
+<p>Nagyobb távolságra, forgalmas vagy rosszul lefedett vízterületen a megfelelő tengeri VHF-rádió lényegesen jobb biztonsági eszköz.</p>
+<p>Fontos azonban, hogy a VHF nem egyszerűen megvásárolható és bekapcsolható eszköz. Négy dolgot érdemes külön kezelni:</p>
+<ul>
+<li><strong>Analóg VHF és DSC-s VHF.</strong> Az egyszerű (analóg) VHF hangforgalomra szolgál: a hívást csak az hallja, aki éppen azon a csatornán figyel. A DSC (<em>Digital Selective Calling</em>) képes rádió egy gombnyomással digitális vészjelzést küld a 70-es csatornán, amely a hívó azonosítóját (MMSI) és – ha rendelkezésre áll – a pozíciót is tartalmazza. Utána a hangforgalom a 16-os csatornán folytatódik.</li>
+<li><strong>Készülékengedély és MMSI.</strong> A hajó rádióállomását a lobogó szerinti ország hatósága engedélyezi vagy tartja nyilván, és ehhez kapcsolódik a hajó MMSI-száma. DSC-s rádió csak beprogramozott MMSI-vel tud érdemi vészjelzést adni. Kölcsönhajón ellenőrizni kell, hogy a rádióban van-e MMSI, és az a konkrét hajóhoz tartozik-e.</li>
+<li><strong>Kezelői képesítés.</strong> A rádió kezeléséhez a legtöbb joghatóságban rádiókezelői bizonyítvány (például SRC vagy nemzeti megfelelője) szükséges. Ez a személyhez, a készülékengedély a hajóhoz kötődik – a kettő nem helyettesíti egymást.</li>
+<li><strong>Automatikus és kézi pozíció.</strong> A DSC-vészjelzés csak akkor visz pontos pozíciót, ha a rádió GPS-adatot kap: beépített vevőből vagy NMEA-kapcsolaton át egy chartplotterből. Ha nincs GPS-kapcsolat, a pozíciót kézzel lehet bevinni (és frissíteni kell), különben a jelzés pozíció nélkül vagy elavult pozícióval megy ki. Indulás előtt érdemes megnézni, mutat-e a rádió kijelzője aktuális pozíciót és időt.</li>
+</ul>
+<p>A pontos engedélyezési és képesítési szabályok országonként eltérnek; a részleteket a <a class="xref" href="ch13.html#s13-5">13.5</a>, <a class="xref" href="ch13.html#s13-6">13.6</a> és <a class="xref" href="ch13.html#s13-25">13.25</a> tárgyalja. Vészhelyzetben bármely rádió használható segélykérésre – de erre alapozni nem tervezés, hanem szerencsejáték.</p>
+<h2 id="s0-5">0.5 A skipper mondhatja azt, hogy nem<button class="bm-btn" type="button" data-sec="s0-5" aria-pressed="false" aria-label="Könyvjelző: 0.5 A skipper mondhatja azt, hogy nem"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A foglalás, a kifizetett bérleti díj, a gyerekek várakozása vagy az, hogy tegnap még jó volt az idő, nem változtatja meg:</p>
+<ul>
+<li>a szelet;</li>
+<li>a hullámperiódust;</li>
+<li>a hajó korlátait;</li>
+<li>a személyzet úszástudását;</li>
+<li>a skipper tudását, fáradtságát vagy terhelhetőségét.</li>
+</ul>
+<p>A go/no-go döntés nem bátorságpróba. Annak eldöntése, hogy a hajó, a tenger, az időjárás, az útvonal és a személyzet együtt biztonságosan kezelhető rendszert alkot-e.</p>
+<h3 id="s0-5--a-visszafordulas-nem-kudarc">A visszafordulás nem kudarc</h3>
+<p>A jó skipper nem akkor fordul vissza, amikor már biztosan nem tud továbbmenni, hanem akkor, amikor a rendelkezésre álló biztonsági tartalék gyorsabban fogy, mint ahogy a cél közeledik.</p>
+<p>Tipikus korai visszafordulási okok:</p>
+<ul>
+<li>a forecastnál erősebb szél vagy nagyobb hullámzás;</li>
+<li>romló látástávolság;</li>
+<li>bizonytalan motorjárás vagy hűtés;</li>
+<li>növekvő fenékvíz;</li>
+<li>rosszullét vagy pánik a személyzetben;</li>
+<li>nem tervezett üzemanyag-fogyás;</li>
+<li>a visszaút várhatóan rosszabb iránya;</li>
+<li>zivatar vagy erős kifutószél jelei;</li>
+<li>a skipper bizonytalansága a helyzet megítélésében.</li>
+</ul>
+<h2 id="s0-6">0.6 Alkohol, gyógyszer és fáradtság<button class="bm-btn" type="button" data-sec="s0-6" aria-pressed="false" aria-label="Könyvjelző: 0.6 Alkohol, gyógyszer és fáradtság"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajóvezetéshez szükséges:</p>
+<ul>
+<li>folyamatos helyzetértékelés;</li>
+<li>egyensúly;</li>
+<li>reakcióidő;</li>
+<li>térbeli tájékozódás;</li>
+<li>ítélőképesség;</li>
+<li>kockázatbecslés.</li>
+</ul>
+<p>Az alkohol már kis mennyiségben rontja ezeket. A napfény, meleg, kiszáradás, hullámzás és fáradtság tovább erősítheti a hatását. Egyes antihisztaminok, nyugtatók, fájdalomcsillapítók vagy utazási betegség elleni szerek álmosságot okozhatnak; a skippernek előre ismernie kell a saját reakcióját.</p>
+<h2 id="s0-7">0.7 Indulás előtti egyperces utastájékoztató<button class="bm-btn" type="button" data-sec="s0-7" aria-pressed="false" aria-label="Könyvjelző: 0.7 Indulás előtti egyperces utastájékoztató"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Minden utas tudja:</p>
+<ol>
+<li>hol van és hogyan viselendő a mentőmellény;</li>
+<li>mibe szabad kapaszkodni;</li>
+<li>hová nem szabad ülni menet közben;</li>
+<li>hogy csak a skipper jelzésére változtasson helyet;</li>
+<li>hol található a tűzoltó készülék;</li>
+<li>hogyan lehet a motort vészhelyzetben leállítani;</li>
+<li>mit kell tenni, ha valaki vízbe esik;</li>
+<li>hogyan kell segítséget hívni és megadni a pozíciót;</li>
+<li>hogy a hajóról engedély nélkül nem ugrunk vízbe;</li>
+<li>hogy a skipper utasítása vészhelyzetben azonnali.</li>
+</ol>
+<p>Legalább egy másik felnőtt kapjon rövid oktatást a következőkről:</p>
+<ul>
+<li>gázkar üresbe állítása;</li>
+<li>motor leállítása;</li>
+<li>kormányzás kis sebességgel;</li>
+<li>GPS-pozíció leolvasása;</li>
+<li>segélyhívás;</li>
+<li>mentőeszköz bedobása.</li>
+</ul>
+<h2 id="s0-8">0.8 Minimális indulás előtti ellenőrzés<button class="bm-btn" type="button" data-sec="s0-8" aria-pressed="false" aria-label="Könyvjelző: 0.8 Minimális indulás előtti ellenőrzés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s0-8--hajo">Hajó</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs szokatlan fenékvíz vagy szivárgás.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A dugók, leeresztők és nyílások megfelelő helyzetben vannak.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A kormány akadálytalanul mozog.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A gáz- és irányváltókar megfelelően működik.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A propeller és a hajtómű láthatóan sérülésmentes.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A horgony, kötél és fender használható.</li>
+</ul>
+<h3 id="s0-8--motor-es-uzemanyag">Motor és üzemanyag</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Elegendő üzemanyag van tartalékkal együtt.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A tartály szellőzése megfelelő.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs üzemanyagszag vagy szivárgás.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A motor beindul és egyenletesen jár.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A hűtés ellenőrző jele megfelelő.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Nincs aktív riasztás.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A motorleállító zsinór (kill cord) és a kapcsoló működik.</li>
+</ul>
+<h3 id="s0-8--biztonsag">Biztonság</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Mindenkinek megfelelő mentőmellénye van.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A kommunikációs eszköz feltöltött és vízállóan védett.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A tűzoltó készülék elérhető.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Elsősegélycsomag van a hajón.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ivóvíz és napvédelem rendelkezésre áll.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A személyzet megkapta a tájékoztatást.</li>
+</ul>
+<h3 id="s0-8--kornyezet-es-terv">Környezet és terv</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismert az útvonal és a tiltott terület.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismert a helyi forecast és annak változása, különösen zivatar- és kifutószél-veszély.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A hullámirány és a visszaút helyzete értékelt.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismertek a sekély részek, a jelzések és az alternatív kikötők.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismert, hogyan térünk ki más hajók elől (COLREG-alapok), és ki figyel menet közben.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Az üzemanyag a tervezett útra, a visszaútra és a tartalékra is elég.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismert, hogyan és milyen eszközzel hívunk segítséget, és honnan olvassuk le a pozíciót.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A parton maradó személy megkapta az útitervet.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Meghatároztuk a legkésőbbi visszafordulási időt.</li>
+</ul>
+<hr />
+<h2 id="a-0-fejezet-mentalis-modellje">A 0. fejezet mentális modellje<button class="bm-btn" type="button" data-sec="a-0-fejezet-mentalis-modellje" aria-pressed="false" aria-label="Könyvjelző: A 0. fejezet mentális modellje"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A biztonság nem egyetlen felszerelési tárgy. Több, egymást átfedő védelmi rétegből áll:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">megel</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">˝</span></span></span></span></span></span></span><span class="mord">z</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">s</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">szlel</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">s</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">beavatkoz</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">s</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">kommunik</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">ci</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">o</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord text"><span class="mord">ment</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord">s</span></span></span></span></span></span></div>
+<p>Ha az egyik réteg hibázik, a következőnek még működnie kell.</p>
+<hr />
+<h2 id="forrasok">Források<button class="bm-btn" type="button" data-sec="forrasok" aria-pressed="false" aria-label="Könyvjelző: Források"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>U.S. Coast Guard: <em>Life Jacket Wear / Wearing Your Life Jacket</em><br />
+https://uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php</li>
+<li>U.S. Coast Guard: <em>Engine Cut-Off Devices</em><br />
+https://uscgboating.org/recreational-boaters/engine-cut-off-devices.php</li>
+<li>U.S. Coast Guard: <em>Float Plan</em><br />
+https://www.uscgboating.org/recreational-boaters/floating-plan.php</li>
+</ol>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=0">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><span></span><a class="btn" rel="next" href="ch01.html">1. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>

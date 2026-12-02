@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>8. fejezet – Navigáció</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">8. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="8">
+<h1 id="8-fejezet-navigacio">8. fejezet – Navigáció</h1>
+<p><em>A chartplotter nem vezeti a hajót</em></p>
+<p>A modern motorcsónakos navigáció gyakran úgy néz ki, mintha egyszerű lenne:</p>
+<ol>
+<li>megnyitod az alkalmazást;</li>
+<li>kiválasztod a célt;</li>
+<li>követed a lila vonalat.</li>
+</ol>
+<p>Ez a szemlélet veszélyes. A navigáció nem pusztán pozíciókijelzés, hanem folyamatos összevetés:</p>
+<ul>
+<li>hol vagyok;</li>
+<li>merre haladok ténylegesen;</li>
+<li>milyen veszélyek vannak előttem;</li>
+<li>mekkora a helyzetbizonytalanság;</li>
+<li>hogyan változik a vízmélység, szél, áramlat és forgalom;</li>
+<li>milyen alternatívám van, ha az elektronika vagy motor kiesik.</li>
+</ul>
+<p>A helyes mentális modell:</p>
+<blockquote>
+<p><strong>A térkép egy adatmodell a valóságról. A GPS egy mérőrendszer. A skipper feladata eldönteni, hogy a kettő és a tényleges környezet összhangban van-e.</strong></p>
+</blockquote>
+<hr />
+<h2 id="s8-1">8.1 Földrajzi helyzet<button class="bm-btn" type="button" data-sec="s8-1" aria-pressed="false" aria-label="Könyvjelző: 8.1 Földrajzi helyzet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A földrajzi helyet szélességgel és hosszúsággal adjuk meg.</p>
+<h3 id="s8-1--szelesseg-latitude">Szélesség – latitude</h3>
+<p>Az Egyenlítőtől északra vagy délre mért szög.</p>
+<ul>
+<li>0° az Egyenlítő;</li>
+<li>90° N az Északi-sark;</li>
+<li>90° S a Déli-sark.</li>
+</ul>
+<h3 id="s8-1--hosszusag-longitude">Hosszúság – longitude</h3>
+<p>A greenwichi kezdőmeridiántól keletre vagy nyugatra mért szög.</p>
+<ul>
+<li>0° Greenwich;</li>
+<li>180° E/W az antimeridián; a dátumválasztó vonal ehhez közel, de helyenként attól eltérve halad.</li>
+</ul>
+<h3 id="s8-1--formatumok">Formátumok</h3>
+<p>Ugyanaz a pozíció több formában:</p>
+<pre tabindex="0"><code class="lang-text">40° 12&#x27; 30&quot; N
+40° 12.500&#x27; N
+40.208333° N
+</code></pre>
+<p>Rádiózáskor és adatbevitelkor a formátumtévesztés több mérföldes hibát okozhat. Mindig mondd vagy írd:</p>
+<ul>
+<li>fok–perc–tizedperc;</li>
+<li>fok–perc–másodperc;</li>
+<li>tizedes fok.</li>
+</ul>
+<h3 id="s8-1--egy-perc-szelesseg">Egy perc szélesség</h3>
+<p>Egy tengeri mérföld definíció szerint:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1852</span><span class="mspace"> </span><span class="mord mathrm">m</span></span></span></span></span></div>
+<p>A tengeri térképen (Mercator-vetületben) egy perc szélesség közel egy tengeri mérföld. Távolságot ezért a térkép oldalsó szélességi skáláján mérünk, nem a felső hosszúsági skálán – és mindig <strong>a mért szakasz magasságában lévő, helyi</strong> szélességi skálán. Mercator-vetületben a térképi lépték a pólusok felé nő, ezért egy nagyobb kiterjedésű térkép alján és tetején ugyanaz a skálaszakasz nem ugyanannyi tengeri mérföld. Más vetületű térképnél (például egyes nagy méretarányú kikötői térképeken) a térkép saját lépték- vagy távolságskáláját kell használni.</p>
+<p>Egy hosszúsági perc hossza viszont a pólusok felé csökken (a szélesség koszinuszával arányosan, 45° szélességen már csak kb. 0,7 NM), ezért a felső–alsó hosszúsági skála távolságmérésre nem használható.</p>
+<hr />
+<h2 id="s8-2">8.2 Irányfogalmak<button class="bm-btn" type="button" data-sec="s8-2" aria-pressed="false" aria-label="Könyvjelző: 8.2 Irányfogalmak"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-2--heading-orrirany">Heading – orrirány</h3>
+<p>Amerre a hajó orra mutat.</p>
+<h3 id="s8-2--course-tervezett-vagy-kormanyzott-utirany">Course – tervezett vagy kormányzott útirány</h3>
+<p>A kontextustól függően lehet:</p>
+<ul>
+<li>tervezett útvonal iránya;</li>
+<li>kormányzott irány;</li>
+<li>térképen felrajzolt szakasz.</li>
+</ul>
+<h3 id="s8-2--cog-course-over-ground">COG – Course Over Ground</h3>
+<p>A hajó föld feletti tényleges mozgásiránya, jellemzően GPS alapján.</p>
+<h3 id="s8-2--sog-speed-over-ground">SOG – Speed Over Ground</h3>
+<p>A földhöz viszonyított sebesség.</p>
+<h3 id="s8-2--stw-speed-through-water">STW – Speed Through Water</h3>
+<p>A vízhez viszonyított sebesség.</p>
+<h3 id="s8-2--leeway-es-aramlat">Leeway és áramlat</h3>
+<p>A szél és áramlat miatt:</p>
+<pre tabindex="0"><code class="lang-text">orrirány ≠ COG
+</code></pre>
+<p>Példa:</p>
+<ul>
+<li>a hajó orra 090° felé mutat;</li>
+<li>oldalszél és áramlat délre tolja;</li>
+<li>a GPS COG 105°-ot mutat.</li>
+</ul>
+<p>Ha csak az orrirányt követed, elsodródsz a tervezett útvonalról.</p>
+<hr />
+<h2 id="s8-3">8.3 Valódi, mágneses és kompaszirány<button class="bm-btn" type="button" data-sec="s8-3" aria-pressed="false" aria-label="Könyvjelző: 8.3 Valódi, mágneses és kompaszirány"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-3--true-valodi-eszak">True – valódi észak</h3>
+<p>A földrajzi Északi-sark iránya. A tengeri térképek irányai rendszerint valódi északhoz viszonyítottak.</p>
+<h3 id="s8-3--magnetic-magneses-eszak">Magnetic – mágneses észak</h3>
+<p>A Föld mágneses terének helyi iránya. Nem azonos a valódi északkal, és időben változik.</p>
+<p>A különbség a mágneses eltérés, angolul <em>variation</em>; a továbbiakban <strong>variáció</strong>.</p>
+<h3 id="s8-3--compass-kompaszirany">Compass – kompaszirány</h3>
+<p>A hajó iránytűje által mutatott irány. A hajó saját mágneses és elektromos tere további eltérést okozhat: ez a <strong>deviáció</strong> (angolul <em>deviation</em>).</p>
+<p>Előjeles jelöléssel, keleti eltérést pozitívnak, nyugatit negatívnak véve:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">Va</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">De</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span></span></span></span></span></div>
+<p>így:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">De</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">Va</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span></span></span></span></span></div>
+<h4 id="s8-3--pelda">Példa</h4>
+<ul>
+<li>kompaszirány: 080°;</li>
+<li>deviáció: 2° E;</li>
+<li>variáció: 5° E.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">80</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7241em;"></span><span class="mord">8</span><span class="mord"><span class="mord">7</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<h3 id="s8-3--a-forditott-irany-mit-kell-kormanyozni">A fordított irány: mit kell kormányozni?</h3>
+<p>A hajón a gyakorlati kérdés rendszerint fordított: a térképről leolvasol egy valódi irányt, és tudni akarod, mennyit mutasson a kompasz. Ehhez a képletet visszafelé kell alkalmazni:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">Va</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">De</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span></span></span></span></span></div>
+<h4 id="s8-3--pelda-2">Példa</h4>
+<ul>
+<li>térképi valódi irány: 087°;</li>
+<li>variáció: 5° E;</li>
+<li>deviáció: 2° E.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">87</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7241em;"></span><span class="mord">8</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7241em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Tehát 087° valódi irányhoz <strong>080° kompaszirányt</strong> kell tartani. A két számpélda szándékosan ugyanaz a helyzet, csak ellenkező irányból – ez a leggyorsabb módja annak, hogy az ember ellenőrizze, jó irányba adta-e hozzá az eltéréseket.</p>
+<p>A valós rendszeren a hajó deviációs táblázatát és a térképen megadott, évszámmal és éves változással jelölt variációt kell használni.</p>
+<h3 id="s8-3--mi-modosithatja-a-kompaszt">Mi módosíthatja a kompaszt?</h3>
+<ul>
+<li>hangszóró;</li>
+<li>telefon vagy mágneses tok;</li>
+<li>szerszám;</li>
+<li>akkumulátorvezeték;</li>
+<li>ablaktörlőmotor;</li>
+<li>új elektronika;</li>
+<li>acél tárgy;</li>
+<li>nagy áramfelvétel.</li>
+</ul>
+<p>Az iránytű mellé tett telefon több fokos hibát is okozhat.</p>
+<hr />
+<h2 id="s8-4">8.4 Tengeri térkép<button class="bm-btn" type="button" data-sec="s8-4" aria-pressed="false" aria-label="Könyvjelző: 8.4 Tengeri térkép"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tengeri térkép nem csak partvonalat mutat. Információt tartalmaz:</p>
+<ul>
+<li>mélységekről;</li>
+<li>veszélyekről;</li>
+<li>bójákról és fényekről;</li>
+<li>hajózási útvonalakról;</li>
+<li>tiltott vagy korlátozott területekről;</li>
+<li>kábelekről és csővezetékekről;</li>
+<li>horgonyzóhelyekről;</li>
+<li>minőségi és felmérési bizonytalanságról;</li>
+<li>árapály- és áramlási információkról.</li>
+</ul>
+<p>A NOAA U.S. Chart No. 1 és az adott ország megfelelő „Chart 1” kiadványa a térképi jelek, rövidítések és kifejezések magyarázata. A szimbólumokat nem célszerű emlékezetből találgatni. (<a href="https://nauticalcharts.noaa.gov/publications/us-chart-1.html" target="_blank" rel="noopener noreferrer">NOAA – U.S. Chart No. 1</a>)</p>
+<h3 id="s8-4--meretarany">Méretarány</h3>
+<p>Példák:</p>
+<ul>
+<li>1:500 000 – áttekintő térkép;</li>
+<li>1:100 000 – part menti úttervezés;</li>
+<li>1:25 000 – megközelítés;</li>
+<li>1:5 000 – kikötői terv.</li>
+</ul>
+<p>A kisebb nevezőjű térkép nagyobb részletességű.</p>
+<p>Egy 1:500 000 térképen a hiányzó szikla vagy bója nem feltétlenül nincs ott; lehet, hogy az adott méretarányon nem jelenik meg.</p>
+<blockquote>
+<p><strong>A részletes manővert a legnagyobb rendelkezésre álló hivatalos méretarányon kell megtervezni.</strong></p>
+</blockquote>
+<hr />
+<h2 id="s8-5">8.5 Papírtérkép, raster és vector chart<button class="bm-btn" type="button" data-sec="s8-5" aria-pressed="false" aria-label="Könyvjelző: 8.5 Papírtérkép, raster és vector chart"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-5--papirterkep">Papírtérkép</h3>
+<p>Előny:</p>
+<ul>
+<li>nagy felület;</li>
+<li>nem függ áramtól;</li>
+<li>jól áttekinthető;</li>
+<li>egyszerre látható a teljes útvonal.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>frissíteni kell;</li>
+<li>helyet igényel;</li>
+<li>nyitott kis hajón nehéz kezelni;</li>
+<li>nem mutat automatikus pozíciót.</li>
+</ul>
+<h3 id="s8-5--raster-chart">Raster chart</h3>
+<p>A papírtérkép digitális képe.</p>
+<p>Előny:</p>
+<ul>
+<li>a megjelenés az eredeti térképhez hasonló;</li>
+<li>nem változik a szimbólum a zoommal.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>túlzoomolva csak nagyobb pixeleket látsz, nem több adatot;</li>
+<li>rétegenként nem kérdezhető le;</li>
+<li>automatikus riasztási képessége korlátozott.</li>
+</ul>
+<h3 id="s8-5--vector-chart-vektoros-terkep-es-enc">Vector chart – vektoros térkép és ENC</h3>
+<p>A vektoros térkép objektumok adatbázisa. Egy bója, szikla vagy mélység nem csak rajz, hanem attribútumokkal rendelkező elem.</p>
+<p>Fontos különbség: <strong>nem minden vektoros térkép hivatalos ENC.</strong> Az ENC (Electronic Navigational Chart) a nemzeti hidrográfiai szolgálat által kiadott, szabványos (IHO S-57/S-101) hivatalos vektoros térkép. A szabadidős plotterek és alkalmazások többsége gyártói, ENC-ből vagy más forrásból <strong>származtatott</strong> vektoros térképet használ (például Navionics, C-MAP, Garmin), amely lehet nagyon jó, de nem hivatalos kiadvány, és a frissítési ciklusa is eltérhet.</p>
+<p>Előny:</p>
+<ul>
+<li>rétegek kapcsolhatók;</li>
+<li>objektumok lekérdezhetők;</li>
+<li>biztonsági kontúr és riasztás alkalmazható;</li>
+<li>különböző méretarányú cellák válthatók.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>a rossz kijelzőbeállítás elrejthet adatot;</li>
+<li>overzoom hamis pontosságot sugall;</li>
+<li>a szimbólumok megjelenése változhat;</li>
+<li>nem minden mobilalkalmazás használ hivatalos, friss ENC-t.</li>
+</ul>
+<p>A NOAA hivatalos ENC-adatbázisa például minden objektumhoz részletes attribútumokat tárol, és a megfelelő rendszerek ezekből biztonsági kontúrt és riasztásokat képezhetnek. (<a href="https://nauticalcharts.noaa.gov/charts/noaa-enc.html" target="_blank" rel="noopener noreferrer">NOAA – Electronic Navigational Charts</a>)</p>
+<hr />
+<h2 id="s8-6">8.6 Chart datum és mélység<button class="bm-btn" type="button" data-sec="s8-6" aria-pressed="false" aria-label="Könyvjelző: 8.6 Chart datum és mélység"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A térképi mélység nem feltétlenül a pillanatnyi vízmélység.</p>
+<h3 id="s8-6--chart-datum">Chart datum</h3>
+<p>A mélységadatok egy meghatározott referencia-vízszinthez viszonyítottak. Sok árapályos térségben alacsony vízhez közeli datumot használnak, de a pontos rendszer ország- és térképspecifikus.</p>
+<p>Pillanatnyi vízmélység közelítőleg:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight">ha</span><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">e</span><span class="mord mathnormal mtight">d</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight">d</span><span class="mord mathnormal mtight">e</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight">ha</span><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">e</span><span class="mord mathnormal mtight">d</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a térképi mélység;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight">d</span><span class="mord mathnormal mtight">e</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a vízállás a chart datum fölött.</li>
+</ul>
+<p>Ha a vízállás negatív lehet az adott meteorológiai vagy helyi rendszerben, azt is figyelembe kell venni.</p>
+<h3 id="s8-6--szarazra-eso-magassag">Szárazra eső magasság</h3>
+<p>Aláhúzott vagy külön jelölt szám mutathat olyan területet, amely chart datum fölött szárazra kerül. A térképi jelmagyarázatot kell használni.</p>
+<h3 id="s8-6--hidmagassag-es-fenykarakter">Hídmagasság és fénykarakter</h3>
+<p>A függőleges magasságok nem feltétlenül ugyanahhoz a datumhoz tartoznak, mint a mélységek. Híd alatti szabad magasságnál:</p>
+<ul>
+<li>függőleges datum;</li>
+<li>aktuális vízállás;</li>
+<li>hullám;</li>
+<li>hajó legmagasabb pontja;</li>
+<li>antenna lehajthatósága</li>
+</ul>
+<p>mind számít.</p>
+<hr />
+<h2 id="s8-7">8.7 Under-keel clearance<button class="bm-btn" type="button" data-sec="s8-7" aria-pressed="false" aria-label="Könyvjelző: 8.7 Under-keel clearance"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajófenék és a tengerfenék közötti tartalék:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">Dr</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">Dy</span><span class="mord mathnormal">nami</span><span class="mord mathnormal">c</span><span class="mspace"> </span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.01968em;">ll</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span><span class="mord mathnormal">an</span><span class="mord mathnormal">ces</span></span></span></span></span></div>
+<p>A dinamikus tartalék tartalmazhat:</p>
+<ul>
+<li>hullám miatti heave és pitch;</li>
+<li>squat;</li>
+<li>dőlés;</li>
+<li>mérési bizonytalanság;</li>
+<li>fenék egyenetlenség;</li>
+<li>chart felmérési bizonytalanság;</li>
+<li>iszapba süllyedés vagy kemény szikla különbsége.</li>
+</ul>
+<p>Kis siklóhajónál nagy sebességen csökkenhet a merülés egyes részeken, de:</p>
+<ul>
+<li>a motor és propeller továbbra is mélyen van;</li>
+<li>hullámvölgyben a hajó lejjebb érhet;</li>
+<li>hirtelen lassításkor megváltozik a trim;</li>
+<li>a mélységmérő a jeladó alatt mér, nem a propeller alatt.</li>
+</ul>
+<p>Nem helyes a gyári „0,35 m merülésből” arra következtetni, hogy 0,4 méteres vízben biztonságosan lehet gyorsan haladni.</p>
+<hr />
+<h2 id="s8-8">8.8 Mélységmérő<button class="bm-btn" type="button" data-sec="s8-8" aria-pressed="false" aria-label="Könyvjelző: 8.8 Mélységmérő"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A mélységmérő (depth sounder, echolot) hangimpulzust küld a fenék felé, majd a visszatérési időből számít mélységet.</p>
+<h3 id="s8-8--offset">Offset</h3>
+<p>A kijelzés vonatkozhat:</p>
+<ul>
+<li>a jeladó alatti mélységre;</li>
+<li>a vízvonaltól mért mélységre;</li>
+<li>a gerinc (keel) vagy a hajó legmélyebb pontja alatti mélységre.</li>
+</ul>
+<p>Ezt indulás előtt meg kell tudni.</p>
+<h3 id="s8-8--hibaforrasok">Hibaforrások</h3>
+<ul>
+<li>levegőbuborék a jeladó alatt;</li>
+<li>nagy sebesség;</li>
+<li>erős dőlés;</li>
+<li>növényzet;</li>
+<li>puha iszap;</li>
+<li>másik szonár interferenciája;</li>
+<li>rossz frekvencia vagy beállítás;</li>
+<li>a kijelzés késése.</li>
+</ul>
+<p>A hagyományos mélységmérő lefelé néz. Egy előtted lévő függőleges sziklafalat csak akkor lát, amikor már fölötte vagy. (Az előre néző szonárok kivételek, de ezek sem helyettesítik a térképet és a figyelést.)</p>
+<h3 id="s8-8--trend">Trend</h3>
+<p>A skipper ne csak a számot nézze, hanem a változás sebességét:</p>
+<ul>
+<li>20 → 15 → 10 m lassan: fokozatos sekélyedés;</li>
+<li>20 → 8 → 3 m néhány másodperc alatt: azonnali lassítás és irányellenőrzés.</li>
+</ul>
+<hr />
+<h2 id="s8-9">8.9 IALA tengeri jelzőrendszer<button class="bm-btn" type="button" data-sec="s8-9" aria-pressed="false" aria-label="Könyvjelző: 8.9 IALA tengeri jelzőrendszer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az IALA Maritime Buoyage System a világ nagy részén egységes elveket használ, de két laterális régió létezik: A és B. A kardinális és egyéb fő jelek mindkét régióban azonosak. Az IALA hivatalos R1001 ajánlása foglalja össze a rendszert. (<a href="https://www.iala.int/product/r1001/" target="_blank" rel="noopener noreferrer">IALA R1001 – Maritime Buoyage System</a>)</p>
+<blockquote>
+<p><strong>Ez a rész nem teljes vizuális tananyag.</strong> A jeleket színes ábrán – alak, szín, topmark és fényritmus együtt –, valamint a térképi jelképeikkel kell megtanulni. Használd az IALA R1001 színes jelképtábláit, vagy a hivatalos térképjel-katalógust (például a brit Admiralty <em>Symbols and Abbreviations</em> – NP 5011, illetve az amerikai <em>Chart No. 1</em>). Éjszakai felismeréshez a fényritmusokat is gyakorolni kell.</p>
+</blockquote>
+<h3 id="s8-9--iala-a-regio">IALA A régió</h3>
+<p>Európa és a világ nagy része:</p>
+<ul>
+<li>kikötőbe vagy a jelzett főirányba haladva bal oldalon piros;</li>
+<li>jobb oldalon zöld.</li>
+</ul>
+<h3 id="s8-9--iala-b-regio">IALA B régió</h3>
+<p>Többek között Amerika és egyes ázsiai területek:</p>
+<ul>
+<li>befelé haladva bal oldalon zöld;</li>
+<li>jobb oldalon piros.</li>
+</ul>
+<p>A „red right returning” csak B régióra használható emlékeztető. Európában hibás lenne.</p>
+<hr />
+<h2 id="s8-10">8.10 Laterális jelek<button class="bm-btn" type="button" data-sec="s8-10" aria-pressed="false" aria-label="Könyvjelző: 8.10 Laterális jelek"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A hajóút bal és jobb oldalát jelölik a meghatározott bójázási irányhoz képest.</p>
+<p><a class="fig-link" href="figures/fig_08_lateralis.png" target="_blank" rel="noopener"><img class="fig" src="figures/fig_08_lateralis.png" alt="Ábra 8.1 – IALA A laterális jelek" loading="lazy" decoding="async"></a></p>
+<p><em>8.1. ábra – IALA A régió laterális jelei, módosított laterális jelek és a bójázási irány (IALA R1001 alapján).</em></p>
+<h3 id="s8-10--iala-a-bal-oldali-jel">IALA A – bal oldali jel</h3>
+<ul>
+<li>szín: piros;</li>
+<li>forma: hengeres (can), illetve oszlop vagy rúd;</li>
+<li>topmark: piros henger, ha van;</li>
+<li>fény: piros, bármely ritmus, kivéve az összetett csoportos villogást – Fl(2+1) –, amely a módosított laterális jelé.</li>
+</ul>
+<h3 id="s8-10--iala-a-jobb-oldali-jel">IALA A – jobb oldali jel</h3>
+<ul>
+<li>szín: zöld;</li>
+<li>forma: kúpos (conical), illetve oszlop vagy rúd;</li>
+<li>topmark: zöld kúp csúccsal felfelé, ha van;</li>
+<li>fény: zöld, bármely ritmus, kivéve az összetett csoportos villogást – Fl(2+1).</li>
+</ul>
+<h3 id="s8-10--bojazasi-irany">Bójázási irány</h3>
+<p>Általában:</p>
+<ul>
+<li>tenger felől kikötő felé;</li>
+<li>folyón felfelé;</li>
+<li>az illetékes hatóság által meghatározott főirány.</li>
+</ul>
+<p>Nem szabad pusztán a saját haladási irányból eldönteni, melyik a bal és jobb jel. A térkép és helyi irány az alap.</p>
+<h3 id="s8-10--preferred-channel-mark">Preferred channel mark</h3>
+<p>Elágazásnál a fő csatornát módosított laterális jel mutathatja, ellentétes színű széles vízszintes sávval és összetett csoportos villogással – Fl(2+1). A jel értelmezése régió- és irányfüggő; a térkép szerinti csatornát kell követni.</p>
+<hr />
+<h2 id="s8-11">8.11 Kardinális jelek<button class="bm-btn" type="button" data-sec="s8-11" aria-pressed="false" aria-label="Könyvjelző: 8.11 Kardinális jelek"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A kardinális jel azt mutatja meg, melyik égtáj felől van biztonságos víz a jelhez képest.</p>
+<p><a class="fig-link" href="figures/fig_08_kardinalis.png" target="_blank" rel="noopener"><img class="fig" src="figures/fig_08_kardinalis.png" alt="Ábra 8.2 – kardinális jelek" loading="lazy" decoding="async"></a></p>
+<p><em>8.2. ábra – Kardinális jelek a veszély körül: színek, csúcsjelek és fényritmusok (IALA R1001 alapján).</em></p>
+<h3 id="s8-11--eszaki-kardinalis">Északi kardinális</h3>
+<ul>
+<li>biztonságos víz északra;</li>
+<li>szín: fekete felül, sárga alul;</li>
+<li>topmark: két fekete kúp, mindkettő felfelé;</li>
+<li>fény: folyamatos gyors vagy nagyon gyors fehér villogás.</li>
+</ul>
+<h3 id="s8-11--keleti-kardinalis">Keleti kardinális</h3>
+<ul>
+<li>biztonságos víz keletre;</li>
+<li>szín: fekete–sárga–fekete;</li>
+<li>topmark: kúpok talppal egymás felé;</li>
+<li>fény: 3 gyors vagy nagyon gyors villanás csoportban.</li>
+</ul>
+<h3 id="s8-11--deli-kardinalis">Déli kardinális</h3>
+<ul>
+<li>biztonságos víz délre;</li>
+<li>szín: sárga felül, fekete alul;</li>
+<li>topmark: két kúp lefelé;</li>
+<li>fény: 6 gyors vagy nagyon gyors villanás, majd egy hosszú.</li>
+</ul>
+<h3 id="s8-11--nyugati-kardinalis">Nyugati kardinális</h3>
+<ul>
+<li>biztonságos víz nyugatra;</li>
+<li>szín: sárga–fekete–sárga;</li>
+<li>topmark: kúpok csúccsal egymás felé;</li>
+<li>fény: 9 gyors vagy nagyon gyors villanás.</li>
+</ul>
+<h3 id="s8-11--oralapos-emlekezteto">Óralapos emlékeztető</h3>
+<ul>
+<li>kelet = 3 óra → 3 villanás;</li>
+<li>dél = 6 óra → 6 + hosszú;</li>
+<li>nyugat = 9 óra → 9;</li>
+<li>észak = folyamatos.</li>
+</ul>
+<p>A déli hosszú villanás megakadályozza, hogy a 6-ot összekeverd egy másik csoporttal.</p>
+<hr />
+<h2 id="s8-12">8.12 Egyéb IALA jelek<button class="bm-btn" type="button" data-sec="s8-12" aria-pressed="false" aria-label="Könyvjelző: 8.12 Egyéb IALA jelek"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-12--isolated-danger-mark">Isolated danger mark</h3>
+<p>Kis kiterjedésű veszély, körülötte hajózható vízzel.</p>
+<ul>
+<li>fekete, egy vagy több piros vízszintes sávval;</li>
+<li>két fekete gömb topmark;</li>
+<li>fehér fény, kétvillanásos csoport: Fl(2).</li>
+</ul>
+<p>A jel mellett nem automatikusan biztonságos bármelyik oldalon. A térképi mélységet és hajóméretet ellenőrizni kell.</p>
+<h3 id="s8-12--safe-water-mark">Safe water mark</h3>
+<p>Körülötte hajózható víz, gyakran hajóút közepe vagy megközelítés.</p>
+<ul>
+<li>piros-fehér függőleges csíkok;</li>
+<li>egy piros gömb topmark;</li>
+<li>fehér fény, például izofázisú, occulting, hosszú villanás vagy Morse A.</li>
+</ul>
+<p>Nem jelenti azt, hogy a jel és a part között mindenhol biztonságos.</p>
+<h3 id="s8-12--special-mark">Special mark</h3>
+<p>Különleges terület vagy objektum:</p>
+<ul>
+<li>sárga;</li>
+<li>X alakú topmark;</li>
+<li>sárga fény.</li>
+</ul>
+<p>Jelölhet:</p>
+<ul>
+<li>fürdőzónát;</li>
+<li>kábelt;</li>
+<li>csővezetéket;</li>
+<li>munkaterületet;</li>
+<li>adatbóját;</li>
+<li>katonai területet.</li>
+</ul>
+<p>A jelentését a térkép és helyi közlemény adja meg.</p>
+<h3 id="s8-12--emergency-wreck-marking-buoy">Emergency wreck marking buoy</h3>
+<p>Új roncs ideiglenes jelölésére használható:</p>
+<ul>
+<li>kék-sárga függőleges csíkok;</li>
+<li>váltakozó kék és sárga fény;</li>
+<li>topmarkja – ha van – egyetlen, álló (függőleges helyzetű, „+” alakú) sárga kereszt.</li>
+</ul>
+<p>Új roncsnál a térkép még nem feltétlenül frissült, ezért a Notice to Mariners és rádiós navigációs figyelmeztetés fontos.</p>
+<p><a class="fig-link" href="figures/fig_08_egyeb_jelek.png" target="_blank" rel="noopener"><img class="fig" src="figures/fig_08_egyeb_jelek.png" alt="Ábra 8.3 – egyéb IALA jelek" loading="lazy" decoding="async"></a></p>
+<p><em>8.3. ábra – Különálló veszély, biztonságos víz, különleges jel és az új roncs ideiglenes jele (IALA R1001 alapján).</em></p>
+<hr />
+<h2 id="s8-13">8.13 Fények és karakterisztikák<button class="bm-btn" type="button" data-sec="s8-13" aria-pressed="false" aria-label="Könyvjelző: 8.13 Fények és karakterisztikák"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A fény leírása tartalmazhatja:</p>
+<ul>
+<li>színt;</li>
+<li>ritmust;</li>
+<li>periódust;</li>
+<li>fény magasságát;</li>
+<li>névleges látótávolságot;</li>
+<li>szektort.</li>
+</ul>
+<p>Példa:</p>
+<pre tabindex="0"><code class="lang-text">Fl(3) W 10s 15m 12M
+</code></pre>
+<p>Jelentése általában:</p>
+<ul>
+<li>háromvillanásos csoport (Fl(3)), fehér (W);</li>
+<li>tíz másodperces periódus;</li>
+<li>15 m fókuszmagasság;</li>
+<li>12 NM névleges hatótáv.</li>
+</ul>
+<p>A tényleges láthatóság függ:</p>
+<ul>
+<li>meteorológiai látástól;</li>
+<li>szemmagasságtól;</li>
+<li>földgörbülettől;</li>
+<li>háttérfényektől;</li>
+<li>hullámoktól;</li>
+<li>fény működőképességétől.</li>
+</ul>
+<h3 id="s8-13--sector-light">Sector light</h3>
+<p>Különböző irányokból eltérő színű fényt mutat.</p>
+<p>Gyakori értelmezés:</p>
+<ul>
+<li>fehér szektor: tervezett biztonságos megközelítési sáv;</li>
+<li>piros vagy zöld: az egyik oldalon veszély.</li>
+</ul>
+<p>A színeket csak a konkrét térkép alapján szabad használni. Nem univerzális, hogy minden fehér szektor teljesen akadálymentes minden hajónak.</p>
+<hr />
+<h2 id="s8-14">8.14 Leading line és transit<button class="bm-btn" type="button" data-sec="s8-14" aria-pressed="false" aria-label="Könyvjelző: 8.14 Leading line és transit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Két egymás mögötti jel vagy természetes pont egy vonalban tartása pontos irányt ad. Az alábbi szabályok arra az esetre szólnak, amikor <strong>a jelek felé nézel</strong> (a hajó a jelek felé halad, a jelek előtted vannak):</p>
+<pre tabindex="0"><code class="lang-text">      hátsó jel
+          |
+      első jel
+          |
+        hajó   (a jelek felé nézve)
+</code></pre>
+<p>Ha a hátsó jel <strong>jobbra</strong> mozdul az elsőhöz képest, a hajó a vezetővonaltól <strong>jobbra</strong> sodródott, tehát <strong>balra</strong> kell korrigálni. Ha a hátsó jel balra mozdul, a hajó balra van, és jobbra kell korrigálni.</p>
+<p>A geometria oka egyszerű: a hátsó jel távolabb van, ezért a vonalról letérve kisebb szögben mozdul el, mint a közelebbi. Röviden megjegyezhető szabály – a jelek felé nézve:</p>
+<blockquote>
+<p><strong>A korrekció iránya az, amerre az első (közelebbi) jel elmozdult.</strong></p>
+</blockquote>
+<p>Ha a vezetővonalat <strong>hátrafelé</strong>, a far felől figyeled (a jelek mögötted vannak, tőlük távolodsz), a bal–jobb megfordul. Ilyenkor a legbiztosabb, ha hátrafordulsz, a jelek felé nézel, és a fenti szabállyal kapott irányt a hajó haladási irányához képest megfordítod – vagy ha lehet, ellenőrizd a korrekció hatását a jelek viselkedésén, mielőtt erőteljesen kormányoznál.</p>
+<p>Ez a vezetővonal legfontosabb gyakorlati előnye: GPS nélkül, pillanatok alatt megmondja nemcsak azt, hogy letértél, hanem azt is, merre kell visszamenni.</p>
+<p>Előny:</p>
+<ul>
+<li>nem függ GPS-től;</li>
+<li>jól mutatja a keresztirányú eltérést;</li>
+<li>kikötőbejáratban pontos.</li>
+</ul>
+<p>Korlát:</p>
+<ul>
+<li>háttérfényben nehéz felismerni;</li>
+<li>a jelek takarásba kerülhetnek;</li>
+<li>csak az adott vonalon adnak biztonságot;</li>
+<li>vízállás és ideiglenes munkák módosíthatják a helyzetet.</li>
+</ul>
+<p>A transit két tetszőleges, térképen azonosítható pont egyvonalba kerülése is lehet, például templomtorony és hegycsúcs.</p>
+<hr />
+<h2 id="s8-15">8.15 GPS és GNSS<button class="bm-btn" type="button" data-sec="s8-15" aria-pressed="false" aria-label="Könyvjelző: 8.15 GPS és GNSS"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A GPS a globális műholdas navigációs rendszerek egyike. A készülék több műhold jeléből számít pozíciót és időt.</p>
+<p>Más GNSS rendszerek is lehetnek:</p>
+<ul>
+<li>Galileo;</li>
+<li>GLONASS;</li>
+<li>BeiDou;</li>
+<li>regionális kiegészítések.</li>
+</ul>
+<h3 id="s8-15--mit-ad-jol">Mit ad jól?</h3>
+<ul>
+<li>pozíció;</li>
+<li>COG;</li>
+<li>SOG;</li>
+<li>idő;</li>
+<li>waypoint-távolság;</li>
+<li>track.</li>
+</ul>
+<h3 id="s8-15--mit-nem-garantal">Mit nem garantál?</h3>
+<ul>
+<li>hogy a térkép helyes és friss;</li>
+<li>hogy a hajó és veszély közötti víz hajózható;</li>
+<li>hogy a pozícióhibát észreveszed;</li>
+<li>hogy az antenna vagy készülék jól működik;</li>
+<li>hogy a COG azonos az orriránnyal – kis sebességnél az eltérés gyakran nagy, de áramlatban és oldalszélben nagy sebességnél is fennállhat;</li>
+<li>hogy a kijelző méretaránya megfelelő.</li>
+</ul>
+<h3 id="s8-15--hibaforrasok">Hibaforrások</h3>
+<ul>
+<li>antennaárnyékolás;</li>
+<li>többúthatás sziklák vagy épületek közelében;</li>
+<li>rossz vételi geometria;</li>
+<li>interferencia vagy jamming;</li>
+<li>spoofing;</li>
+<li>készülék- vagy szoftverhiba;</li>
+<li>helytelen datum vagy térképréteg;</li>
+<li>hibás GPS-antenna pozíció a hajón.</li>
+</ul>
+<p>A pozíciót rendszeresen vizuális, mélységi és alternatív elektronikus adattal kell ellenőrizni.</p>
+<hr />
+<h2 id="s8-16">8.16 Chartplotter fogalmak<button class="bm-btn" type="button" data-sec="s8-16" aria-pressed="false" aria-label="Könyvjelző: 8.16 Chartplotter fogalmak"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-16--waypoint">Waypoint</h3>
+<p>Egy tárolt földrajzi pont.</p>
+<p>Ne helyezz waypointot:</p>
+<ul>
+<li>közvetlenül bójára;</li>
+<li>sziklára;</li>
+<li>hajóút szélére;</li>
+<li>kikötőfal végére;</li>
+<li>olyan helyre, ahol a GPS-hiba veszélyt jelent.</li>
+</ul>
+<p>A waypoint a biztonságos víz közepén legyen, megfelelő tartalékkal.</p>
+<h3 id="s8-16--route">Route</h3>
+<p>Waypointokból álló tervezett útvonal.</p>
+<p>A route szakaszai nem feltétlenül követik a biztonságos csatornát, ha az automatikus útvonaltervező rossz hajóadatot vagy hiányos térképet használ.</p>
+<h3 id="s8-16--xte-cross-track-error">XTE – cross-track error</h3>
+<p>A tervezett szakasztól mért oldalirányú eltérés.</p>
+<p>A túl szűk XTE-riasztás állandóan jelez, ezért kikapcsolják. A túl nagy nem véd. Az értéket a csatorna szélességéhez és helyzetbizonytalansághoz kell igazítani.</p>
+<h3 id="s8-16--eta">ETA</h3>
+<p>Várható érkezési idő, amely gyakran a pillanatnyi SOG-ból számol. Szél-, hullám- és sebességváltozásnál gyorsan pontatlanná válhat.</p>
+<h3 id="s8-16--bearing-to-waypoint">Bearing to waypoint</h3>
+<p>A waypoint iránya a jelenlegi pozícióból. Nem azonos a kívánt orriránnyal áramlatban vagy oldalszélben.</p>
+<hr />
+<h2 id="s8-17">8.17 Overzoom és underzoom<button class="bm-btn" type="button" data-sec="s8-17" aria-pressed="false" aria-label="Könyvjelző: 8.17 Overzoom és underzoom"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-17--overzoom">Overzoom</h3>
+<p>A kijelzőt a térkép natív méretarányán túl nagyítod.</p>
+<p>Veszély:</p>
+<ul>
+<li>a vonalak vastagok és pontosnak tűnnek;</li>
+<li>új részlet nem jelenik meg;</li>
+<li>a pozícióikon nagyobb pontosságot sugall, mint a felmérés;</li>
+<li>veszélyes objektum kimaradhat.</li>
+</ul>
+<h3 id="s8-17--underzoom">Underzoom</h3>
+<p>Túl kicsi nagyításnál:</p>
+<ul>
+<li>bóják és sziklák elrejtődnek;</li>
+<li>részletes ENC cella nem töltődik be;</li>
+<li>a veszélyek összevonódnak;</li>
+<li>a route látszólag tiszta vízen fut.</li>
+</ul>
+<p>Navigáció közben legalább két nézet hasznos:</p>
+<ul>
+<li>áttekintő;</li>
+<li>helyi, részletes.</li>
+</ul>
+<hr />
+<h2 id="s8-18">8.18 Telefon és tablet<button class="bm-btn" type="button" data-sec="s8-18" aria-pressed="false" aria-label="Könyvjelző: 8.18 Telefon és tablet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Előnyök:</p>
+<ul>
+<li>olcsó;</li>
+<li>jó tartalék;</li>
+<li>könnyen frissíthető;</li>
+<li>telefonban jellemzően beépített GNSS – tabletnél nem mindig: sok csak Wi-Fi-s változatban nincs GNSS-vevő, ezért típusonként ellenőrizni kell;</li>
+<li>több alkalmazás.</li>
+</ul>
+<p>Korlátok:</p>
+<ul>
+<li>túlmelegedés napsütésben;</li>
+<li>lemerülés;</li>
+<li>víz és só;</li>
+<li>nedves érintőképernyő;</li>
+<li>gyenge fényerő;</li>
+<li>mobiladat hiánya;</li>
+<li>alkalmazás összeomlása;</li>
+<li>háttérben leálló helymeghatározás;</li>
+<li>nem hivatalos vagy lejárt chart-előfizetés;</li>
+<li>tartó vagy töltőkábel hibája.</li>
+</ul>
+<p>A telefon legyen:</p>
+<ul>
+<li>vízálló tokban;</li>
+<li>rögzítve;</li>
+<li>offline charttal;</li>
+<li>feltöltve;</li>
+<li>tartalék táppal;</li>
+<li>de ne az egyetlen navigációs és kommunikációs eszköz.</li>
+</ul>
+<p>A telefon elvesztésekor ne egyszerre vesszen el a térkép, kommunikáció, fényképes hajódokumentáció és fizetési eszköz.</p>
+<hr />
+<h2 id="s8-19">8.19 Dead reckoning – DR<button class="bm-btn" type="button" data-sec="s8-19" aria-pressed="false" aria-label="Könyvjelző: 8.19 Dead reckoning – DR"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A dead reckoning egy ismert pozícióból a kormányzott irány és a vízhez viszonyított sebesség alapján becsüli a helyet.</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mord mathnormal">t</span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span></span> a megtett távolság;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> a sebesség;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span> az idő.</li>
+</ul>
+<p>Példa:</p>
+<p>12 csomóval 20 perc:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">12</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">60</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">4</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>A DR alapvetően nem tartalmazza a szél és áramlat hatását.</p>
+<h3 id="s8-19--estimated-position-ep">Estimated position – EP</h3>
+<p>A DR pozíció korrigálva:</p>
+<ul>
+<li>áramlással;</li>
+<li>leewayjel;</li>
+<li>ismert manőverrel;</li>
+<li>megfigyelésekkel.</li>
+</ul>
+<p>A DR kis motorcsónakon is fontos, mert elektronikai hiba esetén megmutatja:</p>
+<ul>
+<li>mikor hol kellett lenned;</li>
+<li>melyik irányban van biztonságos víz;</li>
+<li>mennyi idő telt el az utolsó biztos pozíció óta.</li>
+</ul>
+<hr />
+<h2 id="s8-20">8.20 Pozíciómeghatározás vizuálisan<button class="bm-btn" type="button" data-sec="s8-20" aria-pressed="false" aria-label="Könyvjelző: 8.20 Pozíciómeghatározás vizuálisan"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-20--egy-iranymeres">Egy iránymérés</h3>
+<p>Egy ismert pont iránya egy helyzetvonalat ad. A hajó valahol ezen a vonalon van.</p>
+<h3 id="s8-20--ket-iranymeres">Két iránymérés</h3>
+<p>Két ismert pont közel egyidejű iránya metszéspontot ad.</p>
+<p>A jó metszési szög rendszerint nem túl kicsi és nem közel 180°. Közel 90° kedvező.</p>
+<h3 id="s8-20--harom-iranymeres">Három iránymérés</h3>
+<p>A három vonal gyakran kis háromszöget képez a mérési hibák miatt. A tényleges pozíciót a hibák és veszélyek iránya alapján kell értékelni, nem automatikusan a közepére tenni.</p>
+<h3 id="s8-20--bearing-change">Bearing change</h3>
+<p>Egy tárgy iránya:</p>
+<ul>
+<li>gyorsan változik → valószínűleg elhaladsz mellette;</li>
+<li>közel állandó, miközben közeledik → ütközési kockázat lehet.</li>
+</ul>
+<p>Ez a 9. fejezetben (COLREG) részletesebb szerepet kap.</p>
+<hr />
+<h2 id="s8-21">8.21 Pilotage<button class="bm-btn" type="button" data-sec="s8-21" aria-pressed="false" aria-label="Könyvjelző: 8.21 Pilotage"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Pilotage a partközeli, vizuális és részletes navigáció:</p>
+<ul>
+<li>kikötőbejárat;</li>
+<li>bójázott csatorna;</li>
+<li>sziklás öböl;</li>
+<li>szigetköz;</li>
+<li>sekély part.</li>
+</ul>
+<h3 id="s8-21--pilotage-terv">Pilotage terv</h3>
+<p>Előre rögzíti:</p>
+<ul>
+<li>belépési pont;</li>
+<li>irányok;</li>
+<li>bóják sorrendje;</li>
+<li>minimum mélység;</li>
+<li>vezetővonal;</li>
+<li>fordulási pont;</li>
+<li>veszélyek;</li>
+<li>megszakítási pont;</li>
+<li>alternatív kijárat.</li>
+</ul>
+<p>A terv legyen röviden elmondható:</p>
+<blockquote>
+<p>„A piros laterális jel után 040°-ra fordulunk, a fehér templomtorony és a bal oldali mólófény egyvonalában marad, 4 méternél kisebb mélységnél megszakítjuk.”</p>
+</blockquote>
+<p>Ha a terv csak egy telefonképernyőn látható lila vonal, nem elég robusztus.</p>
+<hr />
+<h2 id="s8-22">8.22 Route tervezése<button class="bm-btn" type="button" data-sec="s8-22" aria-pressed="false" aria-label="Könyvjelző: 8.22 Route tervezése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-22--1-appraisal">1. Appraisal</h3>
+<p>Gyűjtsd össze:</p>
+<ul>
+<li>hivatalos chart;</li>
+<li>időjárás és hullám;</li>
+<li>áramlat és árapály;</li>
+<li>helyi korlátozás;</li>
+<li>hajó merülése és magassága;</li>
+<li>üzemanyag;</li>
+<li>veszélyek;</li>
+<li>menedékhelyek.</li>
+</ul>
+<h3 id="s8-22--2-biztonsagi-folyoso">2. Biztonsági folyosó</h3>
+<p>Ne csak vékony vonalat tervezz. Gondolkodj folyosóban:</p>
+<ul>
+<li>mennyi XTE fér el;</li>
+<li>mi van a vonal mindkét oldalán;</li>
+<li>hová sodor motorhiba esetén;</li>
+<li>van-e lee shore;</li>
+<li>mekkora a GPS- és chartbizonytalanság.</li>
+</ul>
+<h3 id="s8-22--3-waypoint-elhelyezes">3. Waypoint elhelyezés</h3>
+<p>A waypoint:</p>
+<ul>
+<li>biztonságos vízben;</li>
+<li>a forduló előtt megfelelő távolságban;</li>
+<li>ne közvetlenül veszélyen;</li>
+<li>ne kényszerítsen késői éles fordulóra;</li>
+<li>vegye figyelembe a hajó fordulósugarát.</li>
+</ul>
+<h3 id="s8-22--4-no-go-teruletek">4. No-go területek</h3>
+<p>Állíts be:</p>
+<ul>
+<li>sekélyvíz-riasztást;</li>
+<li>safety contourt;</li>
+<li>XTE-t;</li>
+<li>tiltott területet;</li>
+<li>minimum mélységet.</li>
+</ul>
+<h3 id="s8-22--5-alternativak">5. Alternatívák</h3>
+<p>Minden kitett szakaszhoz legyen:</p>
+<ul>
+<li>visszafordulási pont;</li>
+<li>közeli öböl;</li>
+<li>másik kikötő;</li>
+<li>időjárási megszakítás.</li>
+</ul>
+<hr />
+<h2 id="s8-23">8.23 Navigáció menet közben<button class="bm-btn" type="button" data-sec="s8-23" aria-pressed="false" aria-label="Könyvjelző: 8.23 Navigáció menet közben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Rendszeres ciklus:</p>
+<ol>
+<li><strong>Look out:</strong> hajók, bóják, part, időjárás.</li>
+<li><strong>Position:</strong> hol vagyok több forrás szerint?</li>
+<li><strong>Track:</strong> COG és XTE megfelelő?</li>
+<li><strong>Depth:</strong> egyezik a charttal?</li>
+<li><strong>Time:</strong> ETA és nappali tartalék?</li>
+<li><strong>Systems:</strong> GPS, iránytű, motor, üzemanyag?</li>
+<li><strong>Next:</strong> mi a következő veszély és döntési pont?</li>
+</ol>
+<p>A navigációt nem szabad hosszú ideig a kijelzőre lehajtott fejjel végezni. Kis gyors hajón néhány másodperc alatt nagy távolságot teszel meg.</p>
+<p>20 csomónál:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">20</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">kn</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">10</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">3</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m/s</span></span></span></span></span></span></div>
+<p>Tíz másodperc alatt több mint 100 métert haladsz.</p>
+<hr />
+<h2 id="s8-24">8.24 AIS<button class="bm-btn" type="button" data-sec="s8-24" aria-pressed="false" aria-label="Könyvjelző: 8.24 AIS"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az AIS képes más, megfelelően felszerelt hajóktól adatot fogadni:</p>
+<ul>
+<li>azonosító;</li>
+<li>pozíció;</li>
+<li>COG;</li>
+<li>SOG;</li>
+<li>hajótípus;</li>
+<li>navigációs státusz.</li>
+</ul>
+<p>A <strong>CPA/TCPA</strong> (legkisebb megközelítési távolság és annak időpontja) nem a másik hajótól fogadott adat: a saját AIS-készülék vagy plotter <strong>számítja ki</strong> a fogadott pozícióból, COG-ból és SOG-ból, valamint a saját hajó GNSS-adataiból. Ha bármelyik bemenet hibás vagy késleltetett, a CPA/TCPA is hibás.</p>
+<p>Az IMO leírása szerint az AIS automatikusan cserél hajóazonosítási, pozíciós és mozgási adatokat a megfelelő állomásokkal. (<a href="https://www.imo.org/en/OurWork/Safety/Pages/AIS.aspx" target="_blank" rel="noopener noreferrer">IMO – AIS transponders</a>)</p>
+<h3 id="s8-24--korlatok">Korlátok</h3>
+<ul>
+<li>nem minden hajó visel AIS-t;</li>
+<li>a legtöbb kis csónak, kajak és úszó nem látszik; bója csak akkor, ha AIS-navigációs jelzéssel (AIS AtoN) van ellátva;</li>
+<li>adat lehet hibás vagy késleltetett;</li>
+<li>navigációs státusz kézzel rosszul beállított;</li>
+<li>antennaárnyék és rádióinterferencia;</li>
+<li>internetes AIS nem valós idejű és nem hajózási eszköz;</li>
+<li>AIS nem helyettesíti a látást, hallást és radart.</li>
+</ul>
+<p>A CPA/TCPA számítás egyenes, állandó mozgást feltételez. Kikötőben vagy manőverező hajón gyorsan értelmét vesztheti.</p>
+<hr />
+<h2 id="s8-25">8.25 Térképfrissítés és navigációs figyelmeztetés<button class="bm-btn" type="button" data-sec="s8-25" aria-pressed="false" aria-label="Könyvjelző: 8.25 Térképfrissítés és navigációs figyelmeztetés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tengerfenék, bója és korlátozás változhat:</p>
+<ul>
+<li>új roncs;</li>
+<li>bója elmozdul vagy kialszik;</li>
+<li>kotrás;</li>
+<li>ideiglenes tiltás;</li>
+<li>halfarm;</li>
+<li>építési terület;</li>
+<li>kábelmunka.</li>
+</ul>
+<p>Források:</p>
+<ul>
+<li>Notice to Mariners;</li>
+<li>Local Notice to Mariners;</li>
+<li>NAVTEX vagy rádiós navigációs figyelmeztetés;</li>
+<li>kikötői közlemény;</li>
+<li>hivatalos chart update.</li>
+</ul>
+<p>A NOAA például külön kritikus frissítésként kezeli az új sziklákat, roncsokat, sekélyeket és navigációs jelek változását. (<a href="https://www.nauticalcharts.noaa.gov/charts/chart-updates.html" target="_blank" rel="noopener noreferrer">NOAA – Chart Updates</a>)</p>
+<p>A közösségi térképes megjegyzés hasznos kiegészítés lehet, de nem írja felül a hivatalos adatot és a helyszíni megfigyelést.</p>
+<hr />
+<h2 id="s8-26">8.26 Elektronikai hiba terv<button class="bm-btn" type="button" data-sec="s8-26" aria-pressed="false" aria-label="Könyvjelző: 8.26 Elektronikai hiba terv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Ha a plotter elsötétül:</p>
+<ul>
+<li>tudod-e az utolsó biztos pozíciót;</li>
+<li>tudod-e a következő biztonságos irányt;</li>
+<li>van-e iránytű;</li>
+<li>van-e papírtérkép vagy offline tartalék;</li>
+<li>ismered-e a part fő vizuális pontjait;</li>
+<li>van-e töltött kézi GPS vagy telefon;</li>
+<li>meg tudod-e állítani a hajót biztonságos vízen.</li>
+</ul>
+<p>A jó terv szerint az elektronikai hiba kellemetlenség, nem azonnali elveszettség.</p>
+<hr />
+<h2 id="s8-27">8.27 Gyakori hibák<button class="bm-btn" type="button" data-sec="s8-27" aria-pressed="false" aria-label="Könyvjelző: 8.27 Gyakori hibák"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-27--a-lila-vonal-kovetese-ellenorzes-nelkul">A lila vonal követése ellenőrzés nélkül</h3>
+<p>A route átvezethet sekélyen, szárazföldön vagy tiltott területen, ha az automatikus tervező hibás adatot kapott.</p>
+<h3 id="s8-27--cog-es-heading-osszekeverese">COG és heading összekeverése</h3>
+<p>Áramlatban a hajó orra és pályája eltér. A bóját eltalálhatod úgy is, hogy az orr „jó irányba” mutat.</p>
+<h3 id="s8-27--tulzoomolas">Túlzoomolás</h3>
+<p>A kijelző centiméteres pontosságot sugall egy több tíz méteres felmérési bizonytalanságú területen.</p>
+<h3 id="s8-27--a-boja-tevedhetetlennek-tekintese">A bója tévedhetetlennek tekintése</h3>
+<p>A bója elsodródhat, kialudhat vagy hiányozhat. A chart, mélység és környezet együtt számít.</p>
+<h3 id="s8-27--a-melysegmero-kesoi-hasznalata">A mélységmérő késői használata</h3>
+<p>Csak akkor nézik, amikor már sekély. A trendet korábban kell figyelni.</p>
+<h3 id="s8-27--telefon-mint-egyetlen-rendszer">Telefon mint egyetlen rendszer</h3>
+<p>A telefon túlmelegszik, lemerül vagy vízbe esik, és egyszerre eltűnik a térkép és a segélyhívás.</p>
+<h3 id="s8-27--waypoint-kozvetlenul-a-bojan">Waypoint közvetlenül a bóján</h3>
+<p>A hajó automatikusan a fizikai akadály felé vezet.</p>
+<hr />
+<h2 id="s8-28">8.28 Idegen chartplotter üzembe helyezése<button class="bm-btn" type="button" data-sec="s8-28" aria-pressed="false" aria-label="Könyvjelző: 8.28 Idegen chartplotter üzembe helyezése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A <a class="xref" href="ch08.html#s8-16">8.16</a> a chartplotter fogalmait tárgyalja. Ez a szakasz arról szól, mit csinálj konkrétan az első tíz percben, amikor idegen hajón, ismeretlen készülék előtt ülsz le.</p>
+<blockquote>
+<p><strong>Az ismeretlen plotter alapértelmezett beállításai az előző használóé, nem a tiéd. Amíg ezt nem ellenőrizted, a képernyőn látott számok nem jelentenek semmit.</strong></p>
+</blockquote>
+<h3 id="s8-28--1-mertekegysegek-ez-az-elso-minden-mas-elott">1. Mértékegységek – ez az első, minden más előtt</h3>
+<p>A leggyakoribb és legdrágább félreértés a <strong>mélység mértékegysége</strong>. Ha a készülék lábban (feet) mutat, és te méterként olvasod, akkor a „12” valójában 3,7 méter – a „6” pedig alig 1,8 méter. Ez közvetlen zátonyra futási kockázat.</p>
+<p>Ellenőrizd a beállítások menüben, még a kikötőben:</p>
+<ul>
+<li><strong>mélység</strong>: méter vagy láb (m / ft);</li>
+<li><strong>távolság</strong>: tengeri mérföld, kilométer vagy szárazföldi mérföld;</li>
+<li><strong>sebesség</strong>: csomó (kn), km/h vagy mph;</li>
+<li><strong>hőmérséklet</strong>: Celsius vagy Fahrenheit;</li>
+<li><strong>irány</strong>: valódi (True) vagy mágneses (Magnetic) – ez határozza meg, hogy a plotter iránya összevethető-e a hajó iránytűjével (<a class="xref" href="ch08.html#s8-3">8.3</a>);</li>
+<li><strong>pozícióformátum</strong>: fok–perc–tizedperc, fok–perc–másodperc vagy tizedes fok – rádiózásnál ez számít.</li>
+</ul>
+<p>A mélységnél még egy külön kérdés van: <strong>mihez képest mér a kijelzés?</strong> A jeladó alatti mélységhez, a vízvonalhoz vagy a hajtómű legmélyebb pontjához?</p>
+<h3 id="s8-28--2-sonar-offset-ellenorzese-a-valosagban">2. Sonar offset ellenőrzése a valóságban</h3>
+<p>A menüben beírt offset értéket nem szabad elhinni. Ellenőrizni kell.</p>
+<ol>
+<li>állítsd meg a hajót olyan helyen, ahol biztonságos, és a fenék sima;</li>
+<li>mérd meg a tényleges mélységet fizikailag – jelölt mérőrúddal, vagy egy horgonykötélre kötött súllyal, amin méterenként jelölés van;</li>
+<li>olvasd le, mit mutat a plotter ugyanabban a pillanatban;</li>
+<li>a különbség az offset – jegyezd fel, hogy a készülék <strong>többet vagy kevesebbet</strong> mutat a valós vízmélységnél, és hogy a mérés melyik felületre vonatkozik (vízfelszín, jeladó vagy a hajó legmélyebb pontja);</li>
+<li>ha a referencia vagy a különbség nem tisztázható, <strong>ne számolj UKC-t a kijelzett értékből</strong>.</li>
+</ol>
+<p>Miért nem elég a „merülés levonása”? Mert ha a menüben ismeretlen, <strong>pozitív</strong> offset van (a készülék a vízfelszínhez vagy annál is mélyebbre korrigál), a kijelzés már eleve többet mutat, mint a jeladó alatti víz. Számpélda:</p>
+<ul>
+<li>valós vízmélység a felszíntől: 2,0 m;</li>
+<li>a plotter rossz offset miatt 3,0 m-t mutat (+1,0 m hiba);</li>
+<li>a hajtómű merülése 0,7 m;</li>
+<li>„levonás” után a látszólagos szabad víz: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">3</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">7</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">3</span><span class="mspace"> </span><span class="mord mathrm">m</span></span></span></span></span>;</li>
+<li>a valós szabad víz a hajtómű alatt: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">7</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">3</span><span class="mspace"> </span><span class="mord mathrm">m</span></span></span></span></span>.</li>
+</ul>
+<p>A levonás tehát <strong>1,0 méterrel túlbecsülte</strong> a tartalékot – és ez a hiba ismeretlen offsetnél bármekkora lehet. A teljes merülés levonása csak akkor helyes, ha tudod, hogy a kijelzés a vízfelszíntől mért mélységet mutatja; jeladó alatti kijelzésnél csak a hajó jeladó alá nyúló részét kell levonni.</p>
+<p>Ismeretlen referenciánál a teendő:</p>
+<ul>
+<li>csak bőséges, a térkép szerint is mély vízben haladj, lassan;</li>
+<li>a mélységriasztást nagy tartalékkal állítsd be;</li>
+<li>az első adandó alkalommal biztonságos, sima fenekű helyen, ismert mélységnél (mérőrúd, jelölt súlyos kötél) ellenőrizd a kijelzést, és csak ezután használd UKC-számításra – a dinamikus tartalékokkal együtt.</li>
+</ul>
+<p>Az offset menüjének előjele és megnevezése gyártófüggő (például „keel offset”, „transducer depth”); a gyártói kézikönyv szerint kell beállítani.</p>
+<p>Az UKC számítása és a dinamikus tartalékok a <a class="xref" href="ch11.html#s11-3">11.3</a>-ban szerepelnek.</p>
+<h3 id="s8-28--3-melysegriasztas">3. Mélységriasztás</h3>
+<p>A mélységriasztás az egyetlen olyan funkció, ami akkor is szól, amikor nem nézed a képernyőt. Kis motorcsónakon a legtöbb zátonyra futás lehajtott fejjel vagy elterelt figyelemmel történik.</p>
+<ul>
+<li>a küszöb ne a hajó merülése legyen, hanem annál jóval nagyobb;</li>
+<li>vedd figyelembe, hogy 20 csomónál tíz másodperc alatt több mint 100 métert teszel meg;</li>
+<li>a sekélyvíz-riasztás mellett a <strong>mélyvíz-riasztás</strong> is hasznos lehet, ha ismert mélységű csatornában haladsz;</li>
+<li>ellenőrizd, hogy a <strong>hang</strong> be van-e kapcsolva, nem csak a képernyős üzenet.</li>
+</ul>
+<h3 id="s8-28--4-xte-es-horgonyriasztas">4. XTE és horgonyriasztás</h3>
+<p><strong>XTE (cross-track) riasztás.</strong> A küszöböt a folyosóhoz kell igazítani, nem a plotter alapértékéhez:</p>
+<ul>
+<li>nyílt vízen, part menti szakaszon a néhány száz méteres nagyságrend reális;</li>
+<li>szűk, bójázott csatornában a néhány tíz méteres érték indokolt;</li>
+<li>kikötőbejáratban az XTE már nem használható eszköz – ott vizuális pilotage van.</li>
+</ul>
+<p>Ha a riasztás olyan szűk, hogy folyamatosan szól, ki fogod kapcsolni – és akkor semmit nem véd. Ez a hiba gyakoribb, mint a túl tág beállítás.</p>
+<p><strong>Horgonyriasztás.</strong> A sugarat nem a hajó helyéhez, hanem a <strong>horgony helyéhez</strong> kell viszonyítani, és tartalmaznia kell a kiengedett lánc vagy kötél hosszát (ez a vízszintes távolság felső becslése), a horgony és a GPS-antenna közötti hajóhosszt, plusz a GPS-hiba tartalékát. A legyezés (a hajó ide-oda kilengése) ezen a körön belül marad. Túl kicsi sugár egész éjjel ébren tart, túl nagy sugár akkor szól, amikor már késő.</p>
+<h3 id="s8-28--5-mob-gomb">5. MOB-gomb</h3>
+<p>Ember a vízben helyzetben nincs idő menüt keresni. Derítsd ki:</p>
+<ul>
+<li><strong>hol van fizikailag</strong> – dedikált gomb, érintőképernyős ikon, vagy hosszú nyomás egy kombinált gombon;</li>
+<li><strong>mit csinál</strong> ezen a készüléken – csak waypointot ment, vagy váltja is a képernyőt navigációs módba;</li>
+<li><strong>átküldi-e</strong> a jelet a VHF-nek, és az a rádión indíthat-e DSC-hívást vagy vészjelzést, ha a kettő össze van kötve (NMEA 0183 / NMEA 2000);</li>
+<li><strong>hogyan kell törölni</strong>.</li>
+</ul>
+<blockquote>
+<p><strong>Figyelem – hamis vészjelzés.</strong> Összekötött plotter–VHF rendszeren a MOB-gomb megnyomása egyes konfigurációkban DSC-hívást vagy -riasztást indíthat, és egy ilyen adás nem vonható vissza egyszerű törléssel a plotteren. A hamis vészjelzés lekötheti a mentésirányítást. Ezért élő, összekötött rendszeren a MOB-gombot és a rádió vészjelző (DISTRESS) gombját <strong>nem szabad próbálgatni</strong>.</p>
+</blockquote>
+<p>Hogyan ismerd meg mégis a funkciót:</p>
+<ul>
+<li>olvasd el a plotter és a rádió kézikönyvét, és nézd meg, mit küld a MOB funkció a hálózatra;</li>
+<li>használd a gyártó <strong>szimulátor- vagy demó üzemmódját</strong>, ha van ilyen, és győződj meg róla, hogy ebben a módban a rendszer bizonyítottan nem ad jelet;</li>
+<li>ha a rádió és a plotter közötti kapcsolat biztosan bontható (például a rádió kikapcsolva, a jel nem jut el hozzá), csak a plotter MOB waypoint-funkcióját próbáld ki;</li>
+<li>a DSC-rendszer tesztjére kizárólag a rádió gyártói tesztfunkcióját (ahol van, például tesztcall) használd, a helyi szabályok és a parti állomás eljárása szerint.</li>
+</ul>
+<p>Ha véletlenül vészjelzés ment ki, a rádión <strong>azonnal</strong> szóban vissza kell vonni a kiinduló csatornán (VHF-en a 16-os csatornán): „All stations, all stations, all stations … cancel my distress alert of …” – a hajó nevével, hívójelével, MMSI-jével és az idővel (a pontos szöveget lásd a VHF-fejezetben). Ez nem szégyen, hanem kötelesség.</p>
+<p>Ha egy funkciót először éles helyzetben használsz, akkor nem használod – de az ismerkedés módja itt nem az éles gomb megnyomása, hanem a kézikönyv és a biztonságos szimuláció.</p>
+<h3 id="s8-28--6-a-terkep-kora-es-forrasa">6. A térkép kora és forrása</h3>
+<p>A készüléken meg kell keresni, milyen térképet használ:</p>
+<ul>
+<li>a kártya vagy a beépített térkép <strong>gyártóját</strong>;</li>
+<li>a térkép <strong>verzióját vagy kiadási évét</strong>;</li>
+<li>azt, hogy hivatalos ENC vagy gyártói, származtatott térkép;</li>
+<li>azt, hogy az előfizetés lejárt-e.</li>
+</ul>
+<p>Ha nem derül ki, akkor a helyes feltételezés: <strong>a térkép régi</strong>. Ez azt jelenti, hogy a bóják, kotrások, új roncsok és ideiglenes korlátozások nem biztos, hogy rajta vannak (<a class="xref" href="ch08.html#s8-25">8.25</a>). Ilyenkor nagyobb távolságot kell tartani a jelölt veszélyektől.</p>
+<h3 id="s8-28--7-utvonal-importalasa-telefonrol">7. Útvonal importálása telefonról</h3>
+<p>Sok mai plotter fogad GPX vagy gyártói formátumú útvonalat telefonos alkalmazásból. Ennek két csapdája van.</p>
+<p>Az első: a telefonon tervezett útvonal <strong>más térképen</strong> készült, mint amin most fut. Ami a telefon térképén tiszta víz volt, a plotter térképén lehet sekély.</p>
+<p>A második: az importált útvonal waypointjai lehet, hogy automatikus útvonaltervezőtől származnak, ami rossz hajóadattal dolgozott.</p>
+<p>Importálás után:</p>
+<ol>
+<li>futtasd végig a route-ot a plotteren, szakaszonként, a legnagyobb elérhető méretarányon;</li>
+<li>nézd meg, mi van a vonal <strong>két oldalán</strong>, nem csak rajta;</li>
+<li>ellenőrizd, hogy egyetlen waypoint sem esik bójára, sziklára vagy mólóvégre;</li>
+<li>figyelj az overzoom jelzésre – a látszólagos pontosság nem a felmérés pontossága (<a class="xref" href="ch08.html#s8-17">8.17</a>).</li>
+</ol>
+<h3 id="s8-28--8-tap-fenyero-es-olvashatosag">8. Táp, fényerő és olvashatóság</h3>
+<ul>
+<li>keresd meg, <strong>honnan kapja az áramot</strong> a plotter, és melyik biztosíték tartozik hozzá;</li>
+<li>állítsd be a nappali fényerőt maximumra, és nézd meg a képernyőt polarizált napszemüvegen keresztül – bizonyos szögekben a kijelző elsötétülhet;</li>
+<li>keresd meg az <strong>éjszakai módot</strong>, és próbáld ki még világosban; a hirtelen teljes fényerő éjjel percekre elrontja az éjszakai látást;</li>
+<li>ha a készülék érintőképernyős, nézd meg, hogyan viselkedik nedves kézzel és nedves képernyővel.</li>
+</ul>
+<h3 id="s8-28--9-mi-tortenik-ha-elmegy-az-aram">9. Mi történik, ha elmegy az áram</h3>
+<p>Tedd fel a kérdést még indulás előtt (<a class="xref" href="ch08.html#s8-26">8.26</a>):</p>
+<ul>
+<li>a beállításaid <strong>elmentődnek-e</strong> kikapcsolás után;</li>
+<li>a megtervezett route a készülék memóriájában van, vagy a kártyán;</li>
+<li>van-e feltöltött telefon offline térképpel, tartalék tápforrással;</li>
+<li>ismered-e emlékezetből a következő biztonságos irányt és a legutolsó biztos pozíciót;</li>
+<li>működik-e a hajó mágneses iránytűje.</li>
+</ul>
+<p>Egyszerű, robusztus gyakorlat: indulás előtt írd fel vízálló jegyzetre az útvonal fő irányait, távolságait és a megszakítási mélységet.</p>
+<h3 id="s8-28--ellenorzolista-idegen-plotterhez">Ellenőrzőlista idegen plotterhez</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Mélység mértékegysége: méter vagy láb?</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Távolság, sebesség, hőmérséklet mértékegysége.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Irány: valódi vagy mágneses?</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Pozícióformátum rádiózáshoz.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Sonar offset – mihez képest mér, és a valóságban ellenőrizve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Sekélyvíz-riasztás beállítva, hang bekapcsolva.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> XTE-riasztás a folyosóhoz igazítva.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Horgonyriasztás módja ismert.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> MOB-gomb helye és működése a kézikönyvből/szimulációból ismert; VHF/DSC-kapcsolat tisztázva, élő rendszeren nem próbálgatva.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Térkép forrása és kora ellenőrizve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Importált route szakaszonként átnézve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Fényerő, éjszakai mód, olvashatóság kipróbálva.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Tápellátás és biztosíték megtalálva.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Elektronikai hiba terve megvan.</li>
+</ul>
+<p>A kölcsönhajó átvételének teljes eljárása a <a class="xref" href="ch16.html#s16-14">16.14</a>-ben szerepel; ez annak a navigációs része.</p>
+<hr />
+<h2 id="s8-29">8.29 Ellenőrző feladatok<button class="bm-btn" type="button" data-sec="s8-29" aria-pressed="false" aria-label="Könyvjelző: 8.29 Ellenőrző feladatok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s8-29--1-feladat">1. feladat</h3>
+<p>A hajó orra 090°-ra mutat, de a COG 110°. Mit jelent?</p>
+<h4 id="s8-29--megoldas">Megoldás</h4>
+<p>A hajót szél vagy áramlat dél felé sodorja. A tényleges föld feletti pálya 20 fokkal jobbra tér el az orriránytól; ha a célt 090°-on kell elérni, az orrirányt a sodródás ellen, észak felé kell korrigálni, és a COG-ot figyelni.</p>
+<h3 id="s8-29--2-feladat">2. feladat</h3>
+<p>A charton 2,0 m mélység van. A vízállás 0,8 m a chart datum fölött. A hajó merülése 0,7 m. Marad-e 2,1 m UKC?</p>
+<h4 id="s8-29--megoldas-2">Megoldás</h4>
+<p>A pillanatnyi mélység 2,8 m, így a statikus gerinc alatti tartalék 2,1 m. Ebből azonban le kell vonni a hullám, dőlés, squat, mérési és chartbizonytalanság tartalékát.</p>
+<h3 id="s8-29--3-feladat">3. feladat</h3>
+<p>Európai IALA A régióban tenger felől kikötőbe mész. Melyik oldalon marad a piros laterális jel?</p>
+<h4 id="s8-29--megoldas-3">Megoldás</h4>
+<p>A hajó bal oldalán.</p>
+<h3 id="s8-29--4-feladat">4. feladat</h3>
+<p>Két fekete kúp csúccsal lefelé, sárga felül és fekete alul. Milyen jel?</p>
+<h4 id="s8-29--megoldas-4">Megoldás</h4>
+<p>Déli kardinális jel. A biztonságos víz a jeltől délre található.</p>
+<h3 id="s8-29--5-feladat">5. feladat</h3>
+<p>A plotter nagyításakor a „large scale unavailable” vagy overzoom jelzés jelenik meg. Mit kell tenni?</p>
+<h4 id="s8-29--megoldas-5">Megoldás</h4>
+<p>Nem szabad a látszólagos pontosságra hagyatkozni. Be kell tölteni a legnagyobb hivatalos méretarányú chartot, csökkenteni a sebességet és más navigációs forrásokat használni.</p>
+<h3 id="s8-29--6-feladat">6. feladat</h3>
+<p>A mélységmérő 12 m-ről öt másodperc alatt 4 m-re csökken. Mi az első reakció?</p>
+<h4 id="s8-29--megoldas-6">Megoldás</h4>
+<p>Azonnali sebességcsökkentés, irány és chart ellenőrzése, a hajó biztonságosabb mély víz felé fordítása, ha a helyzet engedi.</p>
+<h3 id="s8-29--7-feladat">7. feladat</h3>
+<p>AIS-en nem látszik hajó, ezért átmész a csatornán körülnézés nélkül. Mi a hiba?</p>
+<h4 id="s8-29--megoldas-7">Megoldás</h4>
+<p>Nem minden hajó visel vagy sugároz AIS-t, az adat hibás lehet. A megfelelő lookout minden körülmények között kötelező.</p>
+<hr />
+<h2 id="a-8-fejezet-osszefoglalasa">A 8. fejezet összefoglalása<button class="bm-btn" type="button" data-sec="a-8-fejezet-osszefoglalasa" aria-pressed="false" aria-label="Könyvjelző: A 8. fejezet összefoglalása"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>A heading, COG és tervezett course külön fogalom.</li>
+<li>A szél és áramlat miatt az orrirány és a tényleges pálya eltérhet.</li>
+<li>A valódi, mágneses és kompaszirányt a variáció és a deviáció kapcsolja össze.</li>
+<li>A térkép méretaránya meghatározza a megjelenő részletet.</li>
+<li>A vector chart réteges adatbázis, de nem minden vektoros térkép hivatalos ENC, és rossz beállítással veszélyes információ rejthető el.</li>
+<li>A térképi mélység chart datumhoz tartozik, nem automatikusan a pillanatnyi vízszinthez.</li>
+<li>A biztonságos UKC-hez dinamikus és mérési tartalék kell.</li>
+<li>A mélységmérő jeladóhelyét és offsetjét ismerni kell; ismeretlen referenciájú kijelzésből nem szabad UKC-t számolni.</li>
+<li>IALA A régióban befelé piros balra, zöld jobbra.</li>
+<li>A kardinális jel a biztonságos égtájat mutatja.</li>
+<li>A GPS pozíciót ad, de nem garantálja a térkép és útvonal helyességét.</li>
+<li>A waypointot biztonságos vízbe, nem fizikai jelre kell helyezni.</li>
+<li>A dead reckoning elektronikai hiba esetén is használható alap.</li>
+<li>Pilotage során előre meghatározott irányok, mélységek és megszakítási pontok szükségesek.</li>
+<li>Az AIS kiegészítő információ, nem ütközéselkerülő garancia.</li>
+<li>A navigáció folyamatos megfigyelés, pozíció-ellenőrzés és előretekintés.</li>
+</ol>
+<h2 id="kovetkezo-fejezet">Következő fejezet<button class="bm-btn" type="button" data-sec="kovetkezo-fejezet" aria-pressed="false" aria-label="Könyvjelző: Következő fejezet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="kovetkezo-fejezet--9-colreg">9. COLREG</h3>
+<p>A következő rész témái:</p>
+<ul>
+<li>felelősség, lookout és biztonságos sebesség;</li>
+<li>ütközési kockázat felismerése;</li>
+<li>korai és egyértelmű elkerülő manőver;</li>
+<li>találkozás, keresztezés és előzés;</li>
+<li>give-way és stand-on hajó;</li>
+<li>vitorlás, motoros, halászó, RAM és NUC hajók;</li>
+<li>szűk csatorna és forgalomelválasztó rendszer;</li>
+<li>korlátozott látás;</li>
+<li>navigációs fények, nappali alakjelek és hangjelzések;</li>
+<li>kis motorcsónakos döntési példák.</li>
+</ul>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=8">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><a class="btn" rel="prev" href="ch07.html">‹ 7. fejezet</a><a class="btn" rel="next" href="ch09.html">9. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>

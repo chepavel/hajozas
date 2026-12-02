@@ -1,0 +1,1243 @@
+<!doctype html>
+<html lang="hu" data-page="chapter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>15. fejezet – Passage planning</title>
+<meta name="description" content="Tengeri motorcsónakos hajózás – mobilos tananyag: olvasó, kvízek, fogalomkártyák, ellenőrzőlisták.">
+<meta name="theme-color" content="#0b4a63">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css?v=20261202084055">
+<link rel="stylesheet" href="vendor/katex/katex.min.css?v=20261202084055">
+<script>(function(){try{var s=(JSON.parse(localStorage.getItem('seabook.v1')||'{}').settings)||{};var d=document.documentElement;if(s.theme==='light'||s.theme==='dark')d.setAttribute('data-theme',s.theme);if(s.font)d.style.setProperty('--fs-scale',s.font);}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <a class="icon-btn" href="index.html" aria-label="Vissza"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg></a>
+  <div class="topbar-title" id="topbar-title">15. fejezet</div>
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" id="toc-btn" aria-label="Tartalom" aria-expanded="false" aria-controls="toc-panel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button><button class="icon-btn" type="button" id="font-btn" aria-label="Szövegméret és megjelenés" aria-expanded="false" aria-controls="font-panel"><span aria-hidden="true" class="aa">Aa</span></button>
+    <a class="icon-btn" href="search.html" aria-label="Keresés a könyvben"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="prose" id="article" data-chapter="15">
+<h1 id="15-fejezet-passage-planning">15. fejezet – Passage planning</h1>
+<p><em>Az út értékelése, megtervezése, végrehajtása és folyamatos ellenőrzése</em></p>
+<p>A passage plan nem egy lila vonal a chartplotteren. Egy teljes döntési rendszer, amely összekapcsolja:</p>
+<ul>
+<li>a hajó képességeit;</li>
+<li>a személyzet állapotát;</li>
+<li>az időjárást és tengert;</li>
+<li>a navigációs veszélyeket;</li>
+<li>az üzemanyagot;</li>
+<li>az alternatívákat;</li>
+<li>a megszakítás feltételeit;</li>
+<li>a külső segítség lehetőségét.</li>
+</ul>
+<p>A cél nem az, hogy mindenáron elérjük a kijelölt célpontot, hanem hogy:</p>
+<blockquote>
+<p><strong>a teljes utat – beleértve a visszatérést és a váratlan helyzeteket – elfogadható kockázattal lehessen végrehajtani.</strong></p>
+</blockquote>
+<p>Az út előzetes megtervezése nem jó szokás, hanem jogi kötelezettség: a <strong>SOLAS V. fejezetének 34. szabálya</strong> („Safe navigation and avoidance of dangerous situations”) írja elő, az <strong>IMO A.893(21)</strong> határozata pedig az ehhez tartozó részletes irányelvet adja. A SOLAS V. egyes elemeinek kedvtelési célú hajókra való alkalmazása országonként eltér – a lobogó szerinti állam szabályozását minden esetben ellenőrizni kell.</p>
+<p>Az IMO A.893(21) irányelve a voyage planning folyamatát négy fő szakaszra bontja:</p>
+<ol>
+<li><strong>Appraisal – értékelés</strong></li>
+<li><strong>Planning – részletes tervezés</strong></li>
+<li><strong>Execution – végrehajtás</strong></li>
+<li><strong>Monitoring – folyamatos ellenőrzés</strong></li>
+</ol>
+<p>A felosztás nagy hajókra készült, de logikája kis motorcsónakon is kiválóan alkalmazható. (<a href="https://www.imo.org/en/knowledgecentre/indexofimoresolutions/pages/a-1997-99.aspx" target="_blank" rel="noopener noreferrer">IMO Resolution A.893(21) – Guidelines for Voyage Planning</a>)</p>
+<hr />
+<h2 id="s15-1">15.1 Appraisal – minden releváns információ összegyűjtése<button class="bm-btn" type="button" data-sec="s15-1" aria-pressed="false" aria-label="Könyvjelző: 15.1 Appraisal – minden releváns információ összegyűjtése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az appraisal még nem útvonalrajzolás. Előbb eldöntjük, milyen rendszerrel és milyen környezetben akarunk hajózni.</p>
+<h3 id="s15-1--hajo">Hajó</h3>
+<ul>
+<li>típus, hossz, szélesség;</li>
+<li>merülés és legmélyebb hajtáselem;</li>
+<li>motor teljesítménye és állapota;</li>
+<li>utazósebesség különböző tengeren;</li>
+<li>üzemanyag-kapacitás és valós fogyasztás;</li>
+<li>hatótávolság;</li>
+<li>horgony és rode;</li>
+<li>navigációs felszerelés;</li>
+<li>VHF, telefon, PLB/EPIRB;</li>
+<li>mentőmellények;</li>
+<li>tűz- és vízbetörés-védelem;</li>
+<li>gyártói és charter-korlátozás.</li>
+</ul>
+<h3 id="s15-1--szemelyzet">Személyzet</h3>
+<ul>
+<li>skipper képesítése és tapasztalata;</li>
+<li>második vezető képessége;</li>
+<li>utasok száma és tömege;</li>
+<li>gyermekek;</li>
+<li>nem úszó személy;</li>
+<li>tengeri betegség;</li>
+<li>egészségügyi állapot;</li>
+<li>fáradtság;</li>
+<li>nyelvi és kommunikációs képesség;</li>
+<li>várható funkcionális személyzet.</li>
+</ul>
+<h3 id="s15-1--kornyezet">Környezet</h3>
+<ul>
+<li>friss térkép és navigációs kiadvány;</li>
+<li>vízmélység és fenéktípus;</li>
+<li>árapály, vízállás és áramlat;</li>
+<li>időjárás és hullámkomponensek;</li>
+<li>kikötőbejáratok;</li>
+<li>korlátozott, tiltott vagy védett területek;</li>
+<li>TSS és forgalmi csomópontok;</li>
+<li>halászati eszközök;</li>
+<li>helyi szelek;</li>
+<li>napkelte és napnyugta;</li>
+<li>VHF- és mobil-lefedettség;</li>
+<li>üzemanyag- és mentési lehetőség.</li>
+</ul>
+<h3 id="s15-1--informacio-minosege">Információ minősége</h3>
+<p>Minden adatnál kérdezd meg:</p>
+<ul>
+<li>mikori;</li>
+<li>hivatalos vagy közösségi;</li>
+<li>milyen felbontású;</li>
+<li>milyen bizonytalanságú;</li>
+<li>az út melyik részére vonatkozik.</li>
+</ul>
+<p>Egy öt éve írt blogbejegyzés nem megbízható forrás egy kikötő jelenlegi mélységéhez vagy VHF-csatornájához.</p>
+<hr />
+<h2 id="s15-2">15.2 Planning – az út részletes felépítése<button class="bm-btn" type="button" data-sec="s15-2" aria-pressed="false" aria-label="Könyvjelző: 15.2 Planning – az út részletes felépítése"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A terv a teljes útvonalra készül:</p>
+<ul>
+<li>kikötőhely elhagyásától;</li>
+<li>a nyíltvízi szakaszokon át;</li>
+<li>a cél megközelítéséig;</li>
+<li>majd a visszaút és végleges kikötés befejezéséig.</li>
+</ul>
+<p>Nem elég a célpontig tervezni. A legtöbb családi napos út valódi kritikus szakasza a délutáni visszaút.</p>
+<h3 id="s15-2--utvonalszegmensek">Útvonalszegmensek</h3>
+<p>A hosszabb utat bontsd szakaszokra:</p>
+<ol>
+<li>marina/ponton elhagyása;</li>
+<li>kikötőbejárat;</li>
+<li>partközeli pilotage;</li>
+<li>kitett hegyfok;</li>
+<li>nyíltvízi átkelés;</li>
+<li>célöböl megközelítése;</li>
+<li>horgonyzás vagy kikötés;</li>
+<li>visszaút ugyanilyen bontásban.</li>
+</ol>
+<p>Minden szakaszhoz:</p>
+<ul>
+<li>irány;</li>
+<li>távolság;</li>
+<li>várható sebesség;</li>
+<li>ETA;</li>
+<li>minimális mélység;</li>
+<li>veszély;</li>
+<li>kommunikáció;</li>
+<li>megszakítási lehetőség;</li>
+<li>alternatíva.</li>
+</ul>
+<hr />
+<h2 id="s15-3">15.3 Távolság, idő és sebesség<button class="bm-btn" type="button" data-sec="s15-3" aria-pressed="false" aria-label="Könyvjelző: 15.3 Távolság, idő és sebesség"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Alapösszefüggés:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0574em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">d</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span> az idő órában;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span> a távolság tengeri mérföldben;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> a talaj feletti sebesség csomóban.</li>
+</ul>
+<h3 id="s15-3--pelda">Példa</h3>
+<p>12 NM út 18 csomóval:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">18</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">667</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<p>Ez 40 perc.</p>
+<p>De a passage planben nem a prospektus szerinti utazósebességgel kell automatikusan számolni. Hozzáadandó:</p>
+<ul>
+<li>kikötői lassú szakasz;</li>
+<li>hullám miatti sebességcsökkentés;</li>
+<li>megállás;</li>
+<li>fotózás és fürdés;</li>
+<li>forgalom;</li>
+<li>navigációs kerülő;</li>
+<li>tartalék.</li>
+</ul>
+<h3 id="s15-3--eta">ETA</h3>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">ET</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">ET</span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">u</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">t</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Az ETA-t rendszeresen frissíteni kell tényleges SOG alapján.</p>
+<p>Ha 18 csomó helyett 12 csomót tudsz tartani, egy 18 NM szakasz:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">18/18</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<p>helyett:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">18/12</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<p>lesz. A félórás késés azt jelentheti, hogy a visszaút már erősebb szélben vagy sötétben történik.</p>
+<hr />
+<h2 id="s15-4">15.4 Course, heading, COG és SOG<button class="bm-btn" type="button" data-sec="s15-4" aria-pressed="false" aria-label="Könyvjelző: 15.4 Course, heading, COG és SOG"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-4--heading">Heading</h3>
+<p>A hajó orrának iránya.</p>
+<h3 id="s15-4--course-track">Course/track</h3>
+<p>A tervezett haladási irány a térképen.</p>
+<h3 id="s15-4--cog">COG</h3>
+<p>Course Over Ground: a tényleges talaj feletti haladási irány.</p>
+<h3 id="s15-4--sog">SOG</h3>
+<p>Speed Over Ground: talajhoz viszonyított sebesség.</p>
+<p>Szél és áramlat miatt:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.2524em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9663em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2355em;"><span class="overlay" style="height:0.714em;width:0.471em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.471em" height="0.714em" style="width:0.471em" viewBox="0 0 471 714" preserveAspectRatio="xMinYMin"><path d="M377 20c0-5.333 1.833-10 5.5-14S391 0 397 0c4.667 0 8.667 1.667 12 5
+3.333 2.667 6.667 9 10 19 6.667 24.667 20.333 43.667 41 57 7.333 4.667 11
+10.667 11 18 0 6-1 10-3 12s-6.667 5-14 9c-28.667 14.667-53.667 35.667-75 63
+-1.333 1.333-3.167 3.5-5.5 6.5s-4 4.833-5 5.5c-1 .667-2.5 1.333-4.5 2s-4.333 1
+-7 1c-4.667 0-9.167-1.833-13.5-5.5S337 184 337 178c0-12.667 15.667-32.333 47-59
+H213l-171-1c-8.667-6-13-12.333-13-19 0-4.667 4.333-11.333 13-20h359
+c-16-25.333-24-45-24-59z"/></svg></span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">g</span><span class="mord mathnormal mtight">ro</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">n</span><span class="mord mathnormal mtight">d</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1163em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9663em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2355em;"><span class="overlay" style="height:0.714em;width:0.471em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.471em" height="0.714em" style="width:0.471em" viewBox="0 0 471 714" preserveAspectRatio="xMinYMin"><path d="M377 20c0-5.333 1.833-10 5.5-14S391 0 397 0c4.667 0 8.667 1.667 12 5
+3.333 2.667 6.667 9 10 19 6.667 24.667 20.333 43.667 41 57 7.333 4.667 11
+10.667 11 18 0 6-1 10-3 12s-6.667 5-14 9c-28.667 14.667-53.667 35.667-75 63
+-1.333 1.333-3.167 3.5-5.5 6.5s-4 4.833-5 5.5c-1 .667-2.5 1.333-4.5 2s-4.333 1
+-7 1c-4.667 0-9.167-1.833-13.5-5.5S337 184 337 178c0-12.667 15.667-32.333 47-59
+H213l-171-1c-8.667-6-13-12.333-13-19 0-4.667 4.333-11.333 13-20h359
+c-16-25.333-24-45-24-59z"/></svg></span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.02691em;">w</span><span class="mord mathnormal mtight">a</span><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight" style="margin-right:0.02778em;">er</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1163em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9663em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2355em;"><span class="overlay" style="height:0.714em;width:0.471em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.471em" height="0.714em" style="width:0.471em" viewBox="0 0 471 714" preserveAspectRatio="xMinYMin"><path d="M377 20c0-5.333 1.833-10 5.5-14S391 0 397 0c4.667 0 8.667 1.667 12 5
+3.333 2.667 6.667 9 10 19 6.667 24.667 20.333 43.667 41 57 7.333 4.667 11
+10.667 11 18 0 6-1 10-3 12s-6.667 5-14 9c-28.667 14.667-53.667 35.667-75 63
+-1.333 1.333-3.167 3.5-5.5 6.5s-4 4.833-5 5.5c-1 .667-2.5 1.333-4.5 2s-4.333 1
+-7 1c-4.667 0-9.167-1.833-13.5-5.5S337 184 337 178c0-12.667 15.667-32.333 47-59
+H213l-171-1c-8.667-6-13-12.333-13-19 0-4.667 4.333-11.333 13-20h359
+c-16-25.333-24-45-24-59z"/></svg></span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">rre</span><span class="mord mathnormal mtight">n</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>A hajó headingje ezért eltérhet a kívánt tracktől.</p>
+<h3 id="s15-4--gyakorlati-korrekcio">Gyakorlati korrekció</h3>
+<ul>
+<li>állíts headinget;</li>
+<li>figyeld a COG-ot;</li>
+<li>értékeld a cross-track errort;</li>
+<li>kis lépésekben korrigálj;</li>
+<li>ne üldözd másodpercenként a változó GPS-számot hullámban.</li>
+</ul>
+<p>Partközelben clearing bearing és transit jobb kontrollt adhat, mint a plottervonal mechanikus követése.</p>
+<hr />
+<h2 id="s15-5">15.5 Útvonalbiztonsági folyosó<button class="bm-btn" type="button" data-sec="s15-5" aria-pressed="false" aria-label="Könyvjelző: 15.5 Útvonalbiztonsági folyosó"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A waypointokat ne közvetlenül a veszély mellé helyezd.</p>
+<p>Az útvonalhoz tartozzon:</p>
+<ul>
+<li>tervezett track;</li>
+<li>elfogadható cross-track sáv;</li>
+<li>no-go terület;</li>
+<li>minimális mélység;</li>
+<li>clearing line.</li>
+</ul>
+<p>Példa:</p>
+<ul>
+<li>szikla körül legalább 0,3 NM offing;</li>
+<li>a chartplotter cross-track alarm 0,1 NM;</li>
+<li>a veszély felőli clearing bearing meghatározva.</li>
+</ul>
+<p>A folyosó szélessége függ:</p>
+<ul>
+<li>térképi pontosságtól;</li>
+<li>sebességtől;</li>
+<li>látástól;</li>
+<li>áramlattól;</li>
+<li>következmény súlyosságától.</li>
+</ul>
+<hr />
+<h2 id="s15-6">15.6 No-go area<button class="bm-btn" type="button" data-sec="s15-6" aria-pressed="false" aria-label="Könyvjelző: 15.6 No-go area"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A no-go area olyan terület, ahová a hajó az adott körülmények között nem léphet be.</p>
+<p>Oka lehet:</p>
+<ul>
+<li>elégtelen mélység;</li>
+<li>szikla vagy zátony;</li>
+<li>surf zone;</li>
+<li>védett vagy tiltott terület;</li>
+<li>túl nagy forgalom;</li>
+<li>túl kicsi offing lee shore előtt;</li>
+<li>katonai zóna;</li>
+<li>sötétben nem azonosítható bejárat.</li>
+</ul>
+<p>A no-go terület nem a térképen lévő szárazfölddel azonos. Dinamikusan változhat:</p>
+<ul>
+<li>apályban nagyobb;</li>
+<li>erős swellben kijjebb tolódik;</li>
+<li>ködben nagyobb biztonsági sáv kell;</li>
+<li>motorhiba után a lee shore előtti teljes sodródási tér no-go lehet.</li>
+</ul>
+<hr />
+<h2 id="s15-7">15.7 Abort point és decision gate<button class="bm-btn" type="button" data-sec="s15-7" aria-pressed="false" aria-label="Könyvjelző: 15.7 Abort point és decision gate"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-7--abort-point">Abort point</h3>
+<p>Az utolsó pont, ahol a manőver még biztonságosan megszakítható.</p>
+<p>Példa:</p>
+<ul>
+<li>kikötőbejárat előtti forduló;</li>
+<li>homokpad külső széle;</li>
+<li>barlangbejárat;</li>
+<li>horgonyzóöböl szűk kapuja.</li>
+</ul>
+<h3 id="s15-7--decision-gate">Decision gate</h3>
+<p>Előre meghatározott idő vagy hely, ahol kötelező újraértékelés történik.</p>
+<p>Példák:</p>
+<ul>
+<li>10:30-kor forecastfrissítés;</li>
+<li>hegyfok előtt szélmérés;</li>
+<li>előre kiszámolt üzemanyagszintnél visszafordulás (nem automatikusan „fél tanknál”: a fél tank a nem kivehető mennyiséget és a tartalékot is tartalmazza, és ha a visszaút többet fogyaszt, a kifelé elhasznált fél tank után a tartalék sem marad meg – lásd <a class="xref" href="ch15.html#s15-8">15.8</a> és <a class="xref" href="ch15.html#s15-9">15.9</a>);</li>
+<li>1 NM-re a cél előtt személyzetállapot;</li>
+<li>naplemente előtt 90 perccel kikötő felé indulás.</li>
+</ul>
+<p>A decision gate megakadályozza, hogy a terv folytatása automatikussá váljon.</p>
+<hr />
+<h2 id="s15-8">15.8 Point of no return<button class="bm-btn" type="button" data-sec="s15-8" aria-pressed="false" aria-label="Könyvjelző: 15.8 Point of no return"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A point of no return – PNR – az a pont, ahonnan a rendelkezésre álló erőforrással még éppen vissza lehet térni a kiindulóhelyre.</p>
+<p>Leggyakrabban üzemanyag vagy nappali idő korlátozza.</p>
+<h3 id="s15-8--egyszeru-azonos-sebessegu-eset">Egyszerű, azonos sebességű eset</h3>
+<p>Használható üzemidő tartalék után: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span></span></span></span></span>.</p>
+<p>Azonos ki- és visszaúti sebességnél a PNR időben:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0463em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">E</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<h3 id="s15-8--eltero-ki-es-visszauti-sebesseg">Eltérő ki- és visszaúti sebesség</h3>
+<p>Ha:</p>
+<ul>
+<li>outbound groundspeed: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>;</li>
+<li>return groundspeed: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>;</li>
+<li>tartalék után használható idő: <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span></span></span></span></span>,</li>
+</ul>
+<p>akkor:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9012em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">t</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.1963em;vertical-align:-0.836em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>A PNR-távolság:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.1963em;vertical-align:-0.836em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<h3 id="s15-8--pelda">Példa</h3>
+<ul>
+<li>használható üzemidő a tartalék levonása után: 4 h;</li>
+<li>kifelé 20 kn;</li>
+<li>visszafelé várhatóan 12 kn.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9012em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">t</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0908em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">30</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>Nem 40 NM, mert a lassabb visszaút több időt és üzemanyagot igényel.</p>
+<h3 id="s15-8--az-idoalapu-pnr-korlatja">Az időalapú PNR korlátja</h3>
+<p>A fenti képlet <strong>használható üzemidővel</strong> dolgozik, ezért hallgatólagosan azt feltételezi, hogy a motor óránként ugyanannyit fogyaszt kifelé és visszafelé – azzal az óránkénti fogyasztással, amelyből az <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span></span></span></span></span> üzemidőt kiszámoltuk. Ez azonban ritkán igaz: 20 csomós siklás és 12 csomós, hullámban küszködő visszaút között a liter/óra érdemben eltérhet, és az eltérés iránya sem előre adott – éppen ez a <a class="xref" href="ch15.html#s15-10">15.10</a> fogyasztási görbe tanulsága.</p>
+<p>Ha a két szakasz terhelése érdemben eltér, <strong>literalapon kell számolni</strong>:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">haszn</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">a</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">lhat</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0702em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0702em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">ba</span><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight" style="margin-right:0.03148em;">k</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>ahol <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0702em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> és <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0702em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> a kifelé és visszafelé várható óránkénti fogyasztás, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">haszn</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">a</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">lhat</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> pedig a nem kivehető mennyiség <strong>és a tartalék feletti</strong>, ténylegesen elhasználható üzemanyag (<a class="xref" href="ch15.html#s15-9">15.9</a>).</p>
+<p>Intuíció: a PNR-ig megtett <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span> távolságot kétszer kell megtenni, egyszer kifelé, egyszer vissza, és mindkét irányban más üzemanyag-mennyiség jut egy tengeri mérföldre. Mivel <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> és <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">ba</span><span class="mord mathnormal mtight">c</span><span class="mord mathnormal mtight" style="margin-right:0.03148em;">k</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>, azonos körülmények között:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:3.6835em;vertical-align:-2.3232em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.11em;"><span class="pstrut" style="height:3.5972em;"></span><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5972em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.5972em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.8272em;"><span class="pstrut" style="height:3.5972em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-4.2742em;"><span class="pstrut" style="height:3.5972em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">haszn</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">a</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">lhat</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.3232em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div>
+<p>A nevezőben a két tag a kifelé és visszafelé érvényes liter/NM érték. A képlet csak akkor érvényes, ha a szakaszokon belül a sebesség és a fogyasztás közel állandó; változó körülményeknél szakaszonként kell összeadni.</p>
+<h4 id="s15-8--pelda-ugyanaz-az-ut-ketfele-visszauttal">Példa – ugyanaz az út, kétféle visszaúttal</h4>
+<p>Legyen <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">haszn</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">a</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">lhat</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">80</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span>, kifelé 20 kn és 20 l/h. Ha valaki ebből az óránkénti fogyasztásból számolta az üzemidőt, akkor <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">80/20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">4</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span>, és az időalapú képlet az előző példa 30 NM-ét adja. (A fogyasztási számok itt szemléltető feltételezések, nem mért adatok.)</p>
+<p>a) Visszafelé 12 kn és 18 l/h:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:3.2189em;vertical-align:-1.8974em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.11em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">18</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.5514em;"><span class="pstrut" style="height:3.3214em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.9984em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord">80</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.8974em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2019em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">80</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">32</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>b) Visszafelé 12 kn és 24 l/h (rövid szembehullám, rossz siklási tartomány):</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">PNR</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:3.2189em;vertical-align:-1.8974em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.11em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">20</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">24</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span><span style="top:-3.5514em;"><span class="pstrut" style="height:3.3214em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.9984em;"><span class="pstrut" style="height:3.3214em;"></span><span class="mord"><span class="mord">80</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.8974em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2019em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">80</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">26</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">7</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>Ellenőrzés a b) esetre: kifelé <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">26</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">7/20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">33</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span>, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">33</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">26</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">7</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span>; vissza <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">26</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">7/12</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">22</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span>, <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">22</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">53</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">3</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span>; összesen 80 l.</p>
+<p><strong>Az, hogy az időalapú PNR optimista vagy konzervatív, nem dönthető el általánosan, és az alapfogyasztás ismerete nélkül egyáltalán nem.</strong> Azon múlik, hogy az <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span></span></span></span></span> kiszámításához használt óránkénti fogyasztáshoz képest a tényleges kifelé és visszafelé fogyasztás – a sebességekkel súlyozva, vagyis liter/NM-ben – több vagy kevesebb:</p>
+<ul>
+<li>ha a két irány tényleges liter/NM összege <strong>nagyobb</strong>, mint amit az <span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span></span></span></span></span>-hez használt fogyasztás adna (mint a b) esetben, mert a visszaút szembehullámban sokat fogyaszt), az időalapú PNR <strong>optimista</strong>, a valódi visszafordulási pont közelebb van;</li>
+<li>ha <strong>kisebb</strong> (mint az a) esetben, ahol a lassabb visszaút óránként kevesebbet fogyaszt), az időalapú PNR <strong>konzervatív</strong>.</li>
+</ul>
+<p>Épp ezért nem elég a képletet ismerni: tudni kell, hogy a <em>saját</em> hajó melyik üzemállapotban mennyit fogyaszt óránként, és ebből milyen liter/NM érték adódik. Ezt a <a class="xref" href="ch15.html#s15-10">15.10</a> fogyasztási görbe adja meg. Bizonytalanság esetén mindig a kedvezőtlenebb feltételezéssel kell számolni.</p>
+<p>Kis családi hajón a tényleges operatív visszafordulási pont mindkét számítás eredménye előtt legyen.</p>
+<hr />
+<h2 id="s15-9">15.9 Üzemanyag-tervezés<button class="bm-btn" type="button" data-sec="s15-9" aria-pressed="false" aria-label="Könyvjelző: 15.9 Üzemanyag-tervezés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-9--alapkeplet">Alapképlet</h3>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">sz</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">u</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">ks</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">ges</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9202em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span></div>
+<p>ahol:</p>
+<ul>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9202em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9202em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">F</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span></span></span></span></span></span></span></span> a fogyasztás liter/óra;</li>
+<li><span class="math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span> az üzemidő.</li>
+</ul>
+<p>Ha liter/tengeri mérföld adat áll rendelkezésre:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">sz</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">u</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">ks</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">ges</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">NM</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span></span></div>
+<h3 id="s15-9--miert-nehez">Miért nehéz?</h3>
+<p>A fogyasztás változik:</p>
+<ul>
+<li>sebességgel;</li>
+<li>terheléssel;</li>
+<li>hullámmal és széllel;</li>
+<li>trimmel;</li>
+<li>propellerrel;</li>
+<li>motorállapottal;</li>
+<li>alapjárati idővel;</li>
+<li>manőverezéssel.</li>
+</ul>
+<p>A tartályszint-jelző kis hajón pontatlan lehet, különösen:</p>
+<ul>
+<li>dőlésben;</li>
+<li>hullámban;</li>
+<li>szabálytalan alakú tanknál;</li>
+<li>az alsó tartományban.</li>
+</ul>
+<h3 id="s15-9--felhasznalhato-uzemanyag">Felhasználható üzemanyag</h3>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">usable</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">tank</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">unusable</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">reserve</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>A teljes névleges tartályt nem szabad útvonalra kiosztani.</p>
+<h3 id="s15-9--reserve">Reserve</h3>
+<p>Nincs minden hajóra és területre egyetlen univerzális százalék. A tartalékot növeli:</p>
+<ul>
+<li>ismeretlen hajó;</li>
+<li>hullámos visszaút;</li>
+<li>kevés alternatíva;</li>
+<li>éjszaka;</li>
+<li>erős szél;</li>
+<li>pontatlan fogyasztási adat;</li>
+<li>egyetlen motor;</li>
+<li>távoli út.</li>
+</ul>
+<p>Gyakori szabadidős kiinduló heurisztika a „harmadolás”:</p>
+<ul>
+<li>egyharmad kifelé;</li>
+<li>egyharmad vissza;</li>
+<li>egyharmad tartalék.</li>
+</ul>
+<p>Ez csak kiindulópont, nem számítás. A harmadokat a nem kivehető mennyiség feletti üzemanyagból kell képezni, nem a névleges tartályból. Ha a visszaút szembeszélben sokkal többet fogyaszt, azonos harmad nem feltétlenül elég; a tényleges tervet a szakaszonkénti, literalapú számítás (<a class="xref" href="ch15.html#s15-8">15.8</a>) adja, és a harmadolás legfeljebb ennek ellenőrzésére szolgál.</p>
+<h3 id="s15-9--pelda">Példa</h3>
+<ul>
+<li>tank: 100 l;</li>
+<li>nem felhasználható: 5 l;</li>
+<li>előírt saját tartalék: 30 l;</li>
+<li>használható tervhez: 65 l;</li>
+<li>várható átlagfogyasztás: 18 l/h.</li>
+</ul>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">65/18</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">3</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">61</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<p>Ez az összes motorüzemidő, nem a kifelé tartó szakasz.</p>
+<hr />
+<h2 id="s15-10">15.10 Fogyasztási görbe<button class="bm-btn" type="button" data-sec="s15-10" aria-pressed="false" aria-label="Könyvjelző: 15.10 Fogyasztási görbe"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A legnagyobb sebesség nem a leggazdaságosabb.</p>
+<p>Hasznos mutatók:</p>
+<ul>
+<li>liter/óra;</li>
+<li>liter/NM;</li>
+<li>NM/liter, vagyis <strong>fajlagos hatótáv</strong> (nem hatásfok: azt mutatja, hány tengeri mérföldet tesz meg a hajó egy liter üzemanyaggal az adott körülmények között).</li>
+</ul>
+<p>Példa:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th style="text-align:right">Sebesség</th>
+<th style="text-align:right">Fogyasztás</th>
+<th style="text-align:right">Fajlagos hatótáv</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">6 kn</td>
+<td style="text-align:right">5 l/h</td>
+<td style="text-align:right">1,20 NM/l</td>
+</tr>
+<tr>
+<td style="text-align:right">18 kn</td>
+<td style="text-align:right">15 l/h</td>
+<td style="text-align:right">1,20 NM/l</td>
+</tr>
+<tr>
+<td style="text-align:right">24 kn</td>
+<td style="text-align:right">28 l/h</td>
+<td style="text-align:right">0,86 NM/l</td>
+</tr>
+<tr>
+<td style="text-align:right">30 kn</td>
+<td style="text-align:right">45 l/h</td>
+<td style="text-align:right">0,67 NM/l</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A konkrét hajón a legjobb cruise tartományt valós mérésből kell meghatározni.</p>
+<p>Hullámban a lassítás paradox módon növelheti a liter/NM értéket, ha a hajó kiesik az optimális siklási tartományból. Mégis szükséges lehet a biztonság és szerkezeti terhelés miatt. A passage plannek nem szabad olyan hatótávolságot feltételeznie, amely csak sima vízi optimális cruise-on tartható.</p>
+<hr />
+<h2 id="s15-11">15.11 Időjárási időablak<button class="bm-btn" type="button" data-sec="s15-11" aria-pressed="false" aria-label="Könyvjelző: 15.11 Időjárási időablak"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az időjárási ablak nem csak az induláskor fennálló állapot.</p>
+<p>Vizsgálandó:</p>
+<ul>
+<li>indulás;</li>
+<li>legkitettebb szakasz;</li>
+<li>célhely;</li>
+<li>horgonyzási idő;</li>
+<li>visszaút;</li>
+<li>végső kikötés;</li>
+<li>tartalék késés.</li>
+</ul>
+<h3 id="s15-11--trend">Trend</h3>
+<p>A <code>10 kn, később 20 kn</code> más döntést igényel, mint a <code>20 kn, csökken 10 kn-ra</code>.</p>
+<p>Ugyanaz a maximum, de:</p>
+<ul>
+<li>erősödő időben minden késés ront;</li>
+<li>gyengülő időben várakozás lehet biztonságos stratégia.</li>
+</ul>
+<h3 id="s15-11--irany">Irány</h3>
+<p>A szélirányt minden szakaszra rá kell vetíteni:</p>
+<ul>
+<li>head sea;</li>
+<li>bow quarter;</li>
+<li>beam sea;</li>
+<li>following sea;</li>
+<li>lee shore.</li>
+</ul>
+<p>A kifelé kellemes követő hullám visszafelé rövid, ütős head sea lehet.</p>
+<hr />
+<h2 id="s15-12">15.12 Árapály és áramlat<button class="bm-btn" type="button" data-sec="s15-12" aria-pressed="false" aria-label="Könyvjelző: 15.12 Árapály és áramlat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A tervben szerepeljen:</p>
+<ul>
+<li>vízmagasság kritikus sekélynél;</li>
+<li>áramlat iránya és erőssége;</li>
+<li>slack water;</li>
+<li>kikötőbejárat állapota;</li>
+<li>PNR és ETA áramlattal korrigálva.</li>
+</ul>
+<h3 id="s15-12--aramlat-es-utazasi-ido">Áramlat és utazási idő</h3>
+<p>Ha a hajó vízhez viszonyított sebessége 15 kn:</p>
+<ul>
+<li>3 kn segítő áramlat: SOG 18 kn;</li>
+<li>3 kn ellenáramlat: SOG 12 kn.</li>
+</ul>
+<p>Egy 18 NM szakasz:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">18/18</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<p>illetve:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">18/12</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<p>A motor ugyanúgy fogyaszt óránként, ezért az ellenáramlat jelentősen növeli a felhasznált üzemanyagot.</p>
+<hr />
+<h2 id="s15-13">15.13 Alternatívák<button class="bm-btn" type="button" data-sec="s15-13" aria-pressed="false" aria-label="Könyvjelző: 15.13 Alternatívák"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Minden passage planhez tartozzon:</p>
+<ul>
+<li>elsődleges cél;</li>
+<li>legalább egy alternatív kikötő vagy öböl;</li>
+<li>nyíltvízi várakozási lehetőség;</li>
+<li>visszafordulási irány;</li>
+<li>üzemanyag-vésztartalék;</li>
+<li>segítségkérési mód.</li>
+</ul>
+<p>Az alternatíva csak akkor valódi, ha:</p>
+<ul>
+<li>az adott szélben megközelíthető;</li>
+<li>van megfelelő mélység;</li>
+<li>nyitva és használható;</li>
+<li>a hajó mérete belefér;</li>
+<li>nem igényel több üzemanyagot, mint rendelkezésre áll;</li>
+<li>éjszaka vagy rossz látásban is azonosítható, ha akkor érkeznél.</li>
+</ul>
+<p>A „van egy kikötő a térképen” nem elég.</p>
+<hr />
+<h2 id="s15-14">15.14 Menedékhely és lee shore<button class="bm-btn" type="button" data-sec="s15-14" aria-pressed="false" aria-label="Könyvjelző: 15.14 Menedékhely és lee shore"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Egy öböl csak adott irányú szélben menedék.</p>
+<p>Értékelés:</p>
+<ul>
+<li>nyílás iránya;</li>
+<li>swell-diffrakció;</li>
+<li>fenék és horgonyfogás;</li>
+<li>szélfordulás;</li>
+<li>kijárat;</li>
+<li>part és szikla távolsága;</li>
+<li>más hajók zsúfoltsága.</li>
+</ul>
+<p>Ha a szél az öböl bejárata felől befelé erősödik, a hely lee shore-rá válhat, és a kijutás szembeszélben nehéz lesz.</p>
+<hr />
+<h2 id="s15-15">15.15 Float plan<button class="bm-btn" type="button" data-sec="s15-15" aria-pressed="false" aria-label="Könyvjelző: 15.15 Float plan"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A float plan parton hagyott információ, amelyből késés esetén elindítható a riasztás.</p>
+<p>Tartalma:</p>
+<ul>
+<li>skipper neve és elérhetősége;</li>
+<li>hajó neve, típusa, színe, hossza;</li>
+<li>lajstrom/azonosító;</li>
+<li>indulási hely és idő;</li>
+<li>útvonal és megállók;</li>
+<li>fedélzeten lévők neve/száma;</li>
+<li>visszaérkezés várható ideje;</li>
+<li>„riasztási idő”;</li>
+<li>kit kell hívni;</li>
+<li>kölcsönző vagy marina;</li>
+<li>VHF/MMSI;</li>
+<li>jármű adatai, ha releváns.</li>
+</ul>
+<h3 id="s15-15--riasztasi-ido">Riasztási idő</h3>
+<p>Ne legyen azonos a tervezett ETA-val. Kell ésszerű késési tartalék, de ne akkora, hogy valódi bajnál órákat veszítsenek.</p>
+<p>Példa:</p>
+<ul>
+<li>tervezett visszaérkezés: 17:00;</li>
+<li>telefonos check-in: 17:15;</li>
+<li>ha nincs kapcsolat: kölcsönző/marina hívása 17:30;</li>
+<li>hatósági riasztás: a helyi terv és kockázat szerint.</li>
+</ul>
+<p>A parton maradó személy pontosan tudja, mit tegyen, nem csak annyit, hogy „valamikor estére jövünk”. Az RNLI is azt javasolja, hogy valaki a parton ismerje az útvonalat és tudja, kit kell hívni késéskor. (<a href="https://rnli.org/water-safety/choose-your-activity/yacht-sailing-and-motorboating" target="_blank" rel="noopener noreferrer">RNLI – Yacht Sailing and Motorboating</a>)</p>
+<p>Visszaérkezés után a float plan le kell zárni, különben felesleges keresés indulhat.</p>
+<hr />
+<h2 id="s15-16">15.16 Execution – a terv végrehajtása<button class="bm-btn" type="button" data-sec="s15-16" aria-pressed="false" aria-label="Könyvjelző: 15.16 Execution – a terv végrehajtása"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A jó tervet nem vakon hajtjuk végre. A végrehajtáskor figyelembe kell venni:</p>
+<ul>
+<li>tényleges indulási idő;</li>
+<li>valós szél és hullám;</li>
+<li>hajó terhelése;</li>
+<li>személyzet állapota;</li>
+<li>forgalom;</li>
+<li>kikötői utasítás;</li>
+<li>műszaki eltérés.</li>
+</ul>
+<h3 id="s15-16--indulasi-dontesi-kapu">Indulási döntési kapu</h3>
+<p>Indulás csak akkor, ha:</p>
+<ul>
+<li>nincs releváns figyelmeztetés;</li>
+<li>a hajó ellenőrzött;</li>
+<li>üzemanyag elegendő;</li>
+<li>személyzet alkalmas;</li>
+<li>a visszaút időablaka megmaradt;</li>
+<li>a valóság nem rosszabb a tervnél;</li>
+<li>alternatíva használható.</li>
+</ul>
+<p>A „már mindenki a hajóban ül” nem döntési tényező.</p>
+<h3 id="s15-16--sebessegstrategia">Sebességstratégia</h3>
+<p>Ne csak cruise sebességet írj elő. Legyen:</p>
+<ul>
+<li>kikötői no-wake;</li>
+<li>partközeli pilotage speed;</li>
+<li>sima vízi cruise;</li>
+<li>hullámos biztonságos sebesség;</li>
+<li>minimális siklási sebesség;</li>
+<li>vészhelyzeti gazdaságos sebesség.</li>
+</ul>
+<hr />
+<h2 id="s15-17">15.17 Monitoring – folyamatos ellenőrzés<button class="bm-btn" type="button" data-sec="s15-17" aria-pressed="false" aria-label="Könyvjelző: 15.17 Monitoring – folyamatos ellenőrzés"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A terv végrehajtása közben ciklikusan ellenőrizendő:</p>
+<h3 id="s15-17--hajo">Hajó</h3>
+<ul>
+<li>motorhőmérséklet;</li>
+<li>olaj- és riasztásjel;</li>
+<li>töltés;</li>
+<li>bilge;</li>
+<li>üzemanyag;</li>
+<li>vibráció;</li>
+<li>kormány;</li>
+<li>kötél és felszerelés.</li>
+</ul>
+<h3 id="s15-17--navigacio">Navigáció</h3>
+<ul>
+<li>pozíció;</li>
+<li>COG/SOG;</li>
+<li>cross-track error;</li>
+<li>következő veszély;</li>
+<li>mélység;</li>
+<li>ETA;</li>
+<li>forgalom.</li>
+</ul>
+<h3 id="s15-17--idojaras">Időjárás</h3>
+<ul>
+<li>széltrend;</li>
+<li>hullám;</li>
+<li>felhőfejlődés;</li>
+<li>látás;</li>
+<li>barométer;</li>
+<li>friss bulletin/radar.</li>
+</ul>
+<h3 id="s15-17--szemelyzet">Személyzet</h3>
+<ul>
+<li>fáradtság;</li>
+<li>tengeri betegség;</li>
+<li>hő/hideg;</li>
+<li>folyadék;</li>
+<li>félelem;</li>
+<li>gyermekek állapota.</li>
+</ul>
+<h3 id="s15-17--tartalek">Tartalék</h3>
+<ul>
+<li>üzemanyag;</li>
+<li>nappali idő;</li>
+<li>menedék elérhetősége;</li>
+<li>funkcionális személyzet.</li>
+</ul>
+<hr />
+<h2 id="s15-18">15.18 Az „eltérés költségvetése”<button class="bm-btn" type="button" data-sec="s15-18" aria-pressed="false" aria-label="Könyvjelző: 15.18 Az „eltérés költségvetése”"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A terv tartalékai fogyaszthatók:</p>
+<ul>
+<li>20 perc késés;</li>
+<li>10 liter extra üzemanyag;</li>
+<li>rosszabb hullám;</li>
+<li>fáradó utas;</li>
+<li>bezárt kikötő.</li>
+</ul>
+<p>Egyenként kezelhetők lehetnek, de együtt felélik a biztonsági tartalékot.</p>
+<p>Hasznos módszer:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Tartalék</th>
+<th style="text-align:right">Induláskor</th>
+<th style="text-align:right">Aktuális</th>
+<th style="text-align:right">Minimum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Üzemanyag</td>
+<td style="text-align:right">70 l</td>
+<td style="text-align:right">48 l</td>
+<td style="text-align:right">30 l</td>
+</tr>
+<tr>
+<td>Nappali idő</td>
+<td style="text-align:right">6 h</td>
+<td style="text-align:right">3 h</td>
+<td style="text-align:right">1,5 h</td>
+</tr>
+<tr>
+<td>Menedékek</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Funkcionális felnőtt</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Időjárási margin</td>
+<td style="text-align:right">nagy</td>
+<td style="text-align:right">közepes</td>
+<td style="text-align:right">kicsi</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ha több tartalék egyszerre a minimum közelébe kerül, visszafordulás vagy menedék szükséges még azelőtt, hogy bármelyik nullára csökken.</p>
+<hr />
+<h2 id="s15-19">15.19 Példa: családi napos motorcsónakos út<button class="bm-btn" type="button" data-sec="s15-19" aria-pressed="false" aria-label="Könyvjelző: 15.19 Példa: családi napos motorcsónakos út"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-19--kiindulas">Kiindulás</h3>
+<ul>
+<li>hajó: 5,2 m center console, 80 LE külmotor;</li>
+<li>személyzet: 2 felnőtt, 2 gyermek;</li>
+<li>egyik felnőtt nem úszó;</li>
+<li>indulás: 08:30;</li>
+<li>tervezett visszaérkezés: 16:00;</li>
+<li>tank: 90 l, induláskor 85 l;</li>
+<li>ismert cruise: 18 kn, 16 l/h sima vízen;</li>
+<li>térség: szigetek és kisebb öblök;</li>
+<li>délutáni tengeri szél várható.</li>
+</ul>
+<h3 id="s15-19--forecast">Forecast</h3>
+<ul>
+<li>08:00: 5–7 kn;</li>
+<li>12:00: 10–13 kn;</li>
+<li>15:00: 16–20 kn lökés;</li>
+<li>hullám: 0,3 m @ 4 s, délután 0,7 m @ 4 s;</li>
+<li>nincs zivatar;</li>
+<li>visszaút nyugati szélben szemből.</li>
+</ul>
+<h3 id="s15-19--appraisal">Appraisal</h3>
+<p>Kockázatok:</p>
+<ul>
+<li>nem úszó utas;</li>
+<li>két gyermek;</li>
+<li>délutáni rövid head sea;</li>
+<li>ismeretlen bérelt hajó;</li>
+<li>korlátozott menedék a visszaút közepén.</li>
+</ul>
+<p>Erőforrás:</p>
+<ul>
+<li>megfelelő mellények;</li>
+<li>fix VHF és kézi VHF;</li>
+<li>telefon;</li>
+<li>horgony;</li>
+<li>első alternatív kikötő 4 NM-re;</li>
+<li>második alternatíva 7 NM-re.</li>
+</ul>
+<h3 id="s15-19--terv">Terv</h3>
+<h4 id="s15-19--szakasz-a-kikotobol-kijutas">Szakasz A – kikötőből kijutás</h4>
+<ul>
+<li>1 NM;</li>
+<li>no-wake;</li>
+<li>rádióellenőrzés;</li>
+<li>hajópróba.</li>
+</ul>
+<h4 id="s15-19--szakasz-b-elso-obol">Szakasz B – első öböl</h4>
+<ul>
+<li>5 NM;</li>
+<li>15–18 kn;</li>
+<li>ETA 09:15;</li>
+<li>30 perc megálló.</li>
+</ul>
+<p>Az ETA levezetése: az A szakasz 1 NM-e no-wake sebességgel (kb. 5 kn) 12 perc, tehát 08:42; a rádióellenőrzés és a hajópróba a bejáratnál további 10 perc; az 5 NM 16 csomós átlaggal 19 perc. Ez 09:11, amit 09:15-re kerekítünk. A tervbe épített néhány perces tartalék szándékos – ETA-t soha nem érdemes a menetidő pontos összegére tenni.</p>
+<h4 id="s15-19--szakasz-c-legtavolabbi-cel">Szakasz C – legtávolabbi cél</h4>
+<ul>
+<li>további 6 NM;</li>
+<li>csak akkor, ha 10:30-kor a szél legfeljebb 10 kn, mindenki jól van, a tank legalább 72 l (levezetését lásd lent).</li>
+</ul>
+<h4 id="s15-19--visszafordulasi-ido">Visszafordulási idő</h4>
+<ul>
+<li>abszolút legkésőbb 12:30;</li>
+<li>12:00, ha a szél már 12 kn fölött vagy fehér tarajok jelennek meg.</li>
+</ul>
+<h4 id="s15-19--uzemanyag">Üzemanyag</h4>
+<p>A „16 l/h sima vízen” egyetlen üzemállapot adata: 18 csomós sima vízi cruise-ra érvényes, más sebességre és a délutáni szembehullámra nem. Ismeretlen bérelt hajón mért fogyasztási görbe sincs, ezért az oda- és a visszautat külön, a visszautat kedvezőtlen feltételezéssel kell számolni. Az alábbi fogyasztási értékek közül csak a 16 l/h a hajó ismert adata; a többi szemléltető, óvatos tervezési feltételezés, amelyet a saját hajón mérésből vagy a bérbeadótól kapott adatból kell pótolni.</p>
+<p>Feltételezések:</p>
+<ul>
+<li>kifelé (A–C, 12 NM): 1 NM no-wake (kb. 5 kn, 0,2 h) és 11 NM 18 csomóval (kb. 0,61 h) – ez az egyetlen üzemállapot, amelyre a 16 l/h ismert; a no-wake szakaszt egyszerűség kedvéért szintén 16 l/h-val számolva, ami ott kissé túlbecsül – ez a biztonság irányába tér el. Ha reggel is hullámos a víz, vagy lassabban kell menni, a kifelé fogyasztást is újra kell számolni;</li>
+<li>helyi mozgás az öblökben: 0,5 h, 16 l/h;</li>
+<li>visszaút (12 NM) rövid szembehullámban: 12 kn feltételezett SOG, 1,0 h, és a sima vízi érték másfélszerese, 24 l/h – mert lassabb, nehezebb járásban a hajó kieshet az optimális siklási tartományból (<a class="xref" href="ch15.html#s15-10">15.10</a>);</li>
+<li>kerülő: ha vissza kell húzódni a 7 NM-re lévő második alternatíva felé, feltételezett +3 NM visszaúti körülmények között, 0,25 h, 24 l/h;</li>
+<li>kikötői manőver és alapjárat: 0,2 h, 16 l/h;</li>
+<li>nem kivehető mennyiség: a bérelt hajónál ismeretlen; a bérbeadótól kell megkérdezni, addig 5 l-rel számolunk;</li>
+<li>saját tartalék: a <a class="xref" href="ch15.html#s15-9">15.9</a> szempontjai szerint (ismeretlen hajó, hullámos visszaút, egyetlen motor) a skipper ebben a példában 20 l-t ír elő.</li>
+</ul>
+<p>Tervfogyasztás:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">ki</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">61</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord mathrm">h</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">16</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">l/h</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">13</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">helyi</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">8</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">vissza</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">24</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">ker</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">u</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">l</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">˝</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">6</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">kik</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">t</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">o</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">˝</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">3</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">terv</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">13</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">8</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">24</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">6</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">3</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">54</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<p>Induláskor szükséges mennyiség:</p>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">sz</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">u</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">¨</span></span></span></span></span></span></span><span class="mord mtight">ks</span><span class="mord accent mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="mord mtight">e</span></span><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord mtight">ˊ</span></span></span></span></span></span></span><span class="mord mtight">ges</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">terv</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">unusable</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">reserve</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">54</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">79</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">2</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<p>A 85 l induló mennyiség ezt fedezi, de csak kb. 6 l a többlet – ez nem kényelmes puffer, különösen mert a tartályszint-jelző pontatlan lehet (<a class="xref" href="ch15.html#s15-9">15.9</a>). Ha egyetlen sima vízi fogyasztással és egy kerek „hullámos pufferrel” számolnánk, ez a szűkösség rejtve maradna.</p>
+<p>A C szakaszhoz tartozó üzemanyag-feltétel levezetése: a B öbölből (6 NM-re a kikötőtől) indulva még szükséges a további 6 NM kifelé 18 csomóval (0,33 h · 16 l/h ≈ 5,3 l), a helyi mozgás (8,0 l), a visszaút a legtávolabbi pontról (24,0 l), a kerülő (6,0 l), a kikötői manőver (3,2 l), a nem kivehető mennyiség (5 l) és a tartalék (20 l), összesen kb. 71,5 l. Ezért a feltétel: legalább 72 l a tankban, megbízható szintméréssel. (Ellenőrzés: a B öbölig 0,2 h no-wake és 5 NM 18 csomóval, 0,28 h, összesen kb. 0,48 h · 16 l/h ≈ 7,7 l fogy, így ideális esetben kb. 77 l marad. A feltétel tehát sima vízen teljesül, de a reggeli helyi mozgás, a lassabb vagy hullámos kifelé út és a pontatlan szintjelző hamar a küszöb alá viheti – ezért kell 10:30-kor ténylegesen ellenőrizni.)</p>
+<h3 id="s15-19--decision-gate-10-30">Decision gate 10:30</h3>
+<p>Valós állapot:</p>
+<ul>
+<li>szél 12–14 kn, a forecastnál korábban erősödik;</li>
+<li>egyik gyermek hányingeres;</li>
+<li>visszaút már rövid hullámos;</li>
+<li>tank 71 l – a 72 l-es feltétel alatt, és a jelző pontossága is bizonytalan.</li>
+</ul>
+<p>A távolabbi célhoz tartozó feltételek nem teljesülnek. Helyes döntés:</p>
+<ul>
+<li>a közelebbi öbölben rövid pihenés;</li>
+<li>legkésőbb 11:00 visszaindulás;</li>
+<li>alternatív kikötő készenlétben.</li>
+</ul>
+<p>Ez nem a terv kudarca. A decision gate pontosan betöltötte a szerepét.</p>
+<hr />
+<h2 id="s15-20">15.20 Útvonalterv táblázat<button class="bm-btn" type="button" data-sec="s15-20" aria-pressed="false" aria-label="Könyvjelző: 15.20 Útvonalterv táblázat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Az alábbi táblázat önálló, sematikus példa a formátum bemutatására – nem a <a class="xref" href="ch15.html#s15-19">15.19</a> családi útjának waypointjai, ezért az ott szereplő ETA-kkal nem kell egyeznie. Itt minden ETA a tiszta menetidő összege, tartalék nélkül, a szakaszonkénti menetidőt <strong>egész percre felfelé kerekítve</strong> (például 0,8 NM 5 csomóval 9,6 perc, ezért 10 perc; 3,2 NM 18 csomóval 10,7 perc, ezért 11 perc; 2,0 NM 15 csomóval pontosan 8 perc).</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>WP</th>
+<th>Leírás</th>
+<th style="text-align:right">Irány</th>
+<th style="text-align:right">Táv</th>
+<th style="text-align:right">Sebesség</th>
+<th style="text-align:right">ETA</th>
+<th>Veszély</th>
+<th>Abort / alternatíva</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Kikötőhely</td>
+<td style="text-align:right">–</td>
+<td style="text-align:right">–</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">08:30</td>
+<td>oldalszél</td>
+<td>maradni</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Bejárat külső bója</td>
+<td style="text-align:right">220°</td>
+<td style="text-align:right">0,8 NM</td>
+<td style="text-align:right">5 kn</td>
+<td style="text-align:right">08:40</td>
+<td>forgalom</td>
+<td>belső medence</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Hegyfok offing</td>
+<td style="text-align:right">245°</td>
+<td style="text-align:right">3,2 NM</td>
+<td style="text-align:right">18 kn</td>
+<td style="text-align:right">08:51</td>
+<td>lecsapó szél</td>
+<td>vissza a kikötőbe</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Első öböl</td>
+<td style="text-align:right">270°</td>
+<td style="text-align:right">2,0 NM</td>
+<td style="text-align:right">15 kn</td>
+<td style="text-align:right">08:59</td>
+<td>sekély homok</td>
+<td>alternatív bója</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A táblázat csak akkor használható, ha a szöges irány referencia – true vagy magnetic – egyértelmű.</p>
+<hr />
+<h2 id="s15-21">15.21 Indulási go/no-go mátrix<button class="bm-btn" type="button" data-sec="s15-21" aria-pressed="false" aria-label="Könyvjelző: 15.21 Indulási go/no-go mátrix"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A pontozás nem helyettesíti a szakmai döntést, de láthatóvá teszi a kockázatok halmozódását.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Táblázat"><table>
+<thead>
+<tr>
+<th>Tényező</th>
+<th>Zöld</th>
+<th>Sárga</th>
+<th>Piros</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Szél</td>
+<td>limit alatt nagy tartalékkal</td>
+<td>limit közelében/lökéses</td>
+<td>limit felett vagy figyelmeztetés</td>
+</tr>
+<tr>
+<td>Hullám</td>
+<td>hosszú, alacsony, egyirányú</td>
+<td>rövid/kereszt vagy növekvő</td>
+<td>törő, bejáratot lezáró</td>
+</tr>
+<tr>
+<td>Látás</td>
+<td>jó</td>
+<td>időszakosan romló</td>
+<td>köd/radar nélküli bizonytalanság</td>
+</tr>
+<tr>
+<td>Hajó</td>
+<td>ismert, hibamentes</td>
+<td>bérelt/ismeretlen</td>
+<td>műszaki hiba</td>
+</tr>
+<tr>
+<td>Személyzet</td>
+<td>kipihent, 2 funkcionális felnőtt</td>
+<td>gyerek/nem úszó/tengeri betegség esélye</td>
+<td>skipper alkalmatlan vagy nincs tartalék</td>
+</tr>
+<tr>
+<td>Alternatíva</td>
+<td>több közeli</td>
+<td>kevés</td>
+<td>nincs</td>
+</tr>
+<tr>
+<td>Idő</td>
+<td>nagy nappali tartalék</td>
+<td>szűk ETA</td>
+<td>sötétedés előtt nem biztos</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Szabály lehet:</p>
+<ul>
+<li>egy piros → no-go;</li>
+<li>több sárga → terv rövidítése vagy no-go;</li>
+<li>zöldek mellett is folyamatos monitoring.</li>
+</ul>
+<p>A saját mátrixot a hajóhoz és tapasztalathoz kell igazítani.</p>
+<hr />
+<h2 id="s15-22">15.22 Plan B, C és escape route<button class="bm-btn" type="button" data-sec="s15-22" aria-pressed="false" aria-label="Könyvjelző: 15.22 Plan B, C és escape route"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-22--plan-a">Plan A</h3>
+<p>Elsődleges útvonal és cél.</p>
+<h3 id="s15-22--plan-b">Plan B</h3>
+<p>Rövidebb vagy védettebb út, ha a forecast rosszabb.</p>
+<h3 id="s15-22--plan-c">Plan C</h3>
+<p>Kikötőközeli gyakorlóprogram vagy teljes no-go.</p>
+<h3 id="s15-22--escape-route">Escape route</h3>
+<p>Minden kitett szakaszról a leggyorsabb irány:</p>
+<ul>
+<li>mély vízre;</li>
+<li>szélárnyékba;</li>
+<li>alternatív kikötőbe;</li>
+<li>horgonyozható területre.</li>
+</ul>
+<p>A Plan C nem kudarc. Gyerekekkel egy védett öbölben végzett hajókezelési gyakorlat sokkal jobb nap lehet, mint egy rossz tengeren erőltetett távoli cél.</p>
+<hr />
+<h2 id="s15-23">15.23 Kölcsönhajós passage planning<button class="bm-btn" type="button" data-sec="s15-23" aria-pressed="false" aria-label="Könyvjelző: 15.23 Kölcsönhajós passage planning"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Külön ellenőrizendő:</p>
+<ul>
+<li>hajó tényleges üzemanyag-mérője;</li>
+<li>kölcsönző által engedélyezett terület;</li>
+<li>legkésőbbi visszaérkezés;</li>
+<li>tiltott strandok és öblök;</li>
+<li>maximális távolság;</li>
+<li>vésztelefon;</li>
+<li>vontatási és mentési eljárás;</li>
+<li>biztosítási korlátozás;</li>
+<li>időjárási visszahívási szabály;</li>
+<li>propeller- és grounding-kár kezelése;</li>
+<li>helyi ajánlott útvonalak.</li>
+</ul>
+<p>A kölcsönző ajánlott útvonala nem navigációs garancia. A skipper az aktuális idő, tenger és személyzet alapján rövidíti vagy elhagyja.</p>
+<h3 id="s15-23--atadaskori-probakor">Átadáskori próbakör</h3>
+<p>Mielőtt távoli út kezdődik:</p>
+<ul>
+<li>alapjárat és váltás;</li>
+<li>kormány;</li>
+<li>kill cord;</li>
+<li>hűtővíz;</li>
+<li>bilge;</li>
+<li>trim;</li>
+<li>normál siklás;</li>
+<li>fordulatszám és sebesség;</li>
+<li>VHF/GPS;</li>
+<li>horgony.</li>
+</ul>
+<p>Az ismeretlen hajó első 10–15 perce maga is a passage plan része.</p>
+<hr />
+<h2 id="s15-24">15.24 Tervmódosítás<button class="bm-btn" type="button" data-sec="s15-24" aria-pressed="false" aria-label="Könyvjelző: 15.24 Tervmódosítás"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A terv módosítása dokumentált döntés legyen:</p>
+<ul>
+<li>mi változott;</li>
+<li>milyen új veszély van;</li>
+<li>milyen tartalék fogyott;</li>
+<li>mi az új cél és ETA;</li>
+<li>kit kell értesíteni;</li>
+<li>a float plan frissítették-e.</li>
+</ul>
+<p>Példa:</p>
+<pre tabindex="0"><code class="lang-text">12:10 – Nyugati szél 17 kn, hullám 0,8 m @ 4 s.
+Plan A törölve. Plan B: visszatérés Klima kikötőbe.
+ETA 13:05. Parton lévő kapcsolattartó értesítve.
+Üzemanyag 46 l, reserve 25 l.
+</code></pre>
+<p>Ez segíti a helyzetismeretet és későbbi tanulást.</p>
+<hr />
+<h2 id="s15-25">15.25 Érkezési terv<button class="bm-btn" type="button" data-sec="s15-25" aria-pressed="false" aria-label="Könyvjelző: 15.25 Érkezési terv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A passage plan nem ér véget a kikötőbejáratnál.</p>
+<p>Érkezés előtt:</p>
+<ul>
+<li>marina VHF-csatorna;</li>
+<li>berth és megközelítési oldal;</li>
+<li>szél és áramlat;</li>
+<li>fender és kötelek;</li>
+<li>személyzeti szerepek;</li>
+<li>üzemanyag és motorállapot;</li>
+<li>alternatív waiting area;</li>
+<li>abort point;</li>
+<li>sötétben fények és háttérvilágítás.</li>
+</ul>
+<p>A hosszú út utáni kikötésnél a személyzet fáradt. Ezért az érkezési briefinget még nyugodt vízen, a kikötő előtt kell megtartani.</p>
+<hr />
+<h2 id="s15-26">15.26 Passage plan sablon<button class="bm-btn" type="button" data-sec="s15-26" aria-pressed="false" aria-label="Könyvjelző: 15.26 Passage plan sablon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-26--alapadatok">Alapadatok</h3>
+<pre tabindex="0"><code class="lang-text">Dátum:
+Hajó:
+Skipper:
+Személyek:
+Indulás:
+Cél:
+Tervezett ETD/ETA:
+Legkésőbbi visszafordulás:
+Naplemente:
+</code></pre>
+<h3 id="s15-26--hajo">Hajó</h3>
+<pre tabindex="0"><code class="lang-text">Tank / induló üzemanyag:
+Átlagfogyasztás:
+Reserve:
+Cruise speed:
+Merülés / motor mélysége:
+Horgony és rode:
+Kommunikáció:
+Hibák/korlátozások:
+</code></pre>
+<h3 id="s15-26--idojaras">Időjárás</h3>
+<pre tabindex="0"><code class="lang-text">Hivatalos bulletin:
+Átlagos szél/lökés:
+Irány és változás:
+Wind sea:
+Swell:
+Zivatar/látás:
+Árapály/áramlat:
+</code></pre>
+<h3 id="s15-26--utvonal">Útvonal</h3>
+<pre tabindex="0"><code class="lang-text">Fő szakaszok:
+Kritikus mélységek:
+No-go területek:
+Abort pointok:
+Decision gate-ek:
+Alternatív kikötők:
+</code></pre>
+<h3 id="s15-26--szemelyzet">Személyzet</h3>
+<pre tabindex="0"><code class="lang-text">Második vezető:
+Gyerekek:
+Nem úszó:
+Egészség/gyógyszer:
+Tengeri betegség:
+Feladatok:
+</code></pre>
+<h3 id="s15-26--float-plan">Float plan</h3>
+<pre tabindex="0"><code class="lang-text">Parti kapcsolattartó:
+Check-in idő:
+Riasztási idő:
+Kölcsönző/marina:
+Hatósági kapcsolat:
+</code></pre>
+<hr />
+<h2 id="s15-27">15.27 Menetközi ellenőrző ciklus<button class="bm-btn" type="button" data-sec="s15-27" aria-pressed="false" aria-label="Könyvjelző: 15.27 Menetközi ellenőrző ciklus"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>Rendszeres időközönként vagy minden waypointnál:</p>
+<pre tabindex="0"><code class="lang-text">POSITION – pontosan hol vagyunk?
+PROGRESS – ETA és üzemanyag a terv szerint?
+PEOPLE – mindenki működőképes?
+PLANT – motor, bilge, kormány rendben?
+PROGNOSIS – időjárás és tenger merre változik?
+PLAN – marad, módosul vagy megszakad?
+</code></pre>
+<p>A ciklus hangosan is végigmondható, különösen kezdő személyzettel.</p>
+<hr />
+<h2 id="s15-28">15.28 Passage planning ellenőrzőlista<button class="bm-btn" type="button" data-sec="s15-28" aria-pressed="false" aria-label="Könyvjelző: 15.28 Passage planning ellenőrzőlista"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A teljes oda- és visszaút térképe friss.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ismerem a hajó merülését, fogyasztását és korlátait.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Az időjárási ablak a visszatérést és késést is lefedi.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A wind sea és swell külön értékelve van.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Árapály és áramlat szerepel az ETA-ban és UKC-ben.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Minden szakaszhoz irány, táv, sebesség és ETA tartozik.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> No-go területek, clearing line-ok és abort pointok megvannak.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Alternatív kikötők az adott szélben ténylegesen használhatók.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Üzemanyag-tartalékot valós fogyasztásból számoltam.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A matematikai PNR előtt operatív visszafordulási pont van.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Gyerek, nem úszó és tengeri betegség hatását figyelembe vettem.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Float plan hagytam parton, riasztási eljárással.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> A személyzet briefinget kapott.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Menetközi decision gate-ek és monitoring ciklusok megvannak.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Érkezési és kikötési terv is készült.</li>
+</ul>
+<hr />
+<h2 id="s15-29">15.29 Ellátás: víz, étel, napvédelem<button class="bm-btn" type="button" data-sec="s15-29" aria-pressed="false" aria-label="Könyvjelző: 15.29 Ellátás: víz, étel, napvédelem"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<p>A <a class="xref" href="ch14.html#s14-10">14.10</a> azzal foglalkozik, mi történik a szervezettel a hajón: hogyan romlik a figyelem és a döntéshozatal dehidratáció és leesett vércukor mellett. Ez a rész a tervezési oldal: mennyit kell <strong>bepakolni</strong>, mielőtt elindulsz.</p>
+<h3 id="s15-29--viz">Víz</h3>
+<p>Meleg adriai nyárban, napon ülve, sós permetben, szél és mozgás mellett a folyadékigény lényegesen nagyobb, mint ugyanaznap a szárazföldön árnyékban. <strong>Tájékoztató tervezési nagyságrendként</strong> egy felnőttre napi 2–3 liter ivóvízzel érdemes számolni, aktív fürdéssel és 35 fok körüli hőséggel pedig ennél többel. Gyereknél és idősebb utasnál nem érdemes egy arányszámmal „lefelé” korrigálni: a gyerek kisebb testtömege mellett is gyorsan kiszárad, és ritkábban szól, hogy szomjas; idősebb utasnál a szomjúságérzet gyengébb lehet, és gyógyszerek (például vízhajtó) módosíthatják a szükségletet. Az ő mennyiségüket egyénileg, a családdal vagy szükség esetén az orvossal egyeztetve kell becsülni, és rájuk is ugyanúgy kell tartalékot vinni. A pontos érték testtömegtől, egészségi állapottól, gyógyszerektől és a nap tényleges lefolyásától függ – ez a szám tervezésre való, nem előírás.</p>
+<blockquote>
+<p><strong>A vizet a tervezett út dupláját fedező mennyiségben vidd, nem a tervezett útra pontosan.</strong></p>
+</blockquote>
+<p>Ennek nem az az oka, hogy mindenki kétszer annyit iszik. Az ok az, hogy a hajóút hossza nem determinisztikus: motorhiba, szélerősödés, kikötőváltás, vontatásra várás vagy egy rossz döntés miatt a „három óra” hat is lehet. A víz az egyetlen készlet, amelyből a hiány néhány óra alatt rontja le a skipper ítélőképességét.</p>
+<p>Az „iszunk majd a kikötőben” terv több ponton hibás:</p>
+<ul>
+<li>a kikötő nem biztos, hogy elérhető, amikor szükség lenne rá;</li>
+<li>a part menti bár nem tart nyitva minden órában, és a szezonon kívül sok helyen zárva van;</li>
+<li>a menedékbe húzódás nem oda visz, ahová terveztél;</li>
+<li>a fedélzeti tartalék pontosan arra való, hogy a terv megváltozását túl lehessen élni.</li>
+</ul>
+<p>Gyakorlati megoldás: több kisebb palack egy nagy helyett – nem azért, mert a kis palack lassabban melegszik (a kisebb vízmennyiség a napon inkább gyorsabban melegszik fel), hanem mert a bontatlan palackok árnyékban vagy hűtőtáskában maradhatnak, amíg sorra kerülnek, és egy kiborult vagy kilyukadt palack nem viszi el az egész készletet. Ehhez jön egy bontatlan tartalékpalack, amit senki nem nyit ki a napi programban. A vizet árnyékban vagy hűtve kell tárolni, nem a napon álló cockpitban.</p>
+<h3 id="s15-29--etel-es-a-hoseg">Étel és a hőség</h3>
+<p>A hűtőtáska a kis motorcsónakon nem luxus, hanem élelmiszerbiztonsági eszköz. A cockpitban, napon a hőmérséklet jóval a levegő hőmérséklete fölé megy, és a romlandó étel ebben a tartományban gyorsan használhatatlanná válik.</p>
+<ul>
+<li>Használj hűtőtáskát vagy -ládát hűtőakkuval, és tartsd árnyékban.</li>
+<li>A romlandó ételt – majonézes saláta, felvágott, tejtermék, tenger gyümölcsei, tojásos étel – kerüld, vagy csak rövid útra és jó hűtéssel vidd.</li>
+<li>Tervezz olyan étellel, ami hőtűrő: kenyér, kétszersült, kemény sajt, konzerv, aszalt gyümölcs, dió, banán, alma, sós keksz.</li>
+<li>A romlandó étel biztonsága attól függ, mennyi ideig és milyen hőmérsékleten állt. Nem minden rövid melegedés teszi azonnal veszélyessé, de a hűtés nélkül, napon töltött időt a hajón nehéz megbecsülni. Kövesd egy hivatalos élelmiszer-biztonsági útmutató idő–hőmérséklet szabályát, és ha nem tudod, mennyi ideig volt melegben a romlandó étel, ne edd meg.</li>
+</ul>
+<p>Az ételmérgezés a hajón nem hasonlítható a szárazföldihez: nincs mosdó, nincs pihenőhely, a hányás és a hasmenés gyors folyadékvesztést okoz a már amúgy is meleg környezetben, és pontosan azt a személyt teheti cselekvésképtelenné, aki a hajót vezeti.</p>
+<h3 id="s15-29--gyogyszeres-es-cukorbeteg-utas">Gyógyszeres és cukorbeteg utas</h3>
+<ul>
+<li>a gyógyszer a hajón legyen, ne az autóban vagy a szálláson;</li>
+<li>vízálló, jelölt dobozban, olyan helyen, amit más is megtalál;</li>
+<li>a skipper tudja, ki mit szed, és mi a teendő, ha rosszul lesz;</li>
+<li>az étkezés időzítése nem tolható el korlátlanul azzal, hogy „mindjárt kikötünk”;</li>
+<li>legyen gyorsan felszívódó szénhidrát (szőlőcukor, gyümölcslé, méz) a fedélzeten, könnyen elérhető helyen;</li>
+<li>a hőség, a fizikai terhelés és a fürdés megváltoztathatja a szokásos szükségletet – ezt az érintett személlyel indulás előtt kell átbeszélni.</li>
+</ul>
+<h3 id="s15-29--tengeribetegsegre-hajlamos-utas">Tengeribetegségre hajlamos utas</h3>
+<p>Az üres gyomor ugyanolyan rossz, mint a teli. A cél a stabil, könnyű terhelés:</p>
+<ul>
+<li><strong>ajánlott:</strong> száraz kenyér, kétszersült, sós keksz, banán, alma, kevés víz gyakran kortyolgatva, esetleg gyömbér;</li>
+<li><strong>kerülendő:</strong> zsíros és nehéz étel, erős fűszerek, nagy mennyiségű kávé, alkohol, és az indulás előtti nagy étkezés;</li>
+<li>a folyadékot kis adagokban, folyamatosan érdemes bevinni;</li>
+<li>az esetleges gyógyszert az indulás előtt, a készítmény használati utasítása szerinti időben kell bevenni, nem akkor, amikor már rosszul van (<a class="xref" href="ch14.html#s14-7">14.7</a>).</li>
+</ul>
+<h3 id="s15-29--napvedelem-mint-felszereles">Napvédelem mint felszerelés</h3>
+<p>A napvédelmet ne tanácsként, hanem a hajó felszereléslistájának részeként kezeld. A visszaverődő víz miatt a tényleges UV-terhelés a hajón lényegesen nagyobb, mint a parton, és a menetszél elrejti a bőr melegedését.</p>
+<ul>
+<li><strong>árnyék:</strong> bimini, ponyva vagy legalább egy felszerelhető napvitorla – ez a leghatékonyabb egyetlen eszköz;</li>
+<li>hosszú ujjú, könnyű, világos ing vagy UV-védő felső;</li>
+<li>kalap, lehetőleg körben karimás, zsinórral, hogy a szél ne vigye el;</li>
+<li><strong>UV-szűrős napszemüveg</strong>, zsinórral – a szem UV-védelmét a lencse UV-szűrése adja (erről a termék jelölése tájékoztat), nem a polarizáció. A <strong>polarizáció</strong> ettől külön tulajdonság: a vízfelszín csillogását csökkenti, ezért navigációs eszköz is – a víz alatti sziklát, homokpadot és úszót polarizált lencsével könnyebben látod meg (<a class="xref" href="ch11.html#s11-5">11.5</a>). A polarizált lencse egyes LCD-kijelzőket (plotter, motorműszer, telefon) bizonyos szögből elsötétíthet vagy foltossá tehet, ezért indulás előtt ellenőrizd, hogy a saját lencséddel minden kijelző olvasható-e;</li>
+<li>magas faktorú, vízálló fényvédő, és annak ismételt felvitele fürdés után;</li>
+<li>ajakvédő fényvédővel.</li>
+</ul>
+<p>A leégés nem kozmetikai probléma: fájdalmat, dehidratációt és rossz éjszakát okoz, és a következő napi hajózást is elrontja.</p>
+<h3 id="s15-29--alkohol-es-hoseg">Alkohol és hőség</h3>
+<p>Az alkohol a hőségben nem semleges. Értágító hatása és vizelethajtó terhelése rontja a hőterhelés tűrését, gyorsítja a kiszáradást, és a napon fokozza a keringési megterhelést – miközben ugyanazt a figyelem- és koordinációromlást okozza, mint bármikor máskor (<a class="xref" href="ch14.html#s14-8">14.8</a>). A jogi következményeket a <a class="xref" href="ch19.html#s19-8">19.8</a> tárgyalja; a fedélzeten a legegyszerűbb szabály az, hogy a hajót vezető személy nem iszik.</p>
+<h3 id="s15-29--csomagolasi-lista">Csomagolási lista</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Ivóvíz a tervezett út dupláját fedő mennyiségben, több palackban, árnyékban vagy hűtve tárolva; gyerekre és idősre egyénileg becsülve, nem arányosan csökkentve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Bontatlan tartalék vizespalack, amit a napi programban nem nyitunk ki.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Hűtőtáska hűtőakkuval, árnyékban rögzítve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Hőtűrő élelmiszer, romlandó nélkül vagy jó hűtéssel.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Száraz, könnyű étel a tengeribetegségre hajlamos utasnak.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Gyorsan felszívódó szénhidrát.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Személyes gyógyszerek vízálló, jelölt dobozban.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Bimini vagy más árnyékoló.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Hosszú ujjú felső, kalap, UV-szűrős (és lehetőleg polarizált) szemüveg zsinórral minden utasnak; a kijelzők olvashatósága a szemüvegen át ellenőrizve.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Magas faktorú fényvédő és ajakvédő.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> Zárható hulladékzsák, hogy semmi ne kerüljön a vízbe.</li>
+</ul>
+<hr />
+<h2 id="s15-30">15.30 Ellenőrző feladatok<button class="bm-btn" type="button" data-sec="s15-30" aria-pressed="false" aria-label="Könyvjelző: 15.30 Ellenőrző feladatok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="s15-30--1-feladat-eta">1. feladat – ETA</h3>
+<p>Egy 24 NM-es út első 8 NM-ét 8 kn sebességkorlátozással, a maradék 16 NM-et 20 kn-nal teszed meg. Mennyi a tiszta menetidő?</p>
+<h4 id="s15-30--megoldas">Megoldás</h4>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">8/8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">16/20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">8</span><span class="mspace"> </span><span class="mord mathrm">h</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6679em;"></span><span class="mord">48</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">min</span></span></span></span></span></span></div>
+<p>Összesen 1 óra 48 perc, megállás és tartalék nélkül.</p>
+<h3 id="s15-30--2-feladat-pnr">2. feladat – PNR</h3>
+<p>Tartalék után 5 óra motorüzemidő marad. Kifelé 18 kn, visszafelé 12 kn várható. Mikor és milyen távolságban van a PNR?</p>
+<h4 id="s15-30--megoldas-2">Megoldás</h4>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7651em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">o</span><span class="mord mathnormal mtight">u</span><span class="mord mathnormal mtight">t</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.0908em;vertical-align:-0.7693em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">18</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">2</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">18</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">36</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">NM</span></span></span></span></span></span></div>
+<p>Az operatív visszafordulásnak ennél korábban kell lennie.</p>
+<h3 id="s15-30--3-feladat-uzemanyag">3. feladat – Üzemanyag</h3>
+<p>Induló üzemanyag 80 l. Nem kivehető mennyiség 5 l, előírt tartalék (reserve) 25 l. Várható fogyasztás 20 l/h. Mennyi tervezhető motoridő?</p>
+<h4 id="s15-30--megoldas-3">Megoldás</h4>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">usable</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">80</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">25</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">50</span><span class="mspace"> </span><span class="mord mathrm">l</span></span></span></span></span></div>
+<div class="math-block"><span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">50/20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">5</span><span class="mspace"> </span><span class="mord mathrm">h</span></span></span></span></span></div>
+<h3 id="s15-30--4-feladat-decision-gate">4. feladat – Decision gate</h3>
+<p>A terv szerint 11:00-kor csak akkor folytatod a távoli célhoz, ha a szél 12 kn alatt van. 11:00-kor 14 kn-t mérsz, de a cél már csak 20 perc. Mi a helyes döntés?</p>
+<h4 id="s15-30--megoldas-4">Megoldás</h4>
+<p>A rögzített feltétel nem teljesült. Visszafordulás vagy Plan B. A cél közelsége plan continuation nyomás, nem új biztonsági adat.</p>
+<h3 id="s15-30--5-feladat-alternativ-kikoto">5. feladat – Alternatív kikötő</h3>
+<p>Az alternatív marina a térképen közel van, de erős déli szélben a bejárata teljesen nyitott és sekély. Valódi alternatíva?</p>
+<h4 id="s15-30--megoldas-5">Megoldás</h4>
+<p>Nem. Alternatíva csak akkor használható, ha az aktuális vagy várható körülmények között biztonságosan megközelíthető.</p>
+<hr />
+<h2 id="a-15-fejezet-osszefoglalasa">A 15. fejezet összefoglalása<button class="bm-btn" type="button" data-sec="a-15-fejezet-osszefoglalasa" aria-pressed="false" aria-label="Könyvjelző: A 15. fejezet összefoglalása"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<ol>
+<li>A passage planning négy fázisa: appraisal, planning, execution és monitoring.</li>
+<li>A terv a kikötőhelytől a teljes visszatérésig tart.</li>
+<li>A hajó, személyzet, időjárás, útvonal és alternatívák együtt értékelendők.</li>
+<li>A prospektus szerinti sebesség helyett szakaszonként reális SOG kell.</li>
+<li>Az útvonalhoz biztonsági folyosó, no-go terület és clearing line tartozik.</li>
+<li>Abort point az utolsó biztonságos megszakítási hely; decision gate kötelező újraértékelés.</li>
+<li>Eltérő ki- és visszaúti sebességnél a PNR nem félidőben van; ha a fogyasztás irányonként is eltér, a PNR-t literalapon, a tartalék feletti használható üzemanyagból kell számolni.</li>
+<li>A névleges tank teljes tartalma nem tervezhető el; unusable fuel és reserve szükséges.</li>
+<li>Az időjárási ablaknak a késést és végső kikötést is le kell fednie.</li>
+<li>Az alternatív kikötőt az aktuális szél, hullám, mélység és nyitvatartás szerint kell minősíteni.</li>
+<li>A float plan egyértelmű riasztási időt és eljárást tartalmaz.</li>
+<li>Végrehajtáskor a valóság felülírja a korábbi forecastot.</li>
+<li>A monitoring a hajót, navigációt, időt, személyzetet és tartalékot együtt követi.</li>
+<li>Több kisebb eltérés egyszerre felélheti a teljes biztonsági tartalékot.</li>
+<li>Kölcsönhajón a próbakör és helyi korlátozások a passage plan részei.</li>
+<li>A tervmódosítás normális és dokumentálandó döntés, nem kudarc.</li>
+</ol>
+<h2 id="kovetkezo-fejezet">Következő fejezet<button class="bm-btn" type="button" data-sec="kovetkezo-fejezet" aria-pressed="false" aria-label="Könyvjelző: Következő fejezet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></h2>
+<h3 id="kovetkezo-fejezet--16-gyakorlati-seamanship">16. Gyakorlati seamanship</h3>
+<p>A következő rész témái:</p>
+<ul>
+<li>fedélzeti rend és felszerelésrögzítés;</li>
+<li>kötél- és fenderkezelési szokások;</li>
+<li>tankolás;</li>
+<li>napi motor- és hajóellenőrzés;</li>
+<li>szerszámok, alkatrészek és javítási tartalék;</li>
+<li>raft-up és vendéghajózás;</li>
+<li>környezetvédelem;</li>
+<li>hajónapló és karbantartási fegyelem;</li>
+<li>kölcsönhajó átvétele és visszaadása;</li>
+<li>azok az apró szokások, amelyekből a biztonságos skipper felismerhető.</li>
+</ul>
+
+</article>
+<section class="chap-end" aria-label="Fejezet vége">
+<button class="btn btn-primary btn-block" type="button" id="mark-read" aria-pressed="false">Fejezet olvasottnak jelölése</button>
+<a class="btn btn-block" id="chap-quiz" href="quiz.html?ch=15">Kvíz ehhez a fejezethez</a>
+<nav class="chap-nav" aria-label="Fejezetek közötti navigáció"><a class="btn" rel="prev" href="ch14.html">‹ 14. fejezet</a><a class="btn" rel="next" href="ch16.html">16. fejezet ›</a></nav>
+</section>
+</main>
+<nav class="tabbar" aria-label="Fő navigáció">
+<a class="tab" href="index.html" data-tab="read" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg><span>Olvasás</span></a>
+<a class="tab" href="quiz.html" data-tab="quiz"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 14.5a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm1.3-4.9V13h-2.5v-1.2c0-1.5 2.6-1.7 2.6-3.1 0-.8-.6-1.3-1.4-1.3-.9 0-1.4.6-1.5 1.4H8c.1-2.1 1.7-3.4 4-3.4 2.2 0 3.9 1.2 3.9 3.2 0 2-2.6 2.4-2.6 3.6z"/></svg><span>Kvíz</span></a>
+<a class="tab" href="cards.html" data-tab="cards"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7.5 14.5 4.2l3.3 11.5-11.5 3.3zM19.3 8l1.7 6.2-2.2.6z"/></svg><span>Kártyák</span></a>
+<a class="tab" href="lists.html" data-tab="lists"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h3v3H4zm5 .5h11v2H9zM4 10.5h3v3H4zm5 .5h11v2H9zM4 16h3v3H4zm5 .5h11v2H9z"/></svg><span>Listák</span></a>
+<a class="tab" href="progress.html" data-tab="progress"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Haladás</span></a>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/book.js?v=20261202084055" defer></script>
+<script src="assets/app.js?v=20261202084055" defer></script>
+<script src="assets/reader.js?v=20261202084055" defer></script>
+</body>
+</html>
